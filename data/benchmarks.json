@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-11-28T01:45:11.901Z",
+  "generatedAt": "2026-12-01T14:40:26.062Z",
   "sourceLastUpdated": "November 27, 2026",
   "sourceFiles": [
     "src/data/benchmark_descriptions.json",
@@ -414,7 +414,7 @@
   },
   "counts": {
     "categories": 10,
-    "benchmarks": 955
+    "benchmarks": 963
   },
   "items": [
     {
@@ -440,8 +440,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/proteinmutationattribution",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/proteinmutationattribution.md"
+      "url": "https://benchlm.ai/benchmarks/protein-mutation-attribution",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/protein-mutation-attribution.md"
     },
     {
       "category": "knowledge",
@@ -908,8 +908,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 5,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/morphologytomolecule",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/morphologytomolecule.md"
+      "url": "https://benchlm.ai/benchmarks/morphology-to-molecule",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/morphology-to-molecule.md"
     },
     {
       "category": "knowledge",
@@ -1038,8 +1038,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 5,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/protocolstroubleshooting",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/protocolstroubleshooting.md"
+      "url": "https://benchlm.ai/benchmarks/protocols-troubleshooting",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/protocols-troubleshooting.md"
     },
     {
       "category": "knowledge",
@@ -1478,7 +1478,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 181,
+      "displayableScoreCount": 182,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/artificialanalysis",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/artificialanalysis.md"
@@ -1556,7 +1556,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 170,
+      "displayableScoreCount": 171,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aaomniscienceindex",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aaomniscienceindex.md"
@@ -1582,7 +1582,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 171,
+      "displayableScoreCount": 172,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/omniscienceaccuracy",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/omniscienceaccuracy.md"
@@ -1608,7 +1608,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 168,
+      "displayableScoreCount": 169,
       "lowerIsBetter": true,
       "url": "https://benchlm.ai/benchmarks/omnisciencehallucinationrate",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/omnisciencehallucinationrate.md"
@@ -2882,7 +2882,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 3,
+      "displayableScoreCount": 4,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aafrontiercode2",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aafrontiercode2.md"
@@ -4104,7 +4104,7 @@
       "weight": 0.049696950303049686,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
-      "displayableScoreCount": 64,
+      "displayableScoreCount": 65,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/deepswe",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/deepswe.md"
@@ -4314,8 +4314,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 11,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/aaaime2025",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/aaaime2025.md"
+      "url": "https://benchlm.ai/benchmarks/aa-aime-2025",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/aa-aime-2025.md"
     },
     {
       "category": "math",
@@ -5898,7 +5898,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 24,
+      "displayableScoreCount": 25,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aamlcr",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aamlcr.md"
@@ -6680,8 +6680,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/vwt2klite",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/vwt2klite.md"
+      "url": "https://benchlm.ai/benchmarks/vwt2k-lite",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vwt2k-lite.md"
     },
     {
       "category": "multilingual",
@@ -6940,8 +6940,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 5,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/aabriefcaserubric",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/aabriefcaserubric.md"
+      "url": "https://benchlm.ai/benchmarks/aa-briefcase-rubric",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/aa-briefcase-rubric.md"
     },
     {
       "category": "agentic",
@@ -7382,8 +7382,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mcpatlasclaimcoverage",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mcpatlasclaimcoverage.md"
+      "url": "https://benchlm.ai/benchmarks/mcp-atlas-claim-coverage",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mcp-atlas-claim-coverage.md"
     },
     {
       "category": "agentic",
@@ -7512,8 +7512,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/toolathlonverifiedpass3",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/toolathlonverifiedpass3.md"
+      "url": "https://benchlm.ai/benchmarks/toolathlon-verified-pass-3",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/toolathlon-verified-pass-3.md"
     },
     {
       "category": "agentic",
@@ -7614,7 +7614,7 @@
       "weight": 0.035572750990743064,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
-      "displayableScoreCount": 50,
+      "displayableScoreCount": 51,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/terminal-bench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/terminal-bench.md"
@@ -7666,7 +7666,7 @@
       "weight": 0.02938679429243995,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
-      "displayableScoreCount": 15,
+      "displayableScoreCount": 16,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/terminal-bench-science",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/terminal-bench-science.md"
@@ -7770,7 +7770,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 24,
+      "displayableScoreCount": 25,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aabriefcaseelo",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aabriefcaseelo.md"
@@ -7822,7 +7822,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 24,
+      "displayableScoreCount": 25,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aaautomationbench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aaautomationbench.md"
@@ -8212,7 +8212,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 23,
+      "displayableScoreCount": 24,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aagdppdf",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aagdppdf.md"
@@ -8758,7 +8758,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 23,
+      "displayableScoreCount": 24,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/exploitgym",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/exploitgym.md"
@@ -8942,8 +8942,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/kimiclaw247",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/kimiclaw247.md"
+      "url": "https://benchlm.ai/benchmarks/kimi-claw-24-7",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/kimi-claw-24-7.md"
     },
     {
       "category": "agentic",
@@ -9202,8 +9202,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/agentslastexamlinux",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/agentslastexamlinux.md"
+      "url": "https://benchlm.ai/benchmarks/agents-last-exam-linux",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/agents-last-exam-linux.md"
     },
     {
       "category": "agentic",
@@ -10632,8 +10632,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/benchcad21withtools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/benchcad21withtools.md"
+      "url": "https://benchlm.ai/benchmarks/benchcad-2-1-with-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/benchcad-2-1-with-tools.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11124,7 +11124,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 109,
+      "displayableScoreCount": 110,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/mmmu-pro",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/mmmu-pro.md"
@@ -11282,8 +11282,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 6,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mathvisionpython",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mathvisionpython.md"
+      "url": "https://benchlm.ai/benchmarks/mathvision-python",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mathvision-python.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11412,8 +11412,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/perceptionbenchtools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/perceptionbenchtools.md"
+      "url": "https://benchlm.ai/benchmarks/perceptionbench-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/perceptionbench-tools.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11464,8 +11464,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 10,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mmmupropython",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mmmupropython.md"
+      "url": "https://benchlm.ai/benchmarks/mmmu-pro-python",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mmmu-pro-python.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11516,8 +11516,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/liquidextractjsonvalidity",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/liquidextractjsonvalidity.md"
+      "url": "https://benchlm.ai/benchmarks/liquid-extract-json-validity",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/liquid-extract-json-validity.md"
     },
     {
       "category": "multimodalGrounded",
@@ -12504,8 +12504,8 @@
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 18,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/charxivnotools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/charxivnotools.md"
+      "url": "https://benchlm.ai/benchmarks/charxiv-no-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/charxiv-no-tools.md"
     },
     {
       "category": "multimodalGrounded",
@@ -12712,8 +12712,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/kmmluhard",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/kmmluhard.md"
+      "url": "https://benchlm.ai/benchmarks/kmmlu-hard",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/kmmlu-hard.md"
     },
     {
       "category": "korean",
@@ -14174,6 +14174,214 @@
     {
       "category": "external",
       "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedImageRetrieval",
+      "name": "Image retrieval (Mistral Multimodal Embed report)",
+      "fullName": "Image retrieval (Mistral Multimodal Embed report)",
+      "description": "Mean recall@1 over six image–text retrieval datasets, from Mistral's comparison of open-weight multimodal encoders.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B/blob/4d0e936674cff0439f1727058fcf98fc15066090/README.md",
+      "paperTitle": "Mistral Multimodal Embed model card",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: image retrieval",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/image-retrieval-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/image-retrieval-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedImageClassification",
+      "name": "Image classification (Mistral Multimodal Embed report)",
+      "fullName": "Image classification (Mistral Multimodal Embed report)",
+      "description": "Mean zero-shot top-1 accuracy over 18 image classification datasets, from Mistral's comparison of open-weight multimodal encoders.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B/blob/4d0e936674cff0439f1727058fcf98fc15066090/README.md",
+      "paperTitle": "Mistral Multimodal Embed model card",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: image classification",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/image-classification-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/image-classification-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedVideoRetrieval",
+      "name": "Video retrieval (Mistral Multimodal Embed report)",
+      "fullName": "Video retrieval (Mistral Multimodal Embed report)",
+      "description": "Mean recall@1 over five text–video retrieval datasets, from Mistral's comparison of open-weight multimodal encoders.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B/blob/4d0e936674cff0439f1727058fcf98fc15066090/README.md",
+      "paperTitle": "Mistral Multimodal Embed model card",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: video retrieval",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/video-retrieval-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/video-retrieval-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedVideoClassification",
+      "name": "Video classification (Mistral Multimodal Embed report)",
+      "fullName": "Video classification (Mistral Multimodal Embed report)",
+      "description": "Mean zero-shot top-1 accuracy over eight video classification datasets, from Mistral's comparison of open-weight multimodal encoders.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://huggingface.co/mistralai/mistral-multimodal-embed-1B/blob/4d0e936674cff0439f1727058fcf98fc15066090/README.md",
+      "paperTitle": "Mistral Multimodal Embed model card",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: video classification",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/video-classification-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/video-classification-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedLongCaption",
+      "name": "Long-caption retrieval (Mistral Multimodal Embed report)",
+      "fullName": "Long-caption retrieval (Mistral Multimodal Embed report)",
+      "description": "Mean recall@1 on four long-caption retrieval sets (DOCCI, ActivityNet Captions, PVD, DiDeMo), from Mistral's encoder comparison.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://mistral.ai/news/mistral-multimodal-embed",
+      "paperTitle": "Mistral Multimodal Embed (Clipstral) launch",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: long-caption retrieval",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/long-caption-retrieval-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/long-caption-retrieval-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedXm3600All",
+      "name": "XM3600 all languages (Mistral Multimodal Embed report)",
+      "fullName": "XM3600 all languages (Mistral Multimodal Embed report)",
+      "description": "XM3600 image–text recall@1 over captions in all 36 languages, from Mistral's encoder comparison.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://mistral.ai/news/mistral-multimodal-embed",
+      "paperTitle": "Mistral Multimodal Embed (Clipstral) launch",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: multilingual image–text retrieval, All 36 languages",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/xm3600-all-languages-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/xm3600-all-languages-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedXm3600NonEnglish",
+      "name": "XM3600 non-English (Mistral Multimodal Embed report)",
+      "fullName": "XM3600 non-English (Mistral Multimodal Embed report)",
+      "description": "XM3600 image–text recall@1 over the 35 non-English languages, from Mistral's encoder comparison.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://mistral.ai/news/mistral-multimodal-embed",
+      "paperTitle": "Mistral Multimodal Embed (Clipstral) launch",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: multilingual image–text retrieval, 35 non-English languages",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/xm3600-non-english-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/xm3600-non-english-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "mmEmbedXm3600English",
+      "name": "XM3600 English (Mistral Multimodal Embed report)",
+      "fullName": "XM3600 English (Mistral Multimodal Embed report)",
+      "description": "XM3600 image–text recall@1 on English captions only, from Mistral's encoder comparison.",
+      "capabilityCategory": "multimodalGrounded",
+      "paperUrl": "https://mistral.ai/news/mistral-multimodal-embed",
+      "paperTitle": "Mistral Multimodal Embed (Clipstral) launch",
+      "authors": "Mistral",
+      "year": 2026,
+      "tasks": null,
+      "format": "Zero-shot embedding evaluation",
+      "difficulty": "Multimodal embedding: multilingual image–text retrieval, English",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 1,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/xm3600-english-mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/xm3600-english-mistral-multimodal-embed.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
       "benchmarkKey": "cookieBench",
       "name": "Cookie-Bench",
       "fullName": "Cookie-Bench: Continuous On-screen Key Interaction Evaluation for Web Generation",
@@ -14272,8 +14480,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/finsearchcompt3",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/finsearchcompt3.md"
+      "url": "https://benchlm.ai/benchmarks/finsearchcomp-t3",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/finsearchcomp-t3.md"
     },
     {
       "category": "external",
@@ -15544,7 +15752,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 18,
+      "displayableScoreCount": 19,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/exploitbench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/exploitbench.md"
@@ -15910,8 +16118,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/screenspotpropython",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/screenspotpropython.md"
+      "url": "https://benchlm.ai/benchmarks/screenspot-pro-python",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/screenspot-pro-python.md"
     },
     {
       "category": "external",
@@ -15962,8 +16170,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/enterprisebenchcorecraft",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/enterprisebenchcorecraft.md"
+      "url": "https://benchlm.ai/benchmarks/enterprisebench-corecraft",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/enterprisebench-corecraft.md"
     },
     {
       "category": "external",
@@ -16066,8 +16274,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 77,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mysterygamepuzzles",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mysterygamepuzzles.md"
+      "url": "https://benchlm.ai/benchmarks/mystery-game-puzzles",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mystery-game-puzzles.md"
     },
     {
       "category": "external",
@@ -16092,8 +16300,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 41,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/furnitureassembly",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/furnitureassembly.md"
+      "url": "https://benchlm.ai/benchmarks/furniture-assembly",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/furniture-assembly.md"
     },
     {
       "category": "external",
@@ -16118,8 +16326,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 34,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/ebrbench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/ebrbench.md"
+      "url": "https://benchlm.ai/benchmarks/ebr-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ebr-bench.md"
     },
     {
       "category": "external",
@@ -16170,8 +16378,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/epochautomationreports",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/epochautomationreports.md"
+      "url": "https://benchlm.ai/benchmarks/epoch-automation-reports",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/epoch-automation-reports.md"
     },
     {
       "category": "external",
@@ -16248,8 +16456,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/dayjobfinance",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/dayjobfinance.md"
+      "url": "https://benchlm.ai/benchmarks/dayjob-finance",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/dayjob-finance.md"
     },
     {
       "category": "external",
@@ -16636,7 +16844,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 15,
+      "displayableScoreCount": 16,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/secbenchpro",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/secbenchpro.md"
@@ -18666,8 +18874,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorcharxivextended",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorcharxivextended.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-charxiv-extended",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-charxiv-extended.md"
     },
     {
       "category": "external",
@@ -18744,8 +18952,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercoraalcrextended",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercoraalcrextended.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-aa-lcr-extended",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-aa-lcr-extended.md"
     },
     {
       "category": "external",
@@ -19758,8 +19966,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task22",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task22.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-22",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-22.md"
     },
     {
       "category": "external",
@@ -19784,8 +19992,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task23",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task23.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-23",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-23.md"
     },
     {
       "category": "external",
@@ -19810,8 +20018,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": true,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task48",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task48.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-48",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-48.md"
     },
     {
       "category": "external",
@@ -19862,8 +20070,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task64",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task64.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-64",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-64.md"
     },
     {
       "category": "external",
@@ -19888,8 +20096,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task25",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task25.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-25",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-25.md"
     },
     {
       "category": "external",
@@ -19914,8 +20122,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task30",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task30.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-30",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-30.md"
     },
     {
       "category": "external",
@@ -19940,8 +20148,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task31",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task31.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-31",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-31.md"
     },
     {
       "category": "external",
@@ -19966,8 +20174,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task32",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task32.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-32",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-32.md"
     },
     {
       "category": "external",
@@ -19992,8 +20200,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task33",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task33.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-33",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-33.md"
     },
     {
       "category": "external",
@@ -20070,8 +20278,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task45",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task45.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-45",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-45.md"
     },
     {
       "category": "external",
@@ -20096,8 +20304,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task57",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task57.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-57",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-57.md"
     },
     {
       "category": "external",
@@ -20174,8 +20382,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task12",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task12.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-12",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-12.md"
     },
     {
       "category": "external",
@@ -20200,8 +20408,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task28",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task28.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-28",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-28.md"
     },
     {
       "category": "external",
@@ -20252,8 +20460,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task38",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task38.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-38",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-38.md"
     },
     {
       "category": "external",
@@ -20278,8 +20486,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task39",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task39.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-39",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-39.md"
     },
     {
       "category": "external",
@@ -20304,8 +20512,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task40",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task40.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-40",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-40.md"
     },
     {
       "category": "external",
@@ -20356,8 +20564,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task42",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task42.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-42",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-42.md"
     },
     {
       "category": "external",
@@ -20382,8 +20590,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task59",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task59.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-59",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-59.md"
     },
     {
       "category": "external",
@@ -20538,8 +20746,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task61",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task61.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-61",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-61.md"
     },
     {
       "category": "external",
@@ -20590,8 +20798,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task2",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task2.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-2",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-2.md"
     },
     {
       "category": "external",
@@ -20668,8 +20876,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task62",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task62.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-62",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-62.md"
     },
     {
       "category": "external",
@@ -20720,8 +20928,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task10",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task10.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-10",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-10.md"
     },
     {
       "category": "external",
@@ -20746,8 +20954,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task24",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task24.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-24",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-24.md"
     },
     {
       "category": "external",
@@ -20772,8 +20980,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task26",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task26.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-26",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-26.md"
     },
     {
       "category": "external",
@@ -20798,8 +21006,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task27",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task27.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-27",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-27.md"
     },
     {
       "category": "external",
@@ -20824,8 +21032,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task51",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task51.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-51",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-51.md"
     },
     {
       "category": "external",
@@ -20850,8 +21058,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task52",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task52.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-52",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-52.md"
     },
     {
       "category": "external",
@@ -20876,8 +21084,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task53",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task53.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-53",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-53.md"
     },
     {
       "category": "external",
@@ -20902,8 +21110,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task54",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task54.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-54",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-54.md"
     },
     {
       "category": "external",
@@ -20928,8 +21136,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task55",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task55.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-55",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-55.md"
     },
     {
       "category": "external",
@@ -20954,8 +21162,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5vidorev3",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5vidorev3.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-vidore-v3",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-vidore-v3.md"
     },
     {
       "category": "external",
@@ -21032,8 +21240,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5vidorefinance",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5vidorefinance.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-vidore-finance",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-vidore-finance.md"
     },
     {
       "category": "external",
@@ -21058,8 +21266,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5parsedpdf",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5parsedpdf.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-parsed-pdf",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-parsed-pdf.md"
     },
     {
       "category": "external",
@@ -21084,8 +21292,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5fused",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5fused.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-fused",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-fused.md"
     },
     {
       "category": "external",
@@ -21110,8 +21318,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5pageimage",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5pageimage.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-page-image",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-page-image.md"
     },
     {
       "category": "external",
@@ -21136,8 +21344,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5european",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5european.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-european",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-european.md"
     },
     {
       "category": "external",
@@ -21162,8 +21370,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5japanese",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5japanese.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-japanese",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-japanese.md"
     },
     {
       "category": "external",
@@ -21214,8 +21422,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5korean",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5korean.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-korean",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-korean.md"
     },
     {
       "category": "external",
@@ -21240,8 +21448,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5arabic",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5arabic.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-arabic",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-arabic.md"
     },
     {
       "category": "external",
@@ -21266,8 +21474,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5farsi",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5farsi.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-farsi",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-farsi.md"
     },
     {
       "category": "external",
@@ -21292,8 +21500,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5hindi",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5hindi.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-hindi",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-hindi.md"
     },
     {
       "category": "external",
@@ -21318,8 +21526,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5bengali",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5bengali.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-bengali",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-bengali.md"
     },
     {
       "category": "external",
@@ -21344,8 +21552,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5telugu",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5telugu.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-telugu",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-telugu.md"
     },
     {
       "category": "external",
@@ -21370,8 +21578,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5indonesian",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5indonesian.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-indonesian",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-indonesian.md"
     },
     {
       "category": "external",
@@ -21396,8 +21604,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5thai",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5thai.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-thai",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-thai.md"
     },
     {
       "category": "external",
@@ -21422,8 +21630,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5throughput",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5throughput.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-throughput",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-throughput.md"
     },
     {
       "category": "external",
@@ -21448,8 +21656,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/cohereembed5crossmodel",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohereembed5crossmodel.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-embed-5-cross-model",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-embed-5-cross-model.md"
     },
     {
       "category": "external",
@@ -21474,8 +21682,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5vidorev3",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5vidorev3.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-vidore-v3",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-vidore-v3.md"
     },
     {
       "category": "external",
@@ -21500,8 +21708,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5beir",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5beir.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-beir",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-beir.md"
     },
     {
       "category": "external",
@@ -21552,8 +21760,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5nanomteb",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5nanomteb.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-nanomteb",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-nanomteb.md"
     },
     {
       "category": "external",
@@ -21578,8 +21786,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5parsedpdf",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5parsedpdf.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-parsed-pdf",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-parsed-pdf.md"
     },
     {
       "category": "external",
@@ -21604,8 +21812,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5spanish",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5spanish.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-spanish",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-spanish.md"
     },
     {
       "category": "external",
@@ -21630,8 +21838,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5french",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5french.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-french",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-french.md"
     },
     {
       "category": "external",
@@ -21656,8 +21864,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5german",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5german.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-german",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-german.md"
     },
     {
       "category": "external",
@@ -21682,8 +21890,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5arabic",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5arabic.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-arabic",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-arabic.md"
     },
     {
       "category": "external",
@@ -21708,8 +21916,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5japanese",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5japanese.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-japanese",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-japanese.md"
     },
     {
       "category": "external",
@@ -21734,8 +21942,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/coherererank5korean",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5korean.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-korean",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-korean.md"
     },
     {
       "category": "external",
@@ -21760,8 +21968,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": true,
-      "url": "https://benchlm.ai/benchmarks/coherererank5ecehumans",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5ecehumans.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-ece-humans",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-ece-humans.md"
     },
     {
       "category": "external",
@@ -21786,8 +21994,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": true,
-      "url": "https://benchlm.ai/benchmarks/coherererank5ecenist",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/coherererank5ecenist.md"
+      "url": "https://benchlm.ai/benchmarks/cohere-rerank-5-ece-nist",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cohere-rerank-5-ece-nist.md"
     },
     {
       "category": "external",
@@ -32037,8 +32245,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/dayjobfinance",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/dayjobfinance.md"
+      "url": "https://benchlm.ai/benchmarks/dayjob-finance",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/dayjob-finance.md"
     },
     {
       "category": "external",
@@ -33311,8 +33519,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/dayjobfinance",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/dayjobfinance.md"
+      "url": "https://benchlm.ai/benchmarks/dayjob-finance",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/dayjob-finance.md"
     },
     {
       "category": "external",
@@ -33363,8 +33571,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/enterprisebenchcorecraft",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/enterprisebenchcorecraft.md"
+      "url": "https://benchlm.ai/benchmarks/enterprisebench-corecraft",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/enterprisebench-corecraft.md"
     },
     {
       "category": "external",
@@ -33445,5 +33653,5 @@
       "markdownUrl": "https://benchlm.ai/md/benchmarks/riemannbench.md"
     }
   ],
-  "dataVersion": "sha256:65b5998074440159de9eef9a805b89edf000aafcf5b0e626118f1374fb28c4ad"
+  "dataVersion": "sha256:2ee51fbf31a91add17fbcd43e1f4dc114df995e427aa925715e5958df6cafe1b"
 }

@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-11-28T01:45:11.901Z",
+  "generatedAt": "2026-12-01T14:40:26.062Z",
   "sourceLastUpdated": "November 27, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
@@ -435,8 +435,8 @@
     }
   },
   "counts": {
-    "totalModels": 1037,
-    "canonicalModels": 870,
+    "totalModels": 1039,
+    "canonicalModels": 871,
     "rankingEligibleModels": 215
   },
   "items": [
@@ -18552,9 +18552,11 @@
         "familyName": "Step 5",
         "variantType": "preview",
         "snapshotLabel": "Preview",
-        "baseFamilyModelKey": "step-5-preview",
-        "relatedModelKeys": [],
-        "isCanonicalFamilyEntry": true,
+        "baseFamilyModelKey": "step-5",
+        "relatedModelKeys": [
+          "step-5"
+        ],
+        "isCanonicalFamilyEntry": false,
         "supersedesModelKey": null
       },
       "scores": {
@@ -18606,9 +18608,9 @@
         }
       },
       "coverage": {
-        "trustedBenchmarkCount": 26,
-        "verifiedBenchmarkCount": 26,
-        "rankableBenchmarkCount": 26,
+        "trustedBenchmarkCount": 25,
+        "verifiedBenchmarkCount": 25,
+        "rankableBenchmarkCount": 25,
         "generatedBenchmarkCount": 0,
         "scoreConfidence": 3
       },
@@ -23577,6 +23579,124 @@
         "multilingual": {},
         "instructionFollowing": {},
         "math": {}
+      }
+    },
+    {
+      "slug": "step-5",
+      "canonicalModelKey": "step-5",
+      "model": "Step 5",
+      "creator": "StepFun",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "displayScore": null,
+      "provisionalDisplayScore": 70,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/step-5",
+      "markdownUrl": "https://benchlm.ai/md/models/step-5.md",
+      "id": 1070,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "step-5",
+        "familyName": "Step 5",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "step-5",
+        "relatedModelKeys": [
+          "step-5-preview"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": "step-5-preview"
+      },
+      "scores": {
+        "displayScore": 70,
+        "overallScore": 70,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": 70,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": 75.8,
+          "knowledge": 71.1,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": 75.8,
+          "knowledge": 71.2,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 6,
+        "verifiedBenchmarkCount": 6,
+        "rankableBenchmarkCount": 6,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {
+          "aaBriefcaseElo": 1479,
+          "aaAutomationBench": 65.5,
+          "aaGdpPdf": 17.8,
+          "terminalBench41": 44.4,
+          "terminalBenchScience": 22.9,
+          "exploitGym": 19.91
+        },
+        "coding": {
+          "deepSwe": 74.8,
+          "aaFrontierCode2": 25.1
+        },
+        "reasoning": {
+          "aaMlcr": 32.8
+        },
+        "multimodalGrounded": {
+          "aaMmmuPro": 76
+        },
+        "knowledge": {
+          "artificialAnalysis": 40.4,
+          "aaOmniscienceIndex": 32.1,
+          "omniscienceAccuracy": 50.1,
+          "omniscienceHallucinationRate": 36.1
+        },
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {
+          "secBenchPro": 64.48,
+          "exploitBench": 65.24
+        }
       }
     },
     {
@@ -71251,6 +71371,109 @@
         "multilingual": {},
         "instructionFollowing": {},
         "math": {}
+      }
+    },
+    {
+      "slug": "mistral-multimodal-embed",
+      "canonicalModelKey": "mistral-multimodal-embed",
+      "model": "Mistral Multimodal Embed",
+      "creator": "Mistral",
+      "sourceType": "Open Weight",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "N/A",
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/mistral-multimodal-embed",
+      "markdownUrl": "https://benchlm.ai/md/models/mistral-multimodal-embed.md",
+      "id": 1069,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "mistral-multimodal-embed",
+        "familyName": "Mistral Multimodal Embed",
+        "variantType": "embedding",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": null,
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {
+          "mmEmbedImageRetrieval": 80.2,
+          "mmEmbedImageClassification": 79.2,
+          "mmEmbedVideoRetrieval": 64,
+          "mmEmbedVideoClassification": 57,
+          "mmEmbedLongCaption": 71.2,
+          "mmEmbedXm3600All": 59.7,
+          "mmEmbedXm3600NonEnglish": 59.7,
+          "mmEmbedXm3600English": 57.8
+        }
       }
     },
     {
@@ -139282,5 +139505,5 @@
       }
     }
   ],
-  "dataVersion": "sha256:9e4bfdf569f1368efd97ae31d60fede6e5a39f7e3d9aaafd8589d7a3fc2a2e84"
+  "dataVersion": "sha256:3b76f769f15d96b02d8221dfe83e81d948aa26fcdd8237c385d2157d9106dcf3"
 }

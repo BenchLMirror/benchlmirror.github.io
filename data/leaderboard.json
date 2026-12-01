@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-11-28T01:45:11.901Z",
+  "generatedAt": "2026-12-01T14:40:26.062Z",
   "sourceLastUpdated": "November 27, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
@@ -1465,7 +1465,7 @@
       "rankingMode": "bench-align-v5",
       "category": null,
       "categoryLabel": null,
-      "trustedBenchmarkCount": 26,
+      "trustedBenchmarkCount": 25,
       "scoreConfidence": 3
     },
     {
@@ -8656,7 +8656,7 @@
         "rankingMode": "bench-align-v5",
         "category": "agentic",
         "categoryLabel": "Agentic",
-        "trustedBenchmarkCount": 26,
+        "trustedBenchmarkCount": 25,
         "scoreConfidence": 3
       },
       {
@@ -14234,7 +14234,7 @@
         "rankingMode": "bench-align-v5",
         "category": "coding",
         "categoryLabel": "Coding",
-        "trustedBenchmarkCount": 26,
+        "trustedBenchmarkCount": 25,
         "scoreConfidence": 3
       },
       {
@@ -21070,7 +21070,7 @@
         "rankingMode": "bench-align-v5",
         "category": "reasoning",
         "categoryLabel": "Reasoning",
-        "trustedBenchmarkCount": 26,
+        "trustedBenchmarkCount": 25,
         "scoreConfidence": 3
       },
       {
@@ -26410,7 +26410,7 @@
         "rankingMode": "bench-align-v5",
         "category": "multimodalGrounded",
         "categoryLabel": "Multimodal & Grounded",
-        "trustedBenchmarkCount": 26,
+        "trustedBenchmarkCount": 25,
         "scoreConfidence": 3
       },
       {
@@ -30764,7 +30764,7 @@
         "rankingMode": "bench-align-v5",
         "category": "knowledge",
         "categoryLabel": "Knowledge",
-        "trustedBenchmarkCount": 26,
+        "trustedBenchmarkCount": 25,
         "scoreConfidence": 3
       },
       {
@@ -46381,5 +46381,5 @@
       }
     ]
   },
-  "dataVersion": "sha256:d17b02eb8197e5be214554dbf75ab732b2b5376190ad4caac17d2acedc254aff"
+  "dataVersion": "sha256:a7031b7cdc5ee5c7ecf4d40e9518831311d6ad9f3855826095f2e1a43b32c962"
 }
