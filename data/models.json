@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-06T05:00:51.853Z",
+  "generatedAt": "2026-12-07T05:37:34.132Z",
   "sourceLastUpdated": "December 6, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
@@ -445,8 +445,8 @@
     }
   },
   "counts": {
-    "totalModels": 1056,
-    "canonicalModels": 889,
+    "totalModels": 1108,
+    "canonicalModels": 919,
     "rankingEligibleModels": 218
   },
   "items": [
@@ -968,6 +968,7 @@
           "frontierMathV2Tiers13": 93.684
         },
         "external": {
+          "scale-ai4sci": 5.7,
           "shellBench": 62.3,
           "humanitysFirstExam": 84,
           "agenticRlBench": 14,
@@ -1235,6 +1236,7 @@
           "frontierMathV2Tier4": 87.805
         },
         "external": {
+          "scale-ai4sci": 3.7,
           "qualsBench": 1509,
           "gameArenaGo": 1580,
           "asciiArena": 1447,
@@ -4532,6 +4534,237 @@
       }
     },
     {
+      "slug": "muse-spark-1-1",
+      "canonicalModelKey": "muse-spark-1-1",
+      "model": "Muse Spark 1.1",
+      "creator": "Meta",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "displayScore": 59.2,
+      "provisionalDisplayScore": 73,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": "supported",
+      "scoreInterval90": {
+        "lower": 54.22,
+        "upper": 64.2
+      },
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
+      "rankingEligible": true,
+      "overallRank": 65,
+      "url": "https://benchlm.ai/models/muse-spark-1-1",
+      "markdownUrl": "https://benchlm.ai/md/models/muse-spark-1-1.md",
+      "id": 281,
+      "releaseDate": "2026-07-09",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "muse-spark",
+        "familyName": "Muse Spark",
+        "variantType": "1.1",
+        "snapshotLabel": "1.1",
+        "baseFamilyModelKey": "muse-spark-1-3",
+        "relatedModelKeys": [
+          "muse-spark-1-3",
+          "muse-spark-1-2",
+          "muse-spark"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": "muse-spark"
+      },
+      "scores": {
+        "displayScore": 73,
+        "overallScore": 73,
+        "rawOverallScore": 73,
+        "verifiedDisplayScore": 72,
+        "displayCategoryScores": {
+          "agentic": 67.7,
+          "coding": 61.6,
+          "reasoning": 77.5,
+          "multimodalGrounded": 78.4,
+          "knowledge": 87.3,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": 63.5,
+          "coding": 61.5,
+          "reasoning": 77.5,
+          "multimodalGrounded": 78.4,
+          "knowledge": 87.3,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": true,
+        "verifiedRankingEligible": false,
+        "overallRank": 65,
+        "categoryRanks": {
+          "agentic": 60,
+          "coding": 66,
+          "reasoning": 55,
+          "multimodalGrounded": 55,
+          "knowledge": 63,
+          "instructionFollowing": 44,
+          "math": 54
+        },
+        "categoryRankingEligible": {
+          "agentic": true,
+          "coding": true,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": true,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 32,
+        "verifiedBenchmarkCount": 32,
+        "rankableBenchmarkCount": 32,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 3
+      },
+      "benchmarks": {
+        "agentic": {
+          "gertLabs": 55.81,
+          "terminalBench21": 80,
+          "mcpAtlas": 88.1,
+          "toolathlon": 75.6,
+          "osWorldVerified": 80.8,
+          "webArenaVerified": 69,
+          "deepSearchQa": 84.9,
+          "cyberGym": 59,
+          "financeAgentV2": 57.2,
+          "deepSwe": 53.3,
+          "osWorld2": 14.2,
+          "jobBench": 54.7,
+          "cybench": 92.9,
+          "exploitGym": 0.8,
+          "gdpvalAaNormalized": 35.6,
+          "gdpvalAa": 1375,
+          "valsTerminalBench21": 69.3,
+          "aaAgenticIndex": 27.54
+        },
+        "coding": {
+          "terminalBench21": 80,
+          "swePro": 61.5,
+          "aaSciCode": 58.8,
+          "valsLiveCodeBench": 85.9,
+          "valsSweBench": 82,
+          "aaCodingIndex": 71.34
+        },
+        "reasoning": {
+          "mrcr1m": 54.1,
+          "lcr": 77.7,
+          "critpt": 15.1
+        },
+        "multimodalGrounded": {
+          "charxiv": 88.4,
+          "babyVision": 76.3,
+          "designArenaWebsite": 1312
+        },
+        "knowledge": {
+          "hle": 62.1,
+          "hleNoTools": 52.2,
+          "healthBenchProfessional": 59.3,
+          "artificialAnalysis": 33.73,
+          "aaGpqaDiamond": 89.8,
+          "aaHle": 46.2,
+          "aaOmniscienceIndex": 28.1,
+          "omniscienceAccuracy": 52.1,
+          "omniscienceHallucinationRate": 50,
+          "valsGpqaDiamond": 91.2,
+          "valsMmluPro": 88.7
+        },
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {
+          "nytConnections": 84.9,
+          "chessPuzzles": 34
+        }
+      },
+      "benchmarkSources": {
+        "agentic": {
+          "valsTerminalBench21": {
+            "publisher": "Vals AI",
+            "publisherUrl": "https://www.vals.ai/",
+            "sourceLabel": "Vals AI",
+            "sourceRole": "published-evaluation-results",
+            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
+            "datasetContentsIncluded": false,
+            "licenseGrantIncluded": false,
+            "label": "Vals AI: Terminal-Bench 2.1 leaderboard",
+            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
+            "benchmarkUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
+            "retrievedAt": null
+          }
+        },
+        "coding": {
+          "valsLiveCodeBench": {
+            "publisher": "Vals AI",
+            "publisherUrl": "https://www.vals.ai/",
+            "sourceLabel": "Vals AI",
+            "sourceRole": "published-evaluation-results",
+            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
+            "datasetContentsIncluded": false,
+            "licenseGrantIncluded": false,
+            "label": "Vals AI: LiveCodeBench leaderboard",
+            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
+            "benchmarkUrl": "https://www.vals.ai/benchmarks/lcb",
+            "retrievedAt": null
+          },
+          "valsSweBench": {
+            "publisher": "Vals AI",
+            "publisherUrl": "https://www.vals.ai/",
+            "sourceLabel": "Vals AI",
+            "sourceRole": "published-evaluation-results",
+            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
+            "datasetContentsIncluded": false,
+            "licenseGrantIncluded": false,
+            "label": "Vals AI: SWE-bench leaderboard",
+            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
+            "benchmarkUrl": "https://www.vals.ai/benchmarks/swebench",
+            "retrievedAt": null
+          }
+        },
+        "knowledge": {
+          "valsGpqaDiamond": {
+            "publisher": "Vals AI",
+            "publisherUrl": "https://www.vals.ai/",
+            "sourceLabel": "Vals AI",
+            "sourceRole": "published-evaluation-results",
+            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
+            "datasetContentsIncluded": false,
+            "licenseGrantIncluded": false,
+            "label": "Vals AI: GPQA Diamond leaderboard",
+            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
+            "benchmarkUrl": "https://www.vals.ai/benchmarks/gpqa",
+            "retrievedAt": null
+          },
+          "valsMmluPro": {
+            "publisher": "Vals AI",
+            "publisherUrl": "https://www.vals.ai/",
+            "sourceLabel": "Vals AI",
+            "sourceRole": "published-evaluation-results",
+            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
+            "datasetContentsIncluded": false,
+            "licenseGrantIncluded": false,
+            "label": "Vals AI: MMLU Pro leaderboard",
+            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
+            "benchmarkUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
+            "retrievedAt": null
+          }
+        }
+      }
+    },
+    {
       "slug": "gpt-5-5",
       "canonicalModelKey": "gpt-5-5",
       "model": "GPT-5.5",
@@ -4997,237 +5230,6 @@
             "label": "Vals AI: SWE-bench leaderboard",
             "url": "https://www.vals.ai/models/openai_gpt-5.3-codex",
             "benchmarkUrl": "https://www.vals.ai/benchmarks/swebench",
-            "retrievedAt": null
-          }
-        }
-      }
-    },
-    {
-      "slug": "muse-spark-1-1",
-      "canonicalModelKey": "muse-spark-1-1",
-      "model": "Muse Spark 1.1",
-      "creator": "Meta",
-      "sourceType": "Proprietary",
-      "reasoningType": "Reasoning",
-      "contextWindow": "1M",
-      "contextWindowTokens": 1000000,
-      "displayScore": 59.2,
-      "provisionalDisplayScore": 73,
-      "publicRankingMode": "bench-align-v5",
-      "evidenceStatus": "supported",
-      "scoreInterval90": {
-        "lower": 54.22,
-        "upper": 64.2
-      },
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
-      "rankingEligible": true,
-      "overallRank": 65,
-      "url": "https://benchlm.ai/models/muse-spark-1-1",
-      "markdownUrl": "https://benchlm.ai/md/models/muse-spark-1-1.md",
-      "id": 281,
-      "releaseDate": "2026-07-09",
-      "market": null,
-      "isRegional": false,
-      "family": {
-        "familyKey": "muse-spark",
-        "familyName": "Muse Spark",
-        "variantType": "1.1",
-        "snapshotLabel": "1.1",
-        "baseFamilyModelKey": "muse-spark-1-3",
-        "relatedModelKeys": [
-          "muse-spark-1-3",
-          "muse-spark-1-2",
-          "muse-spark"
-        ],
-        "isCanonicalFamilyEntry": false,
-        "supersedesModelKey": "muse-spark"
-      },
-      "scores": {
-        "displayScore": 73,
-        "overallScore": 73,
-        "rawOverallScore": 73,
-        "verifiedDisplayScore": 72,
-        "displayCategoryScores": {
-          "agentic": 67.7,
-          "coding": 61.6,
-          "reasoning": 77.5,
-          "multimodalGrounded": 78.4,
-          "knowledge": 87.3,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        },
-        "verifiedDisplayCategoryScores": {
-          "agentic": 63.5,
-          "coding": 61.5,
-          "reasoning": 77.5,
-          "multimodalGrounded": 78.4,
-          "knowledge": 87.3,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        }
-      },
-      "ranking": {
-        "rankingEligible": true,
-        "verifiedRankingEligible": false,
-        "overallRank": 65,
-        "categoryRanks": {
-          "agentic": 60,
-          "coding": 66,
-          "reasoning": 55,
-          "multimodalGrounded": 55,
-          "knowledge": 63,
-          "instructionFollowing": 44,
-          "math": 54
-        },
-        "categoryRankingEligible": {
-          "agentic": true,
-          "coding": true,
-          "reasoning": false,
-          "multimodalGrounded": false,
-          "knowledge": true,
-          "multilingual": false,
-          "instructionFollowing": false,
-          "math": false
-        }
-      },
-      "coverage": {
-        "trustedBenchmarkCount": 32,
-        "verifiedBenchmarkCount": 32,
-        "rankableBenchmarkCount": 32,
-        "generatedBenchmarkCount": 0,
-        "scoreConfidence": 3
-      },
-      "benchmarks": {
-        "agentic": {
-          "gertLabs": 55.81,
-          "terminalBench21": 80,
-          "mcpAtlas": 88.1,
-          "toolathlon": 75.6,
-          "osWorldVerified": 80.8,
-          "webArenaVerified": 69,
-          "deepSearchQa": 84.9,
-          "cyberGym": 59,
-          "financeAgentV2": 57.2,
-          "deepSwe": 53.3,
-          "osWorld2": 14.2,
-          "jobBench": 54.7,
-          "cybench": 92.9,
-          "exploitGym": 0.8,
-          "gdpvalAaNormalized": 35.6,
-          "gdpvalAa": 1375,
-          "valsTerminalBench21": 69.3,
-          "aaAgenticIndex": 27.54
-        },
-        "coding": {
-          "terminalBench21": 80,
-          "swePro": 61.5,
-          "aaSciCode": 58.8,
-          "valsLiveCodeBench": 85.9,
-          "valsSweBench": 82,
-          "aaCodingIndex": 71.34
-        },
-        "reasoning": {
-          "mrcr1m": 54.1,
-          "lcr": 77.7,
-          "critpt": 15.1
-        },
-        "multimodalGrounded": {
-          "charxiv": 88.4,
-          "babyVision": 76.3,
-          "designArenaWebsite": 1312
-        },
-        "knowledge": {
-          "hle": 62.1,
-          "hleNoTools": 52.2,
-          "healthBenchProfessional": 59.3,
-          "artificialAnalysis": 33.73,
-          "aaGpqaDiamond": 89.8,
-          "aaHle": 46.2,
-          "aaOmniscienceIndex": 28.1,
-          "omniscienceAccuracy": 52.1,
-          "omniscienceHallucinationRate": 50,
-          "valsGpqaDiamond": 91.2,
-          "valsMmluPro": 88.7
-        },
-        "multilingual": {},
-        "instructionFollowing": {},
-        "math": {},
-        "external": {
-          "nytConnections": 84.9,
-          "chessPuzzles": 34
-        }
-      },
-      "benchmarkSources": {
-        "agentic": {
-          "valsTerminalBench21": {
-            "publisher": "Vals AI",
-            "publisherUrl": "https://www.vals.ai/",
-            "sourceLabel": "Vals AI",
-            "sourceRole": "published-evaluation-results",
-            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
-            "datasetContentsIncluded": false,
-            "licenseGrantIncluded": false,
-            "label": "Vals AI: Terminal-Bench 2.1 leaderboard",
-            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
-            "benchmarkUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-            "retrievedAt": null
-          }
-        },
-        "coding": {
-          "valsLiveCodeBench": {
-            "publisher": "Vals AI",
-            "publisherUrl": "https://www.vals.ai/",
-            "sourceLabel": "Vals AI",
-            "sourceRole": "published-evaluation-results",
-            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
-            "datasetContentsIncluded": false,
-            "licenseGrantIncluded": false,
-            "label": "Vals AI: LiveCodeBench leaderboard",
-            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
-            "benchmarkUrl": "https://www.vals.ai/benchmarks/lcb",
-            "retrievedAt": null
-          },
-          "valsSweBench": {
-            "publisher": "Vals AI",
-            "publisherUrl": "https://www.vals.ai/",
-            "sourceLabel": "Vals AI",
-            "sourceRole": "published-evaluation-results",
-            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
-            "datasetContentsIncluded": false,
-            "licenseGrantIncluded": false,
-            "label": "Vals AI: SWE-bench leaderboard",
-            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
-            "benchmarkUrl": "https://www.vals.ai/benchmarks/swebench",
-            "retrievedAt": null
-          }
-        },
-        "knowledge": {
-          "valsGpqaDiamond": {
-            "publisher": "Vals AI",
-            "publisherUrl": "https://www.vals.ai/",
-            "sourceLabel": "Vals AI",
-            "sourceRole": "published-evaluation-results",
-            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
-            "datasetContentsIncluded": false,
-            "licenseGrantIncluded": false,
-            "label": "Vals AI: GPQA Diamond leaderboard",
-            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
-            "benchmarkUrl": "https://www.vals.ai/benchmarks/gpqa",
-            "retrievedAt": null
-          },
-          "valsMmluPro": {
-            "publisher": "Vals AI",
-            "publisherUrl": "https://www.vals.ai/",
-            "sourceLabel": "Vals AI",
-            "sourceRole": "published-evaluation-results",
-            "scope": "Published leaderboard aggregates and evaluation settings only. Dataset contents are not included.",
-            "datasetContentsIncluded": false,
-            "licenseGrantIncluded": false,
-            "label": "Vals AI: MMLU Pro leaderboard",
-            "url": "https://www.vals.ai/models/meta_muse_spark_1_1",
-            "benchmarkUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
             "retrievedAt": null
           }
         }
@@ -16167,6 +16169,7 @@
           "frontierMathV2Tier4": 100
         },
         "external": {
+          "scale-ai4sci": 20.3,
           "shellBench": 54.3,
           "frontierPhysics": 33.3,
           "gameArenaGo": 1611,
@@ -16662,6 +16665,7 @@
           "frontierMathV2Tier4": 100
         },
         "external": {
+          "scale-ai4sci": 24.3,
           "chartArena": 1514,
           "factsMultimodal": 54.9,
           "fpsArena": 1614,
@@ -16922,6 +16926,7 @@
           "frontierMathV2Tier4": 95
         },
         "external": {
+          "scale-ai4sci": 7.3,
           "fpsArena": 1570,
           "qualsBench": 1463,
           "shellBench": 51.3,
@@ -17318,6 +17323,7 @@
           "frontierMathV2Tier4": 95.122
         },
         "external": {
+          "scale-ai4sci": 11.7,
           "fpsArena": 1481,
           "qualsBench": 1596,
           "jokeArena": 1435,
@@ -17651,6 +17657,7 @@
           "frontierMathV2Tier4": 97.561
         },
         "external": {
+          "scale-ai4sci": 14.3,
           "chartArena": 1544,
           "factsMultimodal": 65,
           "medTerm90": 94.4,
@@ -19763,141 +19770,6 @@
       }
     },
     {
-      "slug": "apodex-1-1",
-      "canonicalModelKey": "apodex-1-1",
-      "model": "Apodex 1.1",
-      "creator": "Apodex",
-      "sourceType": "Proprietary",
-      "reasoningType": "Reasoning",
-      "contextWindow": "N/A",
-      "contextWindowTokens": 0,
-      "displayScore": 54,
-      "provisionalDisplayScore": 73,
-      "publicRankingMode": "bench-align-v5",
-      "evidenceStatus": "estimated",
-      "scoreInterval90": {
-        "lower": 37.15,
-        "upper": 70.89,
-        "scope": "posterior-calibrated-90-estimated",
-        "validatedFutureTruth": false,
-        "coverageValidated": false,
-        "simultaneousRosterCoverageValidated": false
-      },
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
-      "rankingEligible": true,
-      "overallRank": 82,
-      "url": "https://benchlm.ai/models/apodex-1-1",
-      "markdownUrl": "https://benchlm.ai/md/models/apodex-1-1.md",
-      "id": 406,
-      "releaseDate": "2026-08-24",
-      "market": null,
-      "isRegional": false,
-      "family": {
-        "familyKey": "apodex-1-1",
-        "familyName": "Apodex 1.1",
-        "variantType": "full-397b",
-        "snapshotLabel": "397B",
-        "baseFamilyModelKey": "apodex-1-1",
-        "relatedModelKeys": [
-          "apodex-1-1-mini"
-        ],
-        "isCanonicalFamilyEntry": true,
-        "supersedesModelKey": null
-      },
-      "scores": {
-        "displayScore": 73,
-        "overallScore": 73,
-        "rawOverallScore": 74,
-        "verifiedDisplayScore": 73,
-        "displayCategoryScores": {
-          "agentic": null,
-          "coding": 66.5,
-          "reasoning": 78.6,
-          "multimodalGrounded": 80.4,
-          "knowledge": 74.9,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        },
-        "verifiedDisplayCategoryScores": {
-          "agentic": null,
-          "coding": 66.4,
-          "reasoning": 78.6,
-          "multimodalGrounded": 80.4,
-          "knowledge": 75,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        }
-      },
-      "ranking": {
-        "rankingEligible": false,
-        "verifiedRankingEligible": false,
-        "overallRank": 82,
-        "categoryRanks": {
-          "agentic": 71,
-          "knowledge": 67
-        },
-        "categoryRankingEligible": {
-          "agentic": false,
-          "coding": false,
-          "reasoning": false,
-          "multimodalGrounded": false,
-          "knowledge": false,
-          "multilingual": false,
-          "instructionFollowing": false,
-          "math": false
-        }
-      },
-      "coverage": {
-        "trustedBenchmarkCount": 18,
-        "verifiedBenchmarkCount": 18,
-        "rankableBenchmarkCount": 18,
-        "generatedBenchmarkCount": 0,
-        "scoreConfidence": 2
-      },
-      "benchmarks": {
-        "agentic": {
-          "terminalBench21": 70.8,
-          "hleWithTools": 56.1,
-          "apexAgents": 38.5,
-          "deepSearchQa": 92.4,
-          "apexAgentsAa": 31.2,
-          "gdpvalAaNormalized": 34.4,
-          "gdpvalAa": 1273
-        },
-        "coding": {
-          "terminalBench21": 70.8,
-          "sweVerified": 77.7,
-          "aaSciCode": 45.5,
-          "aaCodingIndex": 60.76
-        },
-        "reasoning": {
-          "lcr": 79.3,
-          "critpt": 4.6
-        },
-        "multimodalGrounded": {
-          "aaMmmuPro": 79.2
-        },
-        "knowledge": {
-          "hle": 56.1,
-          "frontierScienceResearch": 63.3,
-          "bioMysteryBenchHumanDifficult": 35.3,
-          "aaGpqaDiamond": 86.4,
-          "aaHle": 34.1,
-          "aaOmniscienceIndex": -27.9,
-          "omniscienceAccuracy": 28.2,
-          "omniscienceHallucinationRate": 78,
-          "artificialAnalysis": 13.72
-        },
-        "multilingual": {},
-        "instructionFollowing": {},
-        "math": {
-          "imo2026": 30.5
-        }
-      }
-    },
-    {
       "slug": "gemini-3-6-flash",
       "canonicalModelKey": "gemini-3-6-flash",
       "model": "Gemini 3.6 Flash",
@@ -20390,6 +20262,141 @@
             "benchmarkUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
             "retrievedAt": null
           }
+        }
+      }
+    },
+    {
+      "slug": "apodex-1-1",
+      "canonicalModelKey": "apodex-1-1",
+      "model": "Apodex 1.1",
+      "creator": "Apodex",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "N/A",
+      "contextWindowTokens": 0,
+      "displayScore": 54,
+      "provisionalDisplayScore": 73,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": "estimated",
+      "scoreInterval90": {
+        "lower": 37.15,
+        "upper": 70.89,
+        "scope": "posterior-calibrated-90-estimated",
+        "validatedFutureTruth": false,
+        "coverageValidated": false,
+        "simultaneousRosterCoverageValidated": false
+      },
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
+      "rankingEligible": true,
+      "overallRank": 82,
+      "url": "https://benchlm.ai/models/apodex-1-1",
+      "markdownUrl": "https://benchlm.ai/md/models/apodex-1-1.md",
+      "id": 406,
+      "releaseDate": "2026-08-24",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "apodex-1-1",
+        "familyName": "Apodex 1.1",
+        "variantType": "full-397b",
+        "snapshotLabel": "397B",
+        "baseFamilyModelKey": "apodex-1-1",
+        "relatedModelKeys": [
+          "apodex-1-1-mini"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 73,
+        "overallScore": 73,
+        "rawOverallScore": 74,
+        "verifiedDisplayScore": 73,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": 66.5,
+          "reasoning": 78.6,
+          "multimodalGrounded": 80.4,
+          "knowledge": 74.9,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": 66.4,
+          "reasoning": 78.6,
+          "multimodalGrounded": 80.4,
+          "knowledge": 75,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": 82,
+        "categoryRanks": {
+          "agentic": 71,
+          "knowledge": 67
+        },
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 18,
+        "verifiedBenchmarkCount": 18,
+        "rankableBenchmarkCount": 18,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 2
+      },
+      "benchmarks": {
+        "agentic": {
+          "terminalBench21": 70.8,
+          "hleWithTools": 56.1,
+          "apexAgents": 38.5,
+          "deepSearchQa": 92.4,
+          "apexAgentsAa": 31.2,
+          "gdpvalAaNormalized": 34.4,
+          "gdpvalAa": 1273
+        },
+        "coding": {
+          "terminalBench21": 70.8,
+          "sweVerified": 77.7,
+          "aaSciCode": 45.5,
+          "aaCodingIndex": 60.76
+        },
+        "reasoning": {
+          "lcr": 79.3,
+          "critpt": 4.6
+        },
+        "multimodalGrounded": {
+          "aaMmmuPro": 79.2
+        },
+        "knowledge": {
+          "hle": 56.1,
+          "frontierScienceResearch": 63.3,
+          "bioMysteryBenchHumanDifficult": 35.3,
+          "aaGpqaDiamond": 86.4,
+          "aaHle": 34.1,
+          "aaOmniscienceIndex": -27.9,
+          "omniscienceAccuracy": 28.2,
+          "omniscienceHallucinationRate": 78,
+          "artificialAnalysis": 13.72
+        },
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {
+          "imo2026": 30.5
         }
       }
     },
@@ -55239,7 +55246,7 @@
       "canonicalModelKey": "ernie-5-5-flash-preview",
       "model": "ERNIE 5.5 Flash Preview",
       "creator": "Baidu",
-      "sourceType": "Pending",
+      "sourceType": "Open Weight",
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
@@ -71953,6 +71960,954 @@
       }
     },
     {
+      "slug": "0gm-2-0",
+      "canonicalModelKey": "0gm-2-0",
+      "model": "0GM-2.0",
+      "creator": "0G Labs",
+      "sourceType": "Proprietary",
+      "reasoningType": "Hybrid",
+      "contextWindow": "262144",
+      "contextWindowTokens": 262144,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/0gm-2-0",
+      "markdownUrl": "https://benchlm.ai/md/models/0gm-2-0.md",
+      "id": 1135,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "0gm-2-0",
+        "familyName": "0GM-2.0",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "0gm-2-0",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "ash-droid",
+      "canonicalModelKey": "ash-droid",
+      "model": "Ash-DROID",
+      "creator": "Multiverse Computing",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/ash-droid",
+      "markdownUrl": "https://benchlm.ai/md/models/ash-droid.md",
+      "id": 1104,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "ash",
+        "familyName": "Ash",
+        "variantType": "robotics",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "ash-droid",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "ash-libero",
+      "canonicalModelKey": "ash-libero",
+      "model": "Ash-LIBERO",
+      "creator": "Multiverse Computing",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/ash-libero",
+      "markdownUrl": "https://benchlm.ai/md/models/ash-libero.md",
+      "id": 1105,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "ash",
+        "familyName": "Ash",
+        "variantType": "robotics",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "ash-droid",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "flung-8b",
+      "canonicalModelKey": "flung-8b",
+      "model": "FLUNG 8B",
+      "creator": "Black Forest Labs",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/flung-8b",
+      "markdownUrl": "https://benchlm.ai/md/models/flung-8b.md",
+      "id": 1125,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "flung",
+        "familyName": "FLUNG",
+        "variantType": "language-flow",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "flung-8b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "nemotron-3-5-bolt-e2b",
+      "canonicalModelKey": "nemotron-3-5-bolt-e2b",
+      "model": "Nemotron 3.5 Bolt E2B",
+      "creator": "NVIDIA",
+      "sourceType": "Open Weight",
+      "reasoningType": "Reasoning",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/nemotron-3-5-bolt-e2b",
+      "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-bolt-e2b.md",
+      "id": 1132,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "nemotron-3-5-bolt-e2b",
+        "familyName": "Nemotron 3.5 Bolt E2B",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "nemotron-3-5-bolt-e2b",
+        "relatedModelKeys": [
+          "nemotron-3-5-bolt-e4b"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "sico-gui-0-8b",
+      "canonicalModelKey": "sico-gui-0-8b",
+      "model": "Sico-GUI-0.8B",
+      "creator": "Microsoft",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "262,144",
+      "contextWindowTokens": 262,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/sico-gui-0-8b",
+      "markdownUrl": "https://benchlm.ai/md/models/sico-gui-0-8b.md",
+      "id": 1129,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "sico-gui",
+        "familyName": "Sico-GUI",
+        "variantType": "computer-use",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "sico-gui-9b",
+        "relatedModelKeys": [
+          "sico-gui-9b",
+          "sico-gui-4b",
+          "sico-gui-2b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "sico-gui-2b",
+      "canonicalModelKey": "sico-gui-2b",
+      "model": "Sico-GUI-2B",
+      "creator": "Microsoft",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "262,144",
+      "contextWindowTokens": 262,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/sico-gui-2b",
+      "markdownUrl": "https://benchlm.ai/md/models/sico-gui-2b.md",
+      "id": 1128,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "sico-gui",
+        "familyName": "Sico-GUI",
+        "variantType": "computer-use",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "sico-gui-9b",
+        "relatedModelKeys": [
+          "sico-gui-9b",
+          "sico-gui-4b",
+          "sico-gui-0-8b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "sico-gui-4b",
+      "canonicalModelKey": "sico-gui-4b",
+      "model": "Sico-GUI-4B",
+      "creator": "Microsoft",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "262,144",
+      "contextWindowTokens": 262,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/sico-gui-4b",
+      "markdownUrl": "https://benchlm.ai/md/models/sico-gui-4b.md",
+      "id": 1127,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "sico-gui",
+        "familyName": "Sico-GUI",
+        "variantType": "computer-use",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "sico-gui-9b",
+        "relatedModelKeys": [
+          "sico-gui-9b",
+          "sico-gui-2b",
+          "sico-gui-0-8b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "sico-gui-9b",
+      "canonicalModelKey": "sico-gui-9b",
+      "model": "Sico-GUI-9B",
+      "creator": "Microsoft",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "262,144",
+      "contextWindowTokens": 262,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/sico-gui-9b",
+      "markdownUrl": "https://benchlm.ai/md/models/sico-gui-9b.md",
+      "id": 1126,
+      "releaseDate": "2026-12-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "sico-gui",
+        "familyName": "Sico-GUI",
+        "variantType": "computer-use",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "sico-gui-9b",
+        "relatedModelKeys": [
+          "sico-gui-4b",
+          "sico-gui-2b",
+          "sico-gui-0-8b"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "flux-3-1-image",
+      "canonicalModelKey": "flux-3-1-image",
+      "model": "FLUX 3.1 Image",
+      "creator": "Black Forest Labs",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/flux-3-1-image",
+      "markdownUrl": "https://benchlm.ai/md/models/flux-3-1-image.md",
+      "id": 1204,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "flux-3-1-image",
+        "familyName": "FLUX 3.1 Image",
+        "variantType": "image-model",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "flux-3-1-image",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "mai-transcribe-2-5",
       "canonicalModelKey": "mai-transcribe-2-5",
       "model": "MAI-Transcribe-2.5",
@@ -71984,6 +72939,762 @@
         "relatedModelKeys": [
           "mai-transcribe-2"
         ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "medgemma-2-26b-a4b-it",
+      "canonicalModelKey": "medgemma-2-26b-a4b-it",
+      "model": "MedGemma 2 26B-A4B IT",
+      "creator": "Google",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/medgemma-2-26b-a4b-it",
+      "markdownUrl": "https://benchlm.ai/md/models/medgemma-2-26b-a4b-it.md",
+      "id": 1121,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "medgemma-2",
+        "familyName": "MedGemma 2",
+        "variantType": "clinical-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "medgemma-2-26b-a4b-it",
+        "relatedModelKeys": [
+          "medgemma-2-e4b-it"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "medgemma-2-e4b-it",
+      "canonicalModelKey": "medgemma-2-e4b-it",
+      "model": "MedGemma 2 E4B IT",
+      "creator": "Google",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/medgemma-2-e4b-it",
+      "markdownUrl": "https://benchlm.ai/md/models/medgemma-2-e4b-it.md",
+      "id": 1122,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "medgemma-2",
+        "familyName": "MedGemma 2",
+        "variantType": "clinical-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "medgemma-2-26b-a4b-it",
+        "relatedModelKeys": [
+          "medgemma-2-26b-a4b-it"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "molmo-3-4b",
+      "canonicalModelKey": "molmo-3-4b",
+      "model": "Molmo 3 4B",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/molmo-3-4b",
+      "markdownUrl": "https://benchlm.ai/md/models/molmo-3-4b.md",
+      "id": 1111,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "molmo-3",
+        "familyName": "Molmo 3",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "molmo-3-8b",
+        "relatedModelKeys": [
+          "molmo-3-8b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "molmo-3-8b",
+      "canonicalModelKey": "molmo-3-8b",
+      "model": "Molmo 3 8B",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/molmo-3-8b",
+      "markdownUrl": "https://benchlm.ai/md/models/molmo-3-8b.md",
+      "id": 1110,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "molmo-3",
+        "familyName": "Molmo 3",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "molmo-3-8b",
+        "relatedModelKeys": [
+          "molmo-3-4b"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "paddleocr-vl-1-8",
+      "canonicalModelKey": "paddleocr-vl-1-8",
+      "model": "PaddleOCR-VL-1.8",
+      "creator": "Baidu",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/paddleocr-vl-1-8",
+      "markdownUrl": "https://benchlm.ai/md/models/paddleocr-vl-1-8.md",
+      "id": 1103,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "paddleocr-vl-1-8",
+        "familyName": "PaddleOCR-VL-1.8",
+        "variantType": "document-parsing",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "paddleocr-vl-1-8",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "qvac-visionpsy2-490m",
+      "canonicalModelKey": "qvac-visionpsy2-490m",
+      "model": "QVAC VisionPsy2 490M",
+      "creator": "Tether",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/qvac-visionpsy2-490m",
+      "markdownUrl": "https://benchlm.ai/md/models/qvac-visionpsy2-490m.md",
+      "id": 1109,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "qvac-visionpsy2",
+        "familyName": "QVAC VisionPsy2",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "qvac-visionpsy2-850m",
+        "relatedModelKeys": [
+          "qvac-visionpsy2-850m"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "qvac-visionpsy2-850m",
+      "canonicalModelKey": "qvac-visionpsy2-850m",
+      "model": "QVAC VisionPsy2 850M",
+      "creator": "Tether",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/qvac-visionpsy2-850m",
+      "markdownUrl": "https://benchlm.ai/md/models/qvac-visionpsy2-850m.md",
+      "id": 1108,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "qvac-visionpsy2",
+        "familyName": "QVAC VisionPsy2",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "qvac-visionpsy2-850m",
+        "relatedModelKeys": [
+          "qvac-visionpsy2-490m"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "sov-omni-1-mini",
+      "canonicalModelKey": "sov-omni-1-mini",
+      "model": "SOV-Omni-1-Mini",
+      "creator": "Salesforce",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/sov-omni-1-mini",
+      "markdownUrl": "https://benchlm.ai/md/models/sov-omni-1-mini.md",
+      "id": 1097,
+      "releaseDate": "2026-12-03",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "sov-omni-1-mini",
+        "familyName": "SOV-Omni-1-Mini",
+        "variantType": "audio",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "sov-omni-1-mini",
+        "relatedModelKeys": [],
         "isCanonicalFamilyEntry": true,
         "supersedesModelKey": null
       },
@@ -72534,6 +74245,1418 @@
       }
     },
     {
+      "slug": "molmoweb-2-27b",
+      "canonicalModelKey": "molmoweb-2-27b",
+      "model": "MolmoWeb 2 27B",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/molmoweb-2-27b",
+      "markdownUrl": "https://benchlm.ai/md/models/molmoweb-2-27b.md",
+      "id": 1112,
+      "releaseDate": "2026-12-02",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "molmoweb-2",
+        "familyName": "MolmoWeb 2",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "molmoweb-2-27b",
+        "relatedModelKeys": [
+          "molmoweb-2-9b",
+          "molmoweb-2-4b"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "molmoweb-2-4b",
+      "canonicalModelKey": "molmoweb-2-4b",
+      "model": "MolmoWeb 2 4B",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/molmoweb-2-4b",
+      "markdownUrl": "https://benchlm.ai/md/models/molmoweb-2-4b.md",
+      "id": 1114,
+      "releaseDate": "2026-12-02",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "molmoweb-2",
+        "familyName": "MolmoWeb 2",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "molmoweb-2-27b",
+        "relatedModelKeys": [
+          "molmoweb-2-27b",
+          "molmoweb-2-9b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "molmoweb-2-9b",
+      "canonicalModelKey": "molmoweb-2-9b",
+      "model": "MolmoWeb 2 9B",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/molmoweb-2-9b",
+      "markdownUrl": "https://benchlm.ai/md/models/molmoweb-2-9b.md",
+      "id": 1113,
+      "releaseDate": "2026-12-02",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "molmoweb-2",
+        "familyName": "MolmoWeb 2",
+        "variantType": "vision-language",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "molmoweb-2-27b",
+        "relatedModelKeys": [
+          "molmoweb-2-27b",
+          "molmoweb-2-4b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "dr-tulu-2-4b",
+      "canonicalModelKey": "dr-tulu-2-4b",
+      "model": "DR Tulu 2 4B",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/dr-tulu-2-4b",
+      "markdownUrl": "https://benchlm.ai/md/models/dr-tulu-2-4b.md",
+      "id": 1115,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "dr-tulu-2-4b",
+        "familyName": "DR Tulu 2 4B",
+        "variantType": "research-agent",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "dr-tulu-2-4b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "t-decision-1-0-8b",
+      "canonicalModelKey": "t-decision-1-0-8b",
+      "model": "T-Decision-1 0.8B",
+      "creator": "T-Tech",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/t-decision-1-0-8b",
+      "markdownUrl": "https://benchlm.ai/md/models/t-decision-1-0-8b.md",
+      "id": 1098,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "t-decision-1",
+        "familyName": "T-Decision-1",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "t-decision-1-27b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "t-decision-1-27b",
+      "canonicalModelKey": "t-decision-1-27b",
+      "model": "T-Decision-1 27B",
+      "creator": "T-Tech",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/t-decision-1-27b",
+      "markdownUrl": "https://benchlm.ai/md/models/t-decision-1-27b.md",
+      "id": 1102,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "t-decision-1",
+        "familyName": "T-Decision-1",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "t-decision-1-27b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "t-decision-1-2b",
+      "canonicalModelKey": "t-decision-1-2b",
+      "model": "T-Decision-1 2B",
+      "creator": "T-Tech",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/t-decision-1-2b",
+      "markdownUrl": "https://benchlm.ai/md/models/t-decision-1-2b.md",
+      "id": 1099,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "t-decision-1",
+        "familyName": "T-Decision-1",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "t-decision-1-27b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "t-decision-1-4b",
+      "canonicalModelKey": "t-decision-1-4b",
+      "model": "T-Decision-1 4B",
+      "creator": "T-Tech",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/t-decision-1-4b",
+      "markdownUrl": "https://benchlm.ai/md/models/t-decision-1-4b.md",
+      "id": 1100,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "t-decision-1",
+        "familyName": "T-Decision-1",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "t-decision-1-27b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "t-decision-1-9b",
+      "canonicalModelKey": "t-decision-1-9b",
+      "model": "T-Decision-1 9B",
+      "creator": "T-Tech",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/t-decision-1-9b",
+      "markdownUrl": "https://benchlm.ai/md/models/t-decision-1-9b.md",
+      "id": 1101,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "t-decision-1",
+        "familyName": "T-Decision-1",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "t-decision-1-27b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "unlimited-svg",
+      "canonicalModelKey": "unlimited-svg",
+      "model": "Unlimited-SVG",
+      "creator": "Baidu",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/unlimited-svg",
+      "markdownUrl": "https://benchlm.ai/md/models/unlimited-svg.md",
+      "id": 1142,
+      "releaseDate": "2026-12-01",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "unlimited-svg",
+        "familyName": "Unlimited-SVG",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "unlimited-svg",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "embeddingnandi-150m",
+      "canonicalModelKey": "embeddingnandi-150m",
+      "model": "EmbeddingNandi-150M",
+      "creator": "FrontiersMind",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "16,384",
+      "contextWindowTokens": 16,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/embeddingnandi-150m",
+      "markdownUrl": "https://benchlm.ai/md/models/embeddingnandi-150m.md",
+      "id": 1093,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "embeddingnandi",
+        "familyName": "EmbeddingNandi",
+        "variantType": "embedding",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "embeddingnandi-450m",
+        "relatedModelKeys": [
+          "embeddingnandi-450m"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "embeddingnandi-450m",
+      "canonicalModelKey": "embeddingnandi-450m",
+      "model": "EmbeddingNandi-450M",
+      "creator": "FrontiersMind",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "32,768",
+      "contextWindowTokens": 32,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/embeddingnandi-450m",
+      "markdownUrl": "https://benchlm.ai/md/models/embeddingnandi-450m.md",
+      "id": 1094,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "embeddingnandi",
+        "familyName": "EmbeddingNandi",
+        "variantType": "embedding",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "embeddingnandi-450m",
+        "relatedModelKeys": [
+          "embeddingnandi-150m"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "granite-docling-v2-2b",
+      "canonicalModelKey": "granite-docling-v2-2b",
+      "model": "Granite Docling V2 2B",
+      "creator": "IBM",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/granite-docling-v2-2b",
+      "markdownUrl": "https://benchlm.ai/md/models/granite-docling-v2-2b.md",
+      "id": 1106,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "granite-docling-v2",
+        "familyName": "Granite Docling V2",
+        "variantType": "document-parsing",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "granite-docling-v2-2b",
+        "relatedModelKeys": [
+          "granite-docling-v2-500m"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "granite-docling-v2-500m",
+      "canonicalModelKey": "granite-docling-v2-500m",
+      "model": "Granite Docling V2 500M",
+      "creator": "IBM",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/granite-docling-v2-500m",
+      "markdownUrl": "https://benchlm.ai/md/models/granite-docling-v2-500m.md",
+      "id": 1107,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "granite-docling-v2",
+        "familyName": "Granite Docling V2",
+        "variantType": "document-parsing",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "granite-docling-v2-2b",
+        "relatedModelKeys": [
+          "granite-docling-v2-2b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "granite-embedding-748m-vision-r2",
+      "canonicalModelKey": "granite-embedding-748m-vision-r2",
+      "model": "Granite Embedding 748M Vision R2",
+      "creator": "IBM",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/granite-embedding-748m-vision-r2",
+      "markdownUrl": "https://benchlm.ai/md/models/granite-embedding-748m-vision-r2.md",
+      "id": 1092,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "granite-embedding-748m-vision-r2",
+        "familyName": "Granite Embedding 748M Vision R2",
+        "variantType": "embedding",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "granite-embedding-748m-vision-r2",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "mistral-multimodal-embed",
       "canonicalModelKey": "mistral-multimodal-embed",
       "model": "Mistral Multimodal Embed",
@@ -72736,6 +75859,496 @@
       }
     },
     {
+      "slug": "olmicro-1-4b-base",
+      "canonicalModelKey": "olmicro-1-4b-base",
+      "model": "Olmicro 1.4B Base",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/olmicro-1-4b-base",
+      "markdownUrl": "https://benchlm.ai/md/models/olmicro-1-4b-base.md",
+      "id": 1117,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "olmicro",
+        "familyName": "Olmicro",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "olmicro-2-7b-base",
+        "relatedModelKeys": [
+          "olmicro-2-7b-base",
+          "olmicro-810m-base",
+          "olmicro-450m-base",
+          "olmicro-275m-base"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "olmicro-2-7b-base",
+      "canonicalModelKey": "olmicro-2-7b-base",
+      "model": "Olmicro 2.7B Base",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/olmicro-2-7b-base",
+      "markdownUrl": "https://benchlm.ai/md/models/olmicro-2-7b-base.md",
+      "id": 1116,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "olmicro",
+        "familyName": "Olmicro",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "olmicro-2-7b-base",
+        "relatedModelKeys": [
+          "olmicro-1-4b-base",
+          "olmicro-810m-base",
+          "olmicro-450m-base",
+          "olmicro-275m-base"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "olmicro-275m-base",
+      "canonicalModelKey": "olmicro-275m-base",
+      "model": "Olmicro 275M Base",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/olmicro-275m-base",
+      "markdownUrl": "https://benchlm.ai/md/models/olmicro-275m-base.md",
+      "id": 1120,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "olmicro",
+        "familyName": "Olmicro",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "olmicro-2-7b-base",
+        "relatedModelKeys": [
+          "olmicro-2-7b-base",
+          "olmicro-1-4b-base",
+          "olmicro-810m-base",
+          "olmicro-450m-base"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "olmicro-450m-base",
+      "canonicalModelKey": "olmicro-450m-base",
+      "model": "Olmicro 450M Base",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/olmicro-450m-base",
+      "markdownUrl": "https://benchlm.ai/md/models/olmicro-450m-base.md",
+      "id": 1119,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "olmicro",
+        "familyName": "Olmicro",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "olmicro-2-7b-base",
+        "relatedModelKeys": [
+          "olmicro-2-7b-base",
+          "olmicro-1-4b-base",
+          "olmicro-810m-base",
+          "olmicro-275m-base"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "olmicro-810m-base",
+      "canonicalModelKey": "olmicro-810m-base",
+      "model": "Olmicro 810M Base",
+      "creator": "Ai2",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/olmicro-810m-base",
+      "markdownUrl": "https://benchlm.ai/md/models/olmicro-810m-base.md",
+      "id": 1118,
+      "releaseDate": "2026-11-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "olmicro",
+        "familyName": "Olmicro",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "olmicro-2-7b-base",
+        "relatedModelKeys": [
+          "olmicro-2-7b-base",
+          "olmicro-1-4b-base",
+          "olmicro-450m-base",
+          "olmicro-275m-base"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "liquid-d1-3-ultra",
       "canonicalModelKey": "liquid-d1-3-ultra",
       "model": "d1.3-ultra",
@@ -72833,6 +76446,194 @@
         "external": {
           "aaDecisionIndexV2": 76.4
         }
+      }
+    },
+    {
+      "slug": "alibaba-decision-model",
+      "canonicalModelKey": "alibaba-decision-model",
+      "model": "Alibaba Decision Model",
+      "creator": "Alibaba",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": "268,288",
+      "contextWindowTokens": 268,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/alibaba-decision-model",
+      "markdownUrl": "https://benchlm.ai/md/models/alibaba-decision-model.md",
+      "id": 1123,
+      "releaseDate": "2026-11-25",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "alibaba-decision-model",
+        "familyName": "Alibaba Decision Model",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "alibaba-decision-model",
+        "relatedModelKeys": [
+          "alibaba-decision-model-preview"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "qwen-audio-3-1-live",
+      "canonicalModelKey": "qwen-audio-3-1-live",
+      "model": "Qwen-Audio-3.1-Live",
+      "creator": "Alibaba",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/qwen-audio-3-1-live",
+      "markdownUrl": "https://benchlm.ai/md/models/qwen-audio-3-1-live.md",
+      "id": 1130,
+      "releaseDate": "2026-11-23",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "qwen-audio-3-1-live",
+        "familyName": "Qwen-Audio-3.1-Live",
+        "variantType": "realtime-speech",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "qwen-audio-3-1-live",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
       }
     },
     {
@@ -74211,6 +78012,192 @@
           "aaDecisionWildGuardTest": 94.9,
           "aaDecisionIndexV2": 62
         }
+      }
+    },
+    {
+      "slug": "gpt-image-2-6-flare",
+      "canonicalModelKey": "gpt-image-2-6-flare",
+      "model": "GPT Image 2.6 Flare",
+      "creator": "OpenAI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gpt-image-2-6-flare",
+      "markdownUrl": "https://benchlm.ai/md/models/gpt-image-2-6-flare.md",
+      "id": 1203,
+      "releaseDate": "2026-11-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gpt-image-2-6-flare",
+        "familyName": "GPT Image 2.6 Flare",
+        "variantType": "image-model",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gpt-image-2-6-flare",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "gpt-image-2-6-sunburst",
+      "canonicalModelKey": "gpt-image-2-6-sunburst",
+      "model": "GPT Image 2.6 Sunburst",
+      "creator": "OpenAI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gpt-image-2-6-sunburst",
+      "markdownUrl": "https://benchlm.ai/md/models/gpt-image-2-6-sunburst.md",
+      "id": 1202,
+      "releaseDate": "2026-11-04",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gpt-image-2-6-sunburst",
+        "familyName": "GPT Image 2.6 Sunburst",
+        "variantType": "image-model",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gpt-image-2-6-sunburst",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
       }
     },
     {
@@ -79314,6 +83301,99 @@
       }
     },
     {
+      "slug": "gemini-nano-banana-2-1",
+      "canonicalModelKey": "gemini-nano-banana-2-1",
+      "model": "Nano Banana 2.1",
+      "creator": "Google",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gemini-nano-banana-2-1",
+      "markdownUrl": "https://benchlm.ai/md/models/gemini-nano-banana-2-1.md",
+      "id": 1201,
+      "releaseDate": "2026-10-06",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gemini-nano-banana-2-1",
+        "familyName": "Nano Banana 2.1",
+        "variantType": "image-model",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gemini-nano-banana-2-1",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "cloudflare-clef",
       "canonicalModelKey": "cloudflare-clef",
       "model": "Clef",
@@ -80744,6 +84824,101 @@
         "relatedModelKeys": [
           "minimax-m3",
           "minimax-m3-1-flash"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "alibaba-decision-model-preview",
+      "canonicalModelKey": "alibaba-decision-model-preview",
+      "model": "Alibaba Decision Model Preview",
+      "creator": "Alibaba",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": "65,536",
+      "contextWindowTokens": 65,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/alibaba-decision-model-preview",
+      "markdownUrl": "https://benchlm.ai/md/models/alibaba-decision-model-preview.md",
+      "id": 1124,
+      "releaseDate": "2026-09-24",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "alibaba-decision-model",
+        "familyName": "Alibaba Decision Model",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "alibaba-decision-model",
+        "relatedModelKeys": [
+          "alibaba-decision-model"
         ],
         "isCanonicalFamilyEntry": false,
         "supersedesModelKey": null
@@ -91207,6 +95382,99 @@
         "variantType": "base",
         "snapshotLabel": null,
         "baseFamilyModelKey": "parakeet-tdt-0-6b-v3",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "codestral-25-08",
+      "canonicalModelKey": "codestral-25-08",
+      "model": "Codestral 25.08",
+      "creator": "Mistral",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": "128K",
+      "contextWindowTokens": 128000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/codestral-25-08",
+      "markdownUrl": "https://benchlm.ai/md/models/codestral-25-08.md",
+      "id": 1091,
+      "releaseDate": "2025-07-30",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "codestral-25-08",
+        "familyName": "Codestral 25.08",
+        "variantType": "code-completion",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "codestral-25-08",
         "relatedModelKeys": [],
         "isCanonicalFamilyEntry": true,
         "supersedesModelKey": null
@@ -107334,6 +111602,99 @@
       }
     },
     {
+      "slug": "fujitsu-kozuchi-photon-35b-a3b",
+      "canonicalModelKey": "fujitsu-kozuchi-photon-35b-a3b",
+      "model": "Fujitsu Kozuchi PHOTON 35B A3B",
+      "creator": "Fujitsu",
+      "sourceType": "Pending",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/fujitsu-kozuchi-photon-35b-a3b",
+      "markdownUrl": "https://benchlm.ai/md/models/fujitsu-kozuchi-photon-35b-a3b.md",
+      "id": 1089,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "fujitsu-kozuchi-photon-35b-a3b",
+        "familyName": "Fujitsu Kozuchi PHOTON 35B A3B",
+        "variantType": "metadata",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "fujitsu-kozuchi-photon-35b-a3b",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "native-judgebench-gemini-1-5-pro-solver",
       "canonicalModelKey": "native-judgebench-gemini-1-5-pro-solver",
       "model": "Gemini-1.5-pro Solver (JudgeBench)",
@@ -108812,6 +113173,102 @@
           "retrievedAt": "2026-10-01"
         }
       ]
+    },
+    {
+      "slug": "gpt-6-2-cyber",
+      "canonicalModelKey": "gpt-6-2-cyber",
+      "model": "GPT-6.2 Cyber",
+      "creator": "OpenAI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gpt-6-2-cyber",
+      "markdownUrl": "https://benchlm.ai/md/models/gpt-6-2-cyber.md",
+      "id": 1088,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gpt-6-2",
+        "familyName": "GPT-6.2",
+        "variantType": "cyber",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gpt-6-2-astra",
+        "relatedModelKeys": [
+          "gpt-6-cyber",
+          "gpt-6-2-astra"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
     },
     {
       "slug": "native-belebele-gpt3-5-turbo-unk-zero-shot",
@@ -123909,6 +128366,99 @@
       }
     },
     {
+      "slug": "mistral-crashtral",
+      "canonicalModelKey": "mistral-crashtral",
+      "model": "Mistral Crash Dynamics (Crashtral)",
+      "creator": "Mistral",
+      "sourceType": "Pending",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/mistral-crashtral",
+      "markdownUrl": "https://benchlm.ai/md/models/mistral-crashtral.md",
+      "id": 1090,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "mistral-crashtral",
+        "familyName": "Mistral Crash Dynamics (Crashtral)",
+        "variantType": "physics",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "mistral-crashtral",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "native-ragtruth-mistral-7b-instruct-ragtruth-generator",
       "canonicalModelKey": "native-ragtruth-mistral-7b-instruct-ragtruth-generator",
       "model": "Mistral-7B-Instruct (RAGTruth generator)",
@@ -124440,6 +128990,192 @@
         "variantType": "base",
         "snapshotLabel": null,
         "baseFamilyModelKey": "moonshine-tiny",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "nemotron-3-5-decision",
+      "canonicalModelKey": "nemotron-3-5-decision",
+      "model": "Nemotron 3.5 Decision",
+      "creator": "NVIDIA",
+      "sourceType": "Pending",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/nemotron-3-5-decision",
+      "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-decision.md",
+      "id": 1095,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "nemotron-3-5-decision",
+        "familyName": "Nemotron 3.5 Decision",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "nemotron-3-5-decision",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "nemotron-4-super",
+      "canonicalModelKey": "nemotron-4-super",
+      "model": "Nemotron 4 Super",
+      "creator": "NVIDIA",
+      "sourceType": "Pending",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/nemotron-4-super",
+      "markdownUrl": "https://benchlm.ai/md/models/nemotron-4-super.md",
+      "id": 1096,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "nemotron-4-super",
+        "familyName": "Nemotron 4 Super",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "nemotron-4-super",
         "relatedModelKeys": [],
         "isCanonicalFamilyEntry": true,
         "supersedesModelKey": null
@@ -127883,6 +132619,196 @@
           "retrievedAt": "2026-10-01"
         }
       ]
+    },
+    {
+      "slug": "qwen-audio-3-1-jev",
+      "canonicalModelKey": "qwen-audio-3-1-jev",
+      "model": "Qwen-Audio-3.1-Jev",
+      "creator": "Alibaba",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/qwen-audio-3-1-jev",
+      "markdownUrl": "https://benchlm.ai/md/models/qwen-audio-3-1-jev.md",
+      "id": 1140,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "qwen-audio-3-1-jev",
+        "familyName": "Qwen-Audio-3.1-Jev",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "qwen-audio-3-1-jev",
+        "relatedModelKeys": [
+          "qwen-audio-3-1-jev-tiny"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "qwen-audio-3-1-jev-tiny",
+      "canonicalModelKey": "qwen-audio-3-1-jev-tiny",
+      "model": "Qwen-Audio-3.1-Jev-Tiny",
+      "creator": "Alibaba",
+      "sourceType": "Open Weight",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/qwen-audio-3-1-jev-tiny",
+      "markdownUrl": "https://benchlm.ai/md/models/qwen-audio-3-1-jev-tiny.md",
+      "id": 1141,
+      "releaseDate": null,
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "qwen-audio-3-1-jev",
+        "familyName": "Qwen-Audio-3.1-Jev",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "qwen-audio-3-1-jev",
+        "relatedModelKeys": [
+          "qwen-audio-3-1-jev"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
     },
     {
       "slug": "native-judgebench-qwen3-nemotron-32b-genrm-principle",
@@ -141385,5 +146311,5 @@
       }
     }
   ],
-  "dataVersion": "sha256:d720a2263c908a708bc424be4b7f09a02e285a69d98e6c108dc79bb79f5b9969"
+  "dataVersion": "sha256:265462ae85ae1789849e218d65945b7f18f9fc46da07fe189e9f26a9a794ac68"
 }

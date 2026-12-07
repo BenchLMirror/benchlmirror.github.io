@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-06T05:00:51.853Z",
+  "generatedAt": "2026-12-07T05:37:34.132Z",
   "sourceLastUpdated": "December 6, 2026",
   "sourceFiles": [
     "src/data/benchmark_descriptions.json",
@@ -424,7 +424,7 @@
   },
   "counts": {
     "categories": 10,
-    "benchmarks": 984
+    "benchmarks": 985
   },
   "items": [
     {
@@ -1473,7 +1473,7 @@
       "benchmarkKey": "artificialAnalysis",
       "name": "Artificial Analysis Intelligence Index",
       "fullName": "Artificial Analysis Intelligence Index",
-      "description": "Artificial Analysis describes itself as an independent AI benchmarking company. Its Intelligence Index combines the company's own evaluations of AI models into one score per model. BenchLM compiles reported index scores, which can come from different index versions, and shows them for reference only.",
+      "description": "Artificial Analysis publishes the current Intelligence Index. Scores from different index versions are not directly comparable. BenchLM links to the publisher and does not use this index in its overall rankings.",
       "capabilityCategory": "knowledge",
       "paperUrl": "https://artificialanalysis.ai/",
       "paperTitle": "Artificial Analysis",
@@ -12932,6 +12932,32 @@
       "lowerIsBetter": true,
       "url": "https://benchlm.ai/benchmarks/scale-adversarial-robustness",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/scale-adversarial-robustness.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "scale-ai4sci",
+      "name": "AI4Sci-Bench",
+      "fullName": "AI4Sci-Bench: End-to-End Real Lab Science Tasks for AI Agents",
+      "description": "AI4Sci-Bench, from Scale Labs, hands an AI agent the raw files a research group starts from, such as a camera recording, a set of spectra or a simulator, and asks for the result that group's own expert would produce. The agent gets no method and no help, and works alone for 1.5 to 8 hours.",
+      "capabilityCategory": "agentic",
+      "paperUrl": "https://labs.scale.com/papers/ai4sci",
+      "paperTitle": "AI4Sci-Bench paper (Scale Labs)",
+      "authors": "Scale AI with research groups at more than ten universities, institutes and national laboratories",
+      "year": "2026",
+      "tasks": "100 tasks (20 known answer, 41 expert workflow, 39 open problem), three attempts each",
+      "format": "Agent works alone in a sandbox for 1.5 to 8 hours; a sealed verifier re-runs its code against expert references",
+      "difficulty": "End-to-end computational science from raw lab data",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 7,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/scale-ai4sci",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/scale-ai4sci.md"
     },
     {
       "category": "external",
@@ -34209,5 +34235,5 @@
       "markdownUrl": "https://benchlm.ai/md/benchmarks/riemannbench.md"
     }
   ],
-  "dataVersion": "sha256:d77aa00e96d59f4e2dedacf7914e0df103f6df9b318c126513aba911761f2f88"
+  "dataVersion": "sha256:e2e7143f7b2f8d3f2787b728a1fe5471f33d8eb98ae79961a4a7453c58d26fd7"
 }

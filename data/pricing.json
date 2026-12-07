@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-06T05:00:51.853Z",
+  "generatedAt": "2026-12-07T05:37:34.132Z",
   "sourceLastUpdated": "December 4, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -4099,14 +4099,14 @@
       "slug": "ernie-5-5-flash-preview",
       "model": "ERNIE 5.5 Flash Preview",
       "creator": "Baidu",
-      "sourceType": "Pending",
+      "sourceType": "Open Weight",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
       "inputPrice": null,
       "outputPrice": null,
       "cachedInputPrice": null,
       "trainingPrice": null,
-      "note": "Baidu's launch coverage on November 11, 2026 gives first-party Qianfan pricing in CNY only: ¥2 input and ¥8 output per million tokens at peak hours, ¥1 and ¥4 off-peak, with a limited-time 50% discount. The Qianfan model page needs a Baidu Cloud sign-in, so BenchLM has not read the rate card itself. BenchLM leaves the USD fields unavailable because it does not convert a non-USD first-party price. Baidu also serves the model free on OpenRouter (baidu/ernie-5.5-flash-preview:free, rate-limited); OpenRouter lists a paid route with no provider yet. Weights are due under Apache 2.0 by November 25, 2026.",
+      "note": "Baidu's launch coverage on November 11, 2026 gives first-party Qianfan pricing in CNY only: ¥2 input and ¥8 output per million tokens at peak hours, ¥1 and ¥4 off-peak, with a limited-time 50% discount. The Qianfan model page needs a Baidu Cloud sign-in, so BenchLM has not read the rate card itself. BenchLM leaves the USD fields unavailable because it does not convert a non-USD first-party price. Baidu also serves the model free on OpenRouter (baidu/ernie-5.5-flash-preview:free, rate-limited); OpenRouter lists a paid route with no provider yet. Baidu now publishes the Preview weights under Apache 2.0; this does not change the unavailable first-party USD rates.",
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": null,
@@ -16622,7 +16622,7 @@
       "outputPrice": 0,
       "cachedInputPrice": null,
       "trainingPrice": null,
-      "note": "Qwen publishes Qwen4-35B-A3B under Apache-2.0 for self-hosting. The model card says it will be served on Qwen Cloud as qwen4-35b-a3b and that the API is coming soon; Qwen Cloud's API pricing page did not list it on December 4, 2026. BenchLM represents the open-weight row as self-host/free-per-token before infrastructure costs until a first-party rate is published.",
+      "note": "This row represents the Apache 2.0 self-hosted checkpoint, before infrastructure costs. Hosted qwen4-35b-a3b is documented by Qwen Cloud and Alibaba Cloud Model Studio. Region and deployment scope determine Model Studio rates; no single worldwide hosted rate is recorded.",
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 52.3,
@@ -20034,5 +20034,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:7e17456819018e60d3517ace2ba8bb49ca48a1370d3761899381ff6cdde3890e"
+  "dataVersion": "sha256:73b4e5cdd4b7515965f8e25fd2d2d09d8bb4d4b201bf71ccb21a8460b334df8d"
 }
