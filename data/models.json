@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-07T05:37:34.132Z",
+  "generatedAt": "2026-12-07T21:39:33.265Z",
   "sourceLastUpdated": "December 6, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
@@ -445,8 +445,8 @@
     }
   },
   "counts": {
-    "totalModels": 1108,
-    "canonicalModels": 919,
+    "totalModels": 1111,
+    "canonicalModels": 921,
     "rankingEligibleModels": 218
   },
   "items": [
@@ -71957,6 +71957,293 @@
         "multilingual": {},
         "instructionFollowing": {},
         "math": {}
+      }
+    },
+    {
+      "slug": "cohere-transcribe-2",
+      "canonicalModelKey": "cohere-transcribe-2",
+      "model": "Cohere Transcribe 2",
+      "creator": "Cohere",
+      "sourceType": "Open Weight",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "N/A",
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/cohere-transcribe-2",
+      "markdownUrl": "https://benchlm.ai/md/models/cohere-transcribe-2.md",
+      "id": 1205,
+      "releaseDate": "2026-12-07",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "cohere-transcribe-2",
+        "familyName": "Cohere Transcribe 2",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "cohere-transcribe-2",
+        "relatedModelKeys": [
+          "cohere-transcribe-2-nano",
+          "cohere-transcribe-03-2026",
+          "cohere-transcribe-arabic-07-2026"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "cohere-transcribe-2-nano",
+      "canonicalModelKey": "cohere-transcribe-2-nano",
+      "model": "Cohere Transcribe 2 Nano",
+      "creator": "Cohere",
+      "sourceType": "Open Weight",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "N/A",
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/cohere-transcribe-2-nano",
+      "markdownUrl": "https://benchlm.ai/md/models/cohere-transcribe-2-nano.md",
+      "id": 1206,
+      "releaseDate": "2026-12-07",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "cohere-transcribe-2-nano",
+        "familyName": "Cohere Transcribe 2 Nano",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "cohere-transcribe-2-nano",
+        "relatedModelKeys": [
+          "cohere-transcribe-2",
+          "cohere-transcribe-03-2026"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "subq-snap-1-3",
+      "canonicalModelKey": "subq-snap-1-3",
+      "model": "SubQ Snap 1.3",
+      "creator": "Subquadratic",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": "384K",
+      "contextWindowTokens": 384000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/subq-snap-1-3",
+      "markdownUrl": "https://benchlm.ai/md/models/subq-snap-1-3.md",
+      "id": 1250,
+      "releaseDate": "2026-12-07",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "subq-snap",
+        "familyName": "SubQ Snap",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "subq-snap-1-3",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {}
       }
     },
     {
@@ -146311,5 +146598,5 @@
       }
     }
   ],
-  "dataVersion": "sha256:265462ae85ae1789849e218d65945b7f18f9fc46da07fe189e9f26a9a794ac68"
+  "dataVersion": "sha256:43a777ba9ddef1fc6c388f1a5938bc1ae15026e29064a176f7f8073a7c29d63e"
 }

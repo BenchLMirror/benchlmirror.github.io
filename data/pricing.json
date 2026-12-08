@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-07T05:37:34.132Z",
+  "generatedAt": "2026-12-07T21:39:33.265Z",
   "sourceLastUpdated": "December 4, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -16,8 +16,8 @@
   ],
   "manifestUrl": "https://benchlm.ai/data/manifest.json",
   "counts": {
-    "pricedRows": 953,
-    "numericPricingRows": 436
+    "pricedRows": 956,
+    "numericPricingRows": 437
   },
   "items": [
     {
@@ -2455,6 +2455,48 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/cohere-transcribe-03-2026",
       "markdownUrl": "https://benchlm.ai/md/models/cohere-transcribe-03-2026.md"
+    },
+    {
+      "canonicalModelKey": "cohere-transcribe-2",
+      "slug": "cohere-transcribe-2",
+      "model": "Cohere Transcribe 2",
+      "creator": "Cohere",
+      "sourceType": "Open Weight",
+      "contextWindow": "N/A",
+      "contextWindowTokens": 0,
+      "inputPrice": null,
+      "outputPrice": null,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Cohere publishes Apache 2.0 weights and offers the models free with rate limits on its API; it has not published a per-minute or per-hour rate. Model Vault is priced per GPU per hour, and OpenRouter per-minute pricing is listed as coming soon. There is no per-token text rate to compare.",
+      "hasNumericPricing": false,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/cohere-transcribe-2",
+      "markdownUrl": "https://benchlm.ai/md/models/cohere-transcribe-2.md"
+    },
+    {
+      "canonicalModelKey": "cohere-transcribe-2-nano",
+      "slug": "cohere-transcribe-2-nano",
+      "model": "Cohere Transcribe 2 Nano",
+      "creator": "Cohere",
+      "sourceType": "Open Weight",
+      "contextWindow": "N/A",
+      "contextWindowTokens": 0,
+      "inputPrice": null,
+      "outputPrice": null,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Cohere publishes Apache 2.0 weights and offers the models free with rate limits on its API; it has not published a per-minute or per-hour rate. Model Vault is priced per GPU per hour, and OpenRouter per-minute pricing is listed as coming soon. There is no per-token text rate to compare.",
+      "hasNumericPricing": false,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/cohere-transcribe-2-nano",
+      "markdownUrl": "https://benchlm.ai/md/models/cohere-transcribe-2-nano.md"
     },
     {
       "canonicalModelKey": "cohere-transcribe-arabic-07-2026",
@@ -18302,7 +18344,7 @@
       "outputPrice": 0,
       "cachedInputPrice": null,
       "trainingPrice": null,
-      "note": "Subquadratic prices SubQ Snap at $0.04 per million input tokens with free output, and gives new users 100M free tokens. A cached-input rate is not published in the reviewed source.",
+      "note": "Historical Snap 1.1 list price. The API identifier now routes to Snap 1.3 and should not be used to reproduce Snap 1.1 results.",
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": null,
@@ -18310,6 +18352,27 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/subq-snap-1-1",
       "markdownUrl": "https://benchlm.ai/md/models/subq-snap-1-1.md"
+    },
+    {
+      "canonicalModelKey": "subq-snap-1-3",
+      "slug": "subq-snap-1-3",
+      "model": "SubQ Snap 1.3",
+      "creator": "Subquadratic",
+      "sourceType": "Proprietary",
+      "contextWindow": "384K",
+      "contextWindowTokens": 384000,
+      "inputPrice": 0.04,
+      "outputPrice": 0,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Standard rates per million tokens: $0.04 for text input, $0.08 for image input, and no output charge. The numeric input field represents text only.",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/subq-snap-1-3",
+      "markdownUrl": "https://benchlm.ai/md/models/subq-snap-1-3.md"
     },
     {
       "canonicalModelKey": "decision-index-rune-26b-a4b-v3",
@@ -20034,5 +20097,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:73b4e5cdd4b7515965f8e25fd2d2d09d8bb4d4b201bf71ccb21a8460b334df8d"
+  "dataVersion": "sha256:6f0953045b33f21b3963a9ccf836c9c83e8f3d7d3857a58665bdb2c2641bdcec"
 }
