@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-09T02:00:29.830Z",
+  "generatedAt": "2026-12-10T11:21:54.650Z",
   "sourceLastUpdated": "December 8, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -224,9 +224,9 @@
       "note": "Amazon Bedrock lists Amazon Ergo-1.0 at $1.00 per million input tokens, $0.03 per million cache-read tokens, $1.25 per million cache-write tokens (30-minute TTL) and $3.00 per million output tokens on the Global cross-Region inference profile (Standard tier; Flex and Batch bill the same rate). The US Geo profile is $1.10 / $0.033 / $1.375 / $3.30. In-Region inference is not offered. Turbo mode (Trainium3SR, about 2,200 output tokens per second) is in limited preview with pricing to be announced. The weights are free under the Amazon Ergo Open-Weights License for self-hosting.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": null,
-      "overallRank": null,
-      "scorePerOutputDollar": null,
+      "displayScore": 71.2,
+      "overallRank": 21,
+      "scorePerOutputDollar": 23.733,
       "url": "https://benchlm.ai/models/amazon-ergo",
       "markdownUrl": "https://benchlm.ai/md/models/amazon-ergo.md"
     },
@@ -309,7 +309,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 54,
-      "overallRank": 82,
+      "overallRank": 83,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/apodex-1-1",
       "markdownUrl": "https://benchlm.ai/md/models/apodex-1-1.md"
@@ -1820,9 +1820,9 @@
       "note": "Anthropic's pricing docs list Claude Haiku 3 at $0.25 input / $1.25 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 34.8,
-      "overallRank": 190,
-      "scorePerOutputDollar": 27.84,
+      "displayScore": 34.7,
+      "overallRank": 189,
+      "scorePerOutputDollar": 27.76,
       "url": "https://benchlm.ai/models/claude-3-haiku",
       "markdownUrl": "https://benchlm.ai/md/models/claude-3-haiku.md"
     },
@@ -1842,7 +1842,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 31.6,
-      "overallRank": 204,
+      "overallRank": 205,
       "scorePerOutputDollar": 0.421,
       "url": "https://benchlm.ai/models/claude-3-opus",
       "markdownUrl": "https://benchlm.ai/md/models/claude-3-opus.md"
@@ -1862,9 +1862,9 @@
       "note": "Anthropic's pricing docs list Claude Sonnet 3.5 at $3 input / $15 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 39.1,
-      "overallRank": 164,
-      "scorePerOutputDollar": 2.607,
+      "displayScore": 39,
+      "overallRank": 167,
+      "scorePerOutputDollar": 2.6,
       "url": "https://benchlm.ai/models/claude-3-5-sonnet",
       "markdownUrl": "https://benchlm.ai/md/models/claude-3-5-sonnet.md"
     },
@@ -1884,7 +1884,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.2,
-      "overallRank": 145,
+      "overallRank": 146,
       "scorePerOutputDollar": 2.813,
       "url": "https://benchlm.ai/models/claude-4-sonnet",
       "markdownUrl": "https://benchlm.ai/md/models/claude-4-sonnet.md"
@@ -1904,9 +1904,9 @@
       "note": "Anthropic's pricing docs list Claude Opus 4.1 at $15 input / $75 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 44.2,
-      "overallRank": 128,
-      "scorePerOutputDollar": 0.589,
+      "displayScore": 44,
+      "overallRank": 129,
+      "scorePerOutputDollar": 0.587,
       "url": "https://benchlm.ai/models/claude-4-1-opus",
       "markdownUrl": "https://benchlm.ai/md/models/claude-4-1-opus.md"
     },
@@ -1988,9 +1988,9 @@
       "note": "Anthropic official public pricing for Claude Haiku 4.5 as referenced by Anthropic's April 2026 model pages.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 34.5,
-      "overallRank": 193,
-      "scorePerOutputDollar": 6.9,
+      "displayScore": 33.6,
+      "overallRank": 197,
+      "scorePerOutputDollar": 6.72,
       "url": "https://benchlm.ai/models/claude-haiku-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-haiku-4-5.md"
     },
@@ -2010,7 +2010,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.3,
-      "overallRank": 41,
+      "overallRank": 42,
       "scorePerOutputDollar": 126.6,
       "url": "https://benchlm.ai/models/claude-haiku-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-haiku-5-5.md"
@@ -2114,9 +2114,9 @@
       "note": "Anthropic's Claude Opus 4.5 launch page lists Opus 4.5 at $5 input / $25 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 54.3,
-      "overallRank": 79,
-      "scorePerOutputDollar": 2.172,
+      "displayScore": 54.2,
+      "overallRank": 81,
+      "scorePerOutputDollar": 2.168,
       "url": "https://benchlm.ai/models/claude-opus-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-5.md"
     },
@@ -2135,9 +2135,9 @@
       "note": "Anthropic public pricing updated for the current Opus tier; Anthropic's April 16, 2026 Claude Opus 4.7 announcement says pricing remains the same as Opus 4.6 at $5/$25 per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 59.7,
-      "overallRank": 61,
-      "scorePerOutputDollar": 2.388,
+      "displayScore": 59.6,
+      "overallRank": 62,
+      "scorePerOutputDollar": 2.384,
       "url": "https://benchlm.ai/models/claude-opus-4-6",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-6.md"
     },
@@ -2177,9 +2177,9 @@
       "note": "Anthropic's May 28, 2026 Claude Opus 4.8 launch announcement says Opus 4.8 is available at the same price as Opus 4.7. BenchLM maps that to the current Opus API rate of $5 input / $25 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 66.5,
-      "overallRank": 33,
-      "scorePerOutputDollar": 2.66,
+      "displayScore": 66.4,
+      "overallRank": 35,
+      "scorePerOutputDollar": 2.656,
       "url": "https://benchlm.ai/models/claude-opus-4-8",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-8.md"
     },
@@ -2240,9 +2240,9 @@
       "note": "Anthropic's Claude Sonnet 4.6 announcement says pricing remains the same as Sonnet 4.5 at $3 input / $15 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 47,
-      "overallRank": 109,
-      "scorePerOutputDollar": 3.133,
+      "displayScore": 46.8,
+      "overallRank": 110,
+      "scorePerOutputDollar": 3.12,
       "url": "https://benchlm.ai/models/claude-sonnet-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-4-5.md"
     },
@@ -2261,9 +2261,9 @@
       "note": "Anthropic's Claude Sonnet 4.6 announcement says pricing remains the same as Sonnet 4.5 at $3 input / $15 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 54,
-      "overallRank": 83,
-      "scorePerOutputDollar": 3.6,
+      "displayScore": 53.9,
+      "overallRank": 84,
+      "scorePerOutputDollar": 3.593,
       "url": "https://benchlm.ai/models/claude-sonnet-4-6",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-4-6.md"
     },
@@ -2283,7 +2283,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61,
-      "overallRank": 54,
+      "overallRank": 55,
       "scorePerOutputDollar": 6.1,
       "url": "https://benchlm.ai/models/claude-sonnet-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-5.md"
@@ -3480,7 +3480,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.2,
-      "overallRank": 127,
+      "overallRank": 128,
       "scorePerOutputDollar": 20.183,
       "url": "https://benchlm.ai/models/deepseek-r1",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-r1.md"
@@ -3522,7 +3522,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 37.2,
-      "overallRank": 177,
+      "overallRank": 176,
       "scorePerOutputDollar": 33.818,
       "url": "https://benchlm.ai/models/deepseek-v3",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3.md"
@@ -3543,7 +3543,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 37.5,
-      "overallRank": 187,
+      "overallRank": 185,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/deepseek-v3-0324",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3-0324.md"
@@ -3585,7 +3585,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.7,
-      "overallRank": 154,
+      "overallRank": 155,
       "scorePerOutputDollar": 96.905,
       "url": "https://benchlm.ai/models/deepseek-v3-2",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3-2.md"
@@ -3627,7 +3627,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61,
-      "overallRank": 53,
+      "overallRank": 54,
       "scorePerOutputDollar": 15.404,
       "url": "https://benchlm.ai/models/deepseek-v4-pro",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v4-pro.md"
@@ -3647,9 +3647,9 @@
       "note": "DeepSeek's pricing page read October 17, 2026 lists `deepseek-flash` with model version DeepSeek-V4.1-Flash-1017 at the same peak and off-peak rates, and DeepSeek's October 17, 2026 changelog says the upgrade leaves the API calling method and pricing unchanged (https://api-docs.deepseek.com/updates). DeepSeek's pricing page checked September 10, 2026 lists `deepseek-flash` (model version DeepSeek-V4.1-Flash) with peak and off-peak rates, effective 04:00 UTC on September 10, 2026. The stored values are the peak rates: $0.30 cache-miss input / $0.006 cache-hit input / $1.20 output per million tokens. Off-peak rates are half of peak: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday; all other hours are off-peak. The page lists a 1M context length, a 384K maximum output, and a 2,500-request concurrency limit. The legacy `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp` IDs route to this model at the same Flash price, and DeepSeek's September 10, 2026 announcement said `deepseek-v4-pro` requests would join them from 04:00 UTC on September 14, 2026. DeepSeek's pricing page, read September 17, 2026, says V4 Pro API service continues after September 14, 2026 with the billing method unchanged, and that DeepSeek will give notice of any change; the September 10 post had not been edited when read the same day (https://api-docs.deepseek.com/news/news260910, https://api-docs.deepseek.com/quick_start/pricing). MIT-licensed weights are also published on Hugging Face for self-hosting.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 70.6,
+      "displayScore": 70.7,
       "overallRank": 22,
-      "scorePerOutputDollar": 58.833,
+      "scorePerOutputDollar": 58.917,
       "url": "https://benchlm.ai/models/deepseek-v4-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v4-1-flash.md"
     },
@@ -3816,7 +3816,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 59.5,
-      "overallRank": 64,
+      "overallRank": 65,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/dots3-note-preview",
       "markdownUrl": "https://benchlm.ai/md/models/dots3-note-preview.md"
@@ -4635,7 +4635,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 35.5,
-      "overallRank": 185,
+      "overallRank": 184,
       "scorePerOutputDollar": 7.1,
       "url": "https://benchlm.ai/models/gemini-1-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-1-5-pro.md"
@@ -4655,9 +4655,9 @@
       "note": "Google's Gemini Developer API pricing page lists Gemini 2.5 Flash Standard pricing at $0.30 input / $2.50 output per million tokens for text, image, and video; Batch pricing is lower.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 44.6,
-      "overallRank": 125,
-      "scorePerOutputDollar": 17.84,
+      "displayScore": 44.5,
+      "overallRank": 127,
+      "scorePerOutputDollar": 17.8,
       "url": "https://benchlm.ai/models/gemini-2-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-2-5-flash.md"
     },
@@ -4719,7 +4719,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.1,
-      "overallRank": 121,
+      "overallRank": 122,
       "scorePerOutputDollar": 4.51,
       "url": "https://benchlm.ai/models/gemini-2-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-2-5-pro.md"
@@ -4739,9 +4739,9 @@
       "note": "Google's Gemini Developer API pricing page lists gemini-3-flash-preview at $0.50 input / $0.05 cached input / $3.00 output per million tokens for text, image, and video on the standard paid tier.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 52.3,
+      "displayScore": 52.6,
       "overallRank": 88,
-      "scorePerOutputDollar": 17.433,
+      "scorePerOutputDollar": 17.533,
       "url": "https://benchlm.ai/models/gemini-3-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-flash.md"
     },
@@ -4761,7 +4761,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 60.3,
-      "overallRank": 57,
+      "overallRank": 58,
       "scorePerOutputDollar": 5.025,
       "url": "https://benchlm.ai/models/gemini-3-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-pro.md"
@@ -4802,9 +4802,9 @@
       "note": "Google's Gemini Developer API pricing page lists gemini-3.1-flash-lite at $0.25 input / $0.025 cached input / $1.50 output per million tokens for text, image, and video on the standard paid tier. Google's Gemini API deprecations page, read October 23, 2026, lists a May 7, 2027 shutdown date for gemini-3.1-flash-lite, with gemini-3.5-flash-lite as the replacement.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43,
-      "overallRank": 139,
-      "scorePerOutputDollar": 28.667,
+      "displayScore": 42.5,
+      "overallRank": 143,
+      "scorePerOutputDollar": 28.333,
       "url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-1-flash-lite.md"
     },
@@ -4823,9 +4823,9 @@
       "note": "Google's Gemini Developer API pricing page lists gemini-3.1-pro-preview at $2.00 input / $0.20 cached input / $12.00 output per million tokens for prompts up to 200K tokens, rising to $4.00 / $0.40 / $18.00 above 200K. The gemini-3.1-pro-preview-customtools endpoint has the same pricing. Batch and Flex input/output rates are $1.00 / $6.00 through 200K tokens and $2.00 / $9.00 above 200K, with cached input at Standard rates; Priority rates are $3.60 / $21.60 through 200K and $7.20 / $32.40 above 200K, with cached input at $0.36 / $0.72.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 61.2,
-      "overallRank": 51,
-      "scorePerOutputDollar": 5.1,
+      "displayScore": 61.3,
+      "overallRank": 52,
+      "scorePerOutputDollar": 5.108,
       "url": "https://benchlm.ai/models/gemini-3-1-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-1-pro.md"
     },
@@ -4844,9 +4844,9 @@
       "note": "Google's Gemini API deprecations page, read October 23, 2026, lists gemini-3.5-flash with no shutdown date: it can no longer be selected in Google AI Studio, its endpoint automatically routes API requests to gemini-3.6-flash, and the Developer API pricing page no longer lists it. Google's Gemini Developer API pricing page previously listed Gemini 3.5 Flash at $1.50 input / $0.15 cached input / $9.00 output per million tokens on the standard paid tier.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 59.9,
+      "displayScore": 59.8,
       "overallRank": 59,
-      "scorePerOutputDollar": 6.656,
+      "scorePerOutputDollar": 6.644,
       "url": "https://benchlm.ai/models/gemini-3-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-5-flash.md"
     },
@@ -4887,7 +4887,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 48,
-      "overallRank": 106,
+      "overallRank": 107,
       "scorePerOutputDollar": 19.2,
       "url": "https://benchlm.ai/models/gemini-3-5-flash-lite",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-5-flash-lite.md"
@@ -4928,9 +4928,9 @@
       "note": "Google's Gemini Developer API pricing page, read September 25, 2026, lists introductory gemini-3.6-flash rates through December 31, 2026: $0.75 input, $0.075 cached input, and $3.75 output per million tokens on the standard paid tier. Batch and Flex rates are half those amounts. On January 1, 2027, standard rates rise to $1.50 input, $0.15 cached input, and $7.50 output, the rate BenchLM recorded before this promotion. Priority rates are $1.35 input, $0.135 cached input, and $6.75 output during the promotion, doubling in 2027.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 61.7,
-      "overallRank": 49,
-      "scorePerOutputDollar": 16.453,
+      "displayScore": 61.8,
+      "overallRank": 50,
+      "scorePerOutputDollar": 16.48,
       "url": "https://benchlm.ai/models/gemini-3-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-6-flash.md"
     },
@@ -4950,7 +4950,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 66.6,
-      "overallRank": 31,
+      "overallRank": 32,
       "scorePerOutputDollar": 17.76,
       "url": "https://benchlm.ai/models/gemini-3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-7-flash.md"
@@ -4971,7 +4971,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 67.9,
-      "overallRank": 29,
+      "overallRank": 30,
       "scorePerOutputDollar": 18.107,
       "url": "https://benchlm.ai/models/gemini-3-8-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-8-flash.md"
@@ -5265,7 +5265,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.6,
-      "overallRank": 199,
+      "overallRank": 196,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-3-27b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-3-27b.md"
@@ -5285,7 +5285,7 @@
       "note": "Self-hosted open-weight model. Public hosted pricing varies by provider.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 37.5,
+      "displayScore": 37.6,
       "overallRank": 173,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-26b-a4b",
@@ -5307,7 +5307,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 44.9,
-      "overallRank": 123,
+      "overallRank": 124,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-31b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-31b.md"
@@ -5328,7 +5328,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.9,
-      "overallRank": 196,
+      "overallRank": 193,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-e2b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-e2b.md"
@@ -5349,7 +5349,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.8,
-      "overallRank": 197,
+      "overallRank": 195,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-e4b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-e4b.md"
@@ -5706,7 +5706,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 43.9,
-      "overallRank": 130,
+      "overallRank": 131,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-4-7",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-7.md"
@@ -5748,7 +5748,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.5,
-      "overallRank": 117,
+      "overallRank": 119,
       "scorePerOutputDollar": 14.219,
       "url": "https://benchlm.ai/models/glm-5",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5.md"
@@ -5769,7 +5769,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.2,
-      "overallRank": 118,
+      "overallRank": 121,
       "scorePerOutputDollar": 11.3,
       "url": "https://benchlm.ai/models/glm-5-turbo",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-turbo.md"
@@ -5789,9 +5789,9 @@
       "note": "Z.AI's official pricing page lists GLM-5.1 at $1.40 input / $4.40 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 51.5,
+      "displayScore": 51.7,
       "overallRank": 92,
-      "scorePerOutputDollar": 11.705,
+      "scorePerOutputDollar": 11.75,
       "url": "https://benchlm.ai/models/glm-5-1",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-1.md"
     },
@@ -5811,7 +5811,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 58.6,
-      "overallRank": 67,
+      "overallRank": 68,
       "scorePerOutputDollar": 13.318,
       "url": "https://benchlm.ai/models/glm-5-2",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-2.md"
@@ -5832,7 +5832,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 63,
-      "overallRank": 44,
+      "overallRank": 45,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-5-3",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-3.md"
@@ -5853,7 +5853,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 57.8,
-      "overallRank": 69,
+      "overallRank": 70,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-5-3-flash",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-3-flash.md"
@@ -5874,7 +5874,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.3,
-      "overallRank": 40,
+      "overallRank": 41,
       "scorePerOutputDollar": 14.386,
       "url": "https://benchlm.ai/models/glm-5-4",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-4.md"
@@ -5895,7 +5895,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39.7,
-      "overallRank": 160,
+      "overallRank": 161,
       "scorePerOutputDollar": 9.925,
       "url": "https://benchlm.ai/models/glm-5v-turbo",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5v-turbo.md"
@@ -6147,7 +6147,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 35.1,
-      "overallRank": 188,
+      "overallRank": 187,
       "scorePerOutputDollar": 1.17,
       "url": "https://benchlm.ai/models/gpt-4-turbo",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-turbo.md"
@@ -6188,9 +6188,9 @@
       "note": "OpenAI's GPT-4.1 model page lists $2.00 input / $8.00 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 38.1,
-      "overallRank": 168,
-      "scorePerOutputDollar": 4.763,
+      "displayScore": 38.2,
+      "overallRank": 169,
+      "scorePerOutputDollar": 4.775,
       "url": "https://benchlm.ai/models/gpt-4-1",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-1.md"
     },
@@ -6210,7 +6210,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 32.9,
-      "overallRank": 201,
+      "overallRank": 200,
       "scorePerOutputDollar": 20.562,
       "url": "https://benchlm.ai/models/gpt-4-1-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-1-mini.md"
@@ -6231,7 +6231,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 22.5,
-      "overallRank": 217,
+      "overallRank": 218,
       "scorePerOutputDollar": 56.25,
       "url": "https://benchlm.ai/models/gpt-4-1-nano",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-1-nano.md"
@@ -6273,7 +6273,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 31.4,
-      "overallRank": 205,
+      "overallRank": 206,
       "scorePerOutputDollar": 3.14,
       "url": "https://benchlm.ai/models/gpt-4o",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4o.md"
@@ -6315,7 +6315,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 30.5,
-      "overallRank": 208,
+      "overallRank": 209,
       "scorePerOutputDollar": 50.833,
       "url": "https://benchlm.ai/models/gpt-4o-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4o-mini.md"
@@ -6399,7 +6399,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 55.5,
-      "overallRank": 74,
+      "overallRank": 75,
       "scorePerOutputDollar": 5.55,
       "url": "https://benchlm.ai/models/gpt-5",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5.md"
@@ -6420,7 +6420,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 41.8,
-      "overallRank": 146,
+      "overallRank": 147,
       "scorePerOutputDollar": 20.9,
       "url": "https://benchlm.ai/models/gpt-5-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-mini.md"
@@ -6440,9 +6440,9 @@
       "note": "OpenAI's GPT-5 nano model page lists $0.05 input / $0.40 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 41.1,
-      "overallRank": 149,
-      "scorePerOutputDollar": 102.75,
+      "displayScore": 41.2,
+      "overallRank": 150,
+      "scorePerOutputDollar": 103,
       "url": "https://benchlm.ai/models/gpt-5-nano",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-nano.md"
     },
@@ -6462,7 +6462,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 52.2,
-      "overallRank": 89,
+      "overallRank": 90,
       "scorePerOutputDollar": 5.22,
       "url": "https://benchlm.ai/models/gpt-5-1",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1.md"
@@ -6482,9 +6482,9 @@
       "note": "OpenAI's GPT-5.1-Codex model documentation lists $1.25 input / $0.125 cached input / $10.00 output per million text tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43.7,
-      "overallRank": 131,
-      "scorePerOutputDollar": 4.37,
+      "displayScore": 43.6,
+      "overallRank": 133,
+      "scorePerOutputDollar": 4.36,
       "url": "https://benchlm.ai/models/gpt-5-1-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1-codex.md"
     },
@@ -6504,7 +6504,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.7,
-      "overallRank": 114,
+      "overallRank": 115,
       "scorePerOutputDollar": 4.57,
       "url": "https://benchlm.ai/models/gpt-5-1-codex-max",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1-codex-max.md"
@@ -6524,9 +6524,9 @@
       "note": "OpenAI's GPT-5.2 model page lists GPT-5.2 at $1.75 input / $14.00 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 59.9,
+      "displayScore": 59.8,
       "overallRank": 60,
-      "scorePerOutputDollar": 4.279,
+      "scorePerOutputDollar": 4.271,
       "url": "https://benchlm.ai/models/gpt-5-2",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-2.md"
     },
@@ -6567,7 +6567,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.6,
-      "overallRank": 39,
+      "overallRank": 40,
       "scorePerOutputDollar": 0.379,
       "url": "https://benchlm.ai/models/gpt-5-2-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-2-pro.md"
@@ -6587,9 +6587,9 @@
       "note": "OpenAI's GPT-5.2-Codex model page lists GPT-5.2-Codex at $1.75 input / $14.00 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 49.1,
-      "overallRank": 99,
-      "scorePerOutputDollar": 3.507,
+      "displayScore": 49,
+      "overallRank": 100,
+      "scorePerOutputDollar": 3.5,
       "url": "https://benchlm.ai/models/gpt-5-2-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-2-codex.md"
     },
@@ -6609,7 +6609,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 57.2,
-      "overallRank": 70,
+      "overallRank": 71,
       "scorePerOutputDollar": 4.086,
       "url": "https://benchlm.ai/models/gpt-5-3-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-3-codex.md"
@@ -6672,7 +6672,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.1,
-      "overallRank": 42,
+      "overallRank": 44,
       "scorePerOutputDollar": 4.207,
       "url": "https://benchlm.ai/models/gpt-5-4",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4.md"
@@ -6692,9 +6692,9 @@
       "note": "OpenAI's current API pricing page lists gpt-5.4-mini at $0.75 input / $0.075 cached input / $4.50 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 50.1,
-      "overallRank": 94,
-      "scorePerOutputDollar": 11.133,
+      "displayScore": 49.9,
+      "overallRank": 95,
+      "scorePerOutputDollar": 11.089,
       "url": "https://benchlm.ai/models/gpt-5-4-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-mini.md"
     },
@@ -6714,7 +6714,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.6,
-      "overallRank": 133,
+      "overallRank": 134,
       "scorePerOutputDollar": 34.88,
       "url": "https://benchlm.ai/models/gpt-5-4-nano",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-nano.md"
@@ -6735,7 +6735,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 68.3,
-      "overallRank": 27,
+      "overallRank": 28,
       "scorePerOutputDollar": 0.379,
       "url": "https://benchlm.ai/models/gpt-5-4-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-pro.md"
@@ -6756,7 +6756,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 69.3,
-      "overallRank": 25,
+      "overallRank": 27,
       "scorePerOutputDollar": 2.31,
       "url": "https://benchlm.ai/models/gpt-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-5.md"
@@ -6777,7 +6777,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.2,
-      "overallRank": 23,
+      "overallRank": 24,
       "scorePerOutputDollar": 0.39,
       "url": "https://benchlm.ai/models/gpt-5-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-5-pro.md"
@@ -6819,7 +6819,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61,
-      "overallRank": 52,
+      "overallRank": 53,
       "scorePerOutputDollar": 50.833,
       "url": "https://benchlm.ai/models/gpt-5-6-luna",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-6-luna.md"
@@ -6924,7 +6924,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61.3,
-      "overallRank": 50,
+      "overallRank": 51,
       "scorePerOutputDollar": 122.6,
       "url": "https://benchlm.ai/models/gpt-6-luna",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-luna.md"
@@ -7113,7 +7113,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 36.8,
-      "overallRank": 178,
+      "overallRank": 177,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gpt-oss-120b",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-oss-120b.md"
@@ -7133,8 +7133,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 29.4,
-      "overallRank": 209,
+      "displayScore": 29.6,
+      "overallRank": 210,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gpt-oss-20b",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-oss-20b.md"
@@ -7218,7 +7218,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 31.2,
-      "overallRank": 206,
+      "overallRank": 207,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/granite-4-2-8b",
       "markdownUrl": "https://benchlm.ai/md/models/granite-4-2-8b.md"
@@ -7365,7 +7365,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 39.3,
-      "overallRank": 162,
+      "overallRank": 163,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/grok-3-beta",
       "markdownUrl": "https://benchlm.ai/md/models/grok-3-beta.md"
@@ -7386,7 +7386,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.8,
-      "overallRank": 153,
+      "overallRank": 154,
       "scorePerOutputDollar": 81.6,
       "url": "https://benchlm.ai/models/grok-3-mini",
       "markdownUrl": "https://benchlm.ai/md/models/grok-3-mini.md"
@@ -7407,7 +7407,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 49.5,
-      "overallRank": 97,
+      "overallRank": 99,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/grok-4",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4.md"
@@ -7449,7 +7449,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.9,
-      "overallRank": 151,
+      "overallRank": 152,
       "scorePerOutputDollar": 81.8,
       "url": "https://benchlm.ai/models/grok-4-1-fast",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-1-fast.md"
@@ -7470,7 +7470,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 49.8,
-      "overallRank": 96,
+      "overallRank": 98,
       "scorePerOutputDollar": 19.92,
       "url": "https://benchlm.ai/models/grok-4-20-beta",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-20-beta.md"
@@ -7511,9 +7511,9 @@
       "note": "xAI's official July 2026 pricing page lists grok-4.3 at $1.25 input / $0.20 cached input / $2.50 output per million tokens below 200K tokens, with a 1M context window. Requests at or above 200K use the $2.50 / $0.40 / $5.00 long-context tier; BenchLM stores the short-context rate.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 45.2,
-      "overallRank": 120,
-      "scorePerOutputDollar": 18.08,
+      "displayScore": 45.6,
+      "overallRank": 117,
+      "scorePerOutputDollar": 18.24,
       "url": "https://benchlm.ai/models/grok-4-3",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-3.md"
     },
@@ -7533,7 +7533,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 60.5,
-      "overallRank": 56,
+      "overallRank": 57,
       "scorePerOutputDollar": 10.083,
       "url": "https://benchlm.ai/models/grok-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-5.md"
@@ -7554,7 +7554,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 65.3,
-      "overallRank": 36,
+      "overallRank": 37,
       "scorePerOutputDollar": 10.883,
       "url": "https://benchlm.ai/models/grok-4-6",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-6.md"
@@ -7617,7 +7617,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.1,
-      "overallRank": 158,
+      "overallRank": 159,
       "scorePerOutputDollar": 26.733,
       "url": "https://benchlm.ai/models/grok-code-fast-1",
       "markdownUrl": "https://benchlm.ai/md/models/grok-code-fast-1.md"
@@ -8183,8 +8183,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 49.1,
-      "overallRank": 98,
+      "displayScore": 49.9,
+      "overallRank": 96,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy3",
       "markdownUrl": "https://benchlm.ai/md/models/hy3.md"
@@ -8205,7 +8205,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 48.8,
-      "overallRank": 100,
+      "overallRank": 101,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy3-preview",
       "markdownUrl": "https://benchlm.ai/md/models/hy3-preview.md"
@@ -8225,9 +8225,9 @@
       "note": "Tencent Cloud TokenHub lists Hy4 at $0.834 input, $0.042 cached input, and $2.501 output per million tokens, the same list price as Hy4 preview, which Tencent's launch post confirms. Until December 31, 2026 (Beijing time), TokenHub bills Hy4 at 50% of list price, and OpenRouter's tencent/hy4 listing shows the same half rate ($0.417 input, $0.021 cached input, $1.2505 output). We store the list price. Tencent plans to open-source the weights, so source type stays pending until a checkpoint is public.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 68.4,
+      "displayScore": 69.5,
       "overallRank": 26,
-      "scorePerOutputDollar": 27.349,
+      "scorePerOutputDollar": 27.789,
       "url": "https://benchlm.ai/models/hy4",
       "markdownUrl": "https://benchlm.ai/md/models/hy4.md"
     },
@@ -8268,7 +8268,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 68.1,
-      "overallRank": 28,
+      "overallRank": 29,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy4-preview",
       "markdownUrl": "https://benchlm.ai/md/models/hy4-preview.md"
@@ -8394,7 +8394,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 48.3,
-      "overallRank": 105,
+      "overallRank": 106,
       "scorePerOutputDollar": 10.321,
       "url": "https://benchlm.ai/models/inkling",
       "markdownUrl": "https://benchlm.ai/md/models/inkling.md"
@@ -8414,9 +8414,9 @@
       "note": "Thinking Machines Lab’s Tinker models and pricing page lists Inkling 2 Mini at $0.15 prefill / $0.015 cached prefill / $0.50 sample per million tokens on both the 64K training tier (thinkingmachines/Inkling-2-Mini, $0.75 training) and the 256K training tier (thinkingmachines/Inkling-2-Mini:peft:262144, $1.50 training), with 1M sampling context on both options. Open weights (~20GB NVFP4/MXFP8) are also available under Apache 2.0 on Hugging Face for local and self-hosted inference.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 56,
-      "overallRank": 71,
-      "scorePerOutputDollar": 112,
+      "displayScore": 56.4,
+      "overallRank": 72,
+      "scorePerOutputDollar": 112.8,
       "url": "https://benchlm.ai/models/inkling-2-mini",
       "markdownUrl": "https://benchlm.ai/md/models/inkling-2-mini.md"
     },
@@ -8436,7 +8436,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 65.8,
-      "overallRank": 35,
+      "overallRank": 36,
       "scorePerOutputDollar": 65.8,
       "url": "https://benchlm.ai/models/inkling-2-small",
       "markdownUrl": "https://benchlm.ai/md/models/inkling-2-small.md"
@@ -8457,7 +8457,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 48.3,
-      "overallRank": 104,
+      "overallRank": 105,
       "scorePerOutputDollar": 33.542,
       "url": "https://benchlm.ai/models/inkling-small",
       "markdownUrl": "https://benchlm.ai/md/models/inkling-small.md"
@@ -9990,7 +9990,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 54.3,
-      "overallRank": 81,
+      "overallRank": 80,
       "scorePerOutputDollar": 13.575,
       "url": "https://benchlm.ai/models/kimi-2-6",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-2-6.md"
@@ -10011,7 +10011,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 34.1,
-      "overallRank": 195,
+      "overallRank": 192,
       "scorePerOutputDollar": 13.64,
       "url": "https://benchlm.ai/models/kimi-k2",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k2.md"
@@ -10053,7 +10053,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 51.6,
-      "overallRank": 91,
+      "overallRank": 93,
       "scorePerOutputDollar": 12.9,
       "url": "https://benchlm.ai/models/kimi-k2-7-code",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k2-7-code.md"
@@ -10074,7 +10074,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 65.2,
-      "overallRank": 38,
+      "overallRank": 39,
       "scorePerOutputDollar": 4.347,
       "url": "https://benchlm.ai/models/kimi-k3",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k3.md"
@@ -10095,7 +10095,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.1,
-      "overallRank": 24,
+      "overallRank": 25,
       "scorePerOutputDollar": 7.01,
       "url": "https://benchlm.ai/models/kimi-3-1-pro",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-3-1-pro.md"
@@ -10199,8 +10199,8 @@
       "note": "Poolside says Laguna M.1 is available through the Poolside API and was free for a limited time, but BenchLM did not find a current first-party permanent token-pricing row for the exact hosted model.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 34.8,
-      "overallRank": 189,
+      "displayScore": 34.9,
+      "overallRank": 188,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/laguna-m-1",
       "markdownUrl": "https://benchlm.ai/md/models/laguna-m-1.md"
@@ -10598,8 +10598,8 @@
       "note": "Liquid AI's August 4, 2026 launch post and Hugging Face model card publish LFM2.5-2.6B under the LFM Open License v1.0 for local, on-device, and self-hosted use. Liquid does not publish a separate hosted API token price for this checkpoint, so BenchLM represents it as self-host/free-per-token before infrastructure costs.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 38.1,
-      "overallRank": 169,
+      "displayScore": 38,
+      "overallRank": 170,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/lfm2-5-2-6b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm2-5-2-6b.md"
@@ -10661,9 +10661,9 @@
       "note": "Liquid AI's October 13, 2026 launch post lists Liquid Console pricing at $0.10 per million input tokens, $0.05 per million cached input tokens, and $1.00 per million output tokens. The weights are also available for local self-hosting.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 40.5,
-      "overallRank": 155,
-      "scorePerOutputDollar": 40.5,
+      "displayScore": 40.4,
+      "overallRank": 157,
+      "scorePerOutputDollar": 40.4,
       "url": "https://benchlm.ai/models/lfm2-5-24b-a2b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm2-5-24b-a2b.md"
     },
@@ -10725,7 +10725,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 35.9,
-      "overallRank": 183,
+      "overallRank": 182,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/lfm2-5-8b-a1b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm2-5-8b-a1b.md"
@@ -10830,7 +10830,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.1,
-      "overallRank": 200,
+      "overallRank": 199,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/lfm3-1-7b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm3-1-7b.md"
@@ -10935,7 +10935,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 47,
-      "overallRank": 108,
+      "overallRank": 109,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-2-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-2-6-flash.md"
@@ -10956,7 +10956,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 47.3,
-      "overallRank": 107,
+      "overallRank": 108,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-3-0-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-3-0-flash.md"
@@ -11082,7 +11082,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 66.6,
-      "overallRank": 32,
+      "overallRank": 33,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-3-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-3-1-flash.md"
@@ -11334,7 +11334,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 31.1,
-      "overallRank": 207,
+      "overallRank": 208,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/llama-4-maverick",
       "markdownUrl": "https://benchlm.ai/md/models/llama-4-maverick.md"
@@ -11354,8 +11354,8 @@
       "note": "Self-hosted cost varies",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 33.7,
-      "overallRank": 198,
+      "displayScore": 33.8,
+      "overallRank": 194,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/llama-4-scout",
       "markdownUrl": "https://benchlm.ai/md/models/llama-4-scout.md"
@@ -12446,9 +12446,9 @@
       "note": "Inception's official model page lists Mercury 2 at $0.25/M input, $0.025/M cached input, and $0.75/M output tokens. Inception's models page, read October 26, 2026, says Mercury 2 and Mercury 2.5 are closed to new users since October 19, 2026; existing customers with earlier usage keep access until November 15, 2026 and are then moved to Mercury 3. Enterprise customers remain supported under their agreements.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 36.4,
-      "overallRank": 181,
-      "scorePerOutputDollar": 48.533,
+      "displayScore": 36.5,
+      "overallRank": 180,
+      "scorePerOutputDollar": 48.667,
       "url": "https://benchlm.ai/models/mercury-2",
       "markdownUrl": "https://benchlm.ai/md/models/mercury-2.md"
     },
@@ -12467,9 +12467,9 @@
       "note": "Inception lists Mercury 2.5 at $0.04/M input, $0.004/M cached input, and $0.15/M output during its 80% launch offer. Standard rates are $0.20/M input, $0.02/M cached input, and $0.75/M output. No promotion end date is stated on the first-party models page as of September 8, 2026. Inception's models page, read October 26, 2026, says Mercury 2 and Mercury 2.5 are closed to new users since October 19, 2026; existing customers with earlier usage keep access until November 15, 2026 and are then moved to Mercury 3. Enterprise customers remain supported under their agreements.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 36.7,
-      "overallRank": 180,
-      "scorePerOutputDollar": 244.667,
+      "displayScore": 36.8,
+      "overallRank": 179,
+      "scorePerOutputDollar": 245.333,
       "url": "https://benchlm.ai/models/mercury-2-5",
       "markdownUrl": "https://benchlm.ai/md/models/mercury-2-5.md"
     },
@@ -12678,7 +12678,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 48.5,
-      "overallRank": 102,
+      "overallRank": 103,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mimo-v2-5",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-5.md"
@@ -12699,7 +12699,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 54.8,
-      "overallRank": 76,
+      "overallRank": 77,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mimo-v2-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-5-pro.md"
@@ -12720,7 +12720,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 62.6,
-      "overallRank": 47,
+      "overallRank": 48,
       "scorePerOutputDollar": 223.571,
       "url": "https://benchlm.ai/models/mimo-v2-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-6-flash.md"
@@ -12741,7 +12741,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 62.9,
-      "overallRank": 46,
+      "overallRank": 47,
       "scorePerOutputDollar": 72.299,
       "url": "https://benchlm.ai/models/mimo-v2-6-pro",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-6-pro.md"
@@ -12972,7 +12972,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 40.9,
-      "overallRank": 152,
+      "overallRank": 153,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/minimax-m1-80k",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m1-80k.md"
@@ -12993,7 +12993,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39.3,
-      "overallRank": 161,
+      "overallRank": 162,
       "scorePerOutputDollar": 32.75,
       "url": "https://benchlm.ai/models/minimax-m2-5",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m2-5.md"
@@ -13013,9 +13013,9 @@
       "note": "Official MiniMax pay-as-you-go API rate for the open-weight MiniMax-M2.7 release ($0.3/$1.2 per 1M tokens; prompt caching read $0.06, write $0.375).",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43.5,
-      "overallRank": 134,
-      "scorePerOutputDollar": 36.25,
+      "displayScore": 43.3,
+      "overallRank": 136,
+      "scorePerOutputDollar": 36.083,
       "url": "https://benchlm.ai/models/minimax-m2-7",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m2-7.md"
     },
@@ -13034,9 +13034,9 @@
       "note": "MiniMax's official API pricing page lists the permanent 50%-off standard rate for MiniMax-M3 at $0.30 input / $0.06 cached input / $1.20 output per million tokens for prompts up to 512K. The 512K-to-1M tier is $0.60 / $0.12 / $2.40; BenchLM stores the standard short-context rate.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 51.8,
-      "overallRank": 90,
-      "scorePerOutputDollar": 43.167,
+      "displayScore": 51.9,
+      "overallRank": 91,
+      "scorePerOutputDollar": 43.25,
       "url": "https://benchlm.ai/models/minimax-m3",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m3.md"
     },
@@ -13056,7 +13056,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 67.3,
-      "overallRank": 30,
+      "overallRank": 31,
       "scorePerOutputDollar": 112.167,
       "url": "https://benchlm.ai/models/minimax-m3-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m3-1-flash.md"
@@ -13286,8 +13286,8 @@
       "note": "Public API pricing is unavailable, unpublished, or not yet tracked by BenchLM.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 37.4,
-      "overallRank": 176,
+      "displayScore": 32,
+      "overallRank": 204,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mistral-large-2",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-large-2.md"
@@ -13307,9 +13307,9 @@
       "note": "Mistral's official Mistral Large 3 model card lists $0.50 input / $1.50 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 37.7,
-      "overallRank": 172,
-      "scorePerOutputDollar": 25.133,
+      "displayScore": 32.3,
+      "overallRank": 203,
+      "scorePerOutputDollar": 21.533,
       "url": "https://benchlm.ai/models/mistral-large-3",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-large-3.md"
     },
@@ -13329,7 +13329,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 55.8,
-      "overallRank": 72,
+      "overallRank": 73,
       "scorePerOutputDollar": 26.571,
       "url": "https://benchlm.ai/models/mistral-large-4",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-large-4.md"
@@ -13350,7 +13350,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 34.7,
-      "overallRank": 191,
+      "overallRank": 190,
       "scorePerOutputDollar": 17.35,
       "url": "https://benchlm.ai/models/mistral-medium-3",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-medium-3.md"
@@ -13370,9 +13370,9 @@
       "note": "Mistral's April 29, 2026 launch post lists Mistral Medium 3.5 API pricing at $1.50 input / $7.50 output per million tokens and describes the 128B dense model as open weights under a modified MIT license.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 42.3,
-      "overallRank": 143,
-      "scorePerOutputDollar": 5.64,
+      "displayScore": 42.4,
+      "overallRank": 144,
+      "scorePerOutputDollar": 5.653,
       "url": "https://benchlm.ai/models/mistral-medium-3-5-128b",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-medium-3-5-128b.md"
     },
@@ -13476,7 +13476,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 41.1,
-      "overallRank": 163,
+      "overallRank": 164,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mixtral-8x22b-instruct-v0-1",
       "markdownUrl": "https://benchlm.ai/md/models/mixtral-8x22b-instruct-v0-1.md"
@@ -13623,7 +13623,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 60.8,
-      "overallRank": 55,
+      "overallRank": 56,
       "scorePerOutputDollar": 121.6,
       "url": "https://benchlm.ai/models/muse-ember",
       "markdownUrl": "https://benchlm.ai/md/models/muse-ember.md"
@@ -13665,7 +13665,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 45.2,
-      "overallRank": 119,
+      "overallRank": 120,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/muse-glimmer-30b",
       "markdownUrl": "https://benchlm.ai/md/models/muse-glimmer-30b.md"
@@ -13686,7 +13686,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 59.5,
-      "overallRank": 63,
+      "overallRank": 64,
       "scorePerOutputDollar": 14,
       "url": "https://benchlm.ai/models/muse-spark-1-2",
       "markdownUrl": "https://benchlm.ai/md/models/muse-spark-1-2.md"
@@ -13728,7 +13728,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 54.6,
-      "overallRank": 77,
+      "overallRank": 78,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/muse-spark-open",
       "markdownUrl": "https://benchlm.ai/md/models/muse-spark-open.md"
@@ -13875,7 +13875,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 32.9,
-      "overallRank": 202,
+      "overallRank": 201,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-nano-omni-30b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-nano-omni-30b-a3b.md"
@@ -13895,8 +13895,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 32.3,
-      "overallRank": 203,
+      "displayScore": 32.4,
+      "overallRank": 202,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-super-100b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-super-100b.md"
@@ -13916,8 +13916,8 @@
       "note": "Self-hosted or free hosted routes vary by provider.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 25.7,
-      "overallRank": 215,
+      "displayScore": 25.8,
+      "overallRank": 216,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-super-120b-a12b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-super-120b-a12b.md"
@@ -13938,7 +13938,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 48.5,
-      "overallRank": 101,
+      "overallRank": 102,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-ultra",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-ultra.md"
@@ -13980,7 +13980,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 43.2,
-      "overallRank": 136,
+      "overallRank": 138,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-5-bolt-74b-a9b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-bolt-74b-a9b.md"
@@ -14063,8 +14063,8 @@
       "note": "NVIDIA publishes this OpenMDW-1.1-licensed NVFP4 checkpoint for commercial self-hosting and does not publish a first-party hosted API token price. BenchLM represents it as self-host/free-per-token before infrastructure costs.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 26.1,
-      "overallRank": 214,
+      "displayScore": 26,
+      "overallRank": 215,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-5-lightning-30b-a3b-nvfp4",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-lightning-30b-a3b-nvfp4.md"
@@ -14463,7 +14463,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.9,
-      "overallRank": 129,
+      "overallRank": 130,
       "scorePerOutputDollar": 0.732,
       "url": "https://benchlm.ai/models/o1",
       "markdownUrl": "https://benchlm.ai/md/models/o1.md"
@@ -14505,7 +14505,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.6,
-      "overallRank": 147,
+      "overallRank": 148,
       "scorePerOutputDollar": 0.727,
       "url": "https://benchlm.ai/models/o1-preview",
       "markdownUrl": "https://benchlm.ai/md/models/o1-preview.md"
@@ -14547,7 +14547,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 55.8,
-      "overallRank": 73,
+      "overallRank": 74,
       "scorePerOutputDollar": 6.975,
       "url": "https://benchlm.ai/models/o3",
       "markdownUrl": "https://benchlm.ai/md/models/o3.md"
@@ -14589,7 +14589,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 50.3,
-      "overallRank": 93,
+      "overallRank": 94,
       "scorePerOutputDollar": 0.629,
       "url": "https://benchlm.ai/models/o3-pro",
       "markdownUrl": "https://benchlm.ai/md/models/o3-pro.md"
@@ -15135,7 +15135,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 48.3,
-      "overallRank": 103,
+      "overallRank": 104,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ornith-1-5-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/ornith-1-5-35b-a3b.md"
@@ -15156,7 +15156,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 63,
-      "overallRank": 45,
+      "overallRank": 46,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ornith-1-5-397b",
       "markdownUrl": "https://benchlm.ai/md/models/ornith-1-5-397b.md"
@@ -15492,7 +15492,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 42.3,
-      "overallRank": 157,
+      "overallRank": 158,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/phi-4",
       "markdownUrl": "https://benchlm.ai/md/models/phi-4.md"
@@ -16079,8 +16079,8 @@
       "note": "Self-hosted cost varies for the official Qwen3-235B-A22B-Instruct-2507 release.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 36.2,
-      "overallRank": 182,
+      "displayScore": 35.9,
+      "overallRank": 181,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-235b-2507",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-235b-2507.md"
@@ -16268,9 +16268,9 @@
       "note": "Alibaba Cloud Model Studio's official pricing page lists qwen3.5-plus at $0.40 input / $2.40 output per million tokens in International deployment mode for prompts up to 256K tokens, rising to $0.50 / $3.00 above 256K.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43.1,
-      "overallRank": 138,
-      "scorePerOutputDollar": 17.958,
+      "displayScore": 42.9,
+      "overallRank": 139,
+      "scorePerOutputDollar": 17.875,
       "url": "https://benchlm.ai/models/qwen3-5-plus",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-plus.md"
     },
@@ -16331,8 +16331,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 41.3,
-      "overallRank": 148,
+      "displayScore": 41.4,
+      "overallRank": 149,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-5-27b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-27b.md"
@@ -16352,8 +16352,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 35.7,
-      "overallRank": 184,
+      "displayScore": 35.8,
+      "overallRank": 183,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-5-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-35b-a3b.md"
@@ -16416,7 +16416,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 95,
+      "overallRank": 97,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-6-plus",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-6-plus.md"
@@ -16458,7 +16458,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 41.1,
-      "overallRank": 150,
+      "overallRank": 151,
       "scorePerOutputDollar": 316.154,
       "url": "https://benchlm.ai/models/qwen3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-7-flash.md"
@@ -16479,7 +16479,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 58.5,
-      "overallRank": 68,
+      "overallRank": 69,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-7-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-7-max.md"
@@ -16500,7 +16500,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 65.3,
-      "overallRank": 37,
+      "overallRank": 38,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-max.md"
@@ -16541,8 +16541,8 @@
       "note": "Qwen publishes Qwen3.8-27B under Apache-2.0 for self-hosting and has not published a first-party hosted token rate for the exact model. BenchLM represents the open-weight row as self-host/free-per-token before infrastructure costs. Qwen Cloud says hosted access is coming soon, so the pricing row does not inherit Qwen3.8 Max rates.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 53.6,
-      "overallRank": 84,
+      "displayScore": 53.7,
+      "overallRank": 85,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-27b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-27b.md"
@@ -16583,8 +16583,8 @@
       "note": "Qwen publishes Qwen3.8-Flash-Next under the Qwen Community 1.0 license for self-hosting and does not publish a distinct first-party hosted token rate for this exact experimental checkpoint. BenchLM represents the open-weight row as self-host/free-per-token before infrastructure costs. Qwen Cloud's production Qwen3.8-Flash is a separate model based on this architecture, so this row does not inherit its price or default 1M context.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 60.3,
-      "overallRank": 58,
+      "displayScore": 59.7,
+      "overallRank": 61,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-flash-next",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-flash-next.md"
@@ -16605,7 +16605,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 59,
-      "overallRank": 66,
+      "overallRank": 67,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-omni-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-omni-flash.md"
@@ -16668,7 +16668,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.7,
-      "overallRank": 21,
+      "overallRank": 23,
       "scorePerOutputDollar": 15.711,
       "url": "https://benchlm.ai/models/qwen4-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen4-max.md"
@@ -16689,7 +16689,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 52.4,
-      "overallRank": 87,
+      "overallRank": 89,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen4-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen4-35b-a3b.md"
@@ -17004,7 +17004,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 54.9,
-      "overallRank": 75,
+      "overallRank": 76,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/sage-a1-5",
       "markdownUrl": "https://benchlm.ai/md/models/sage-a1-5.md"
@@ -17235,7 +17235,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 26.2,
-      "overallRank": 213,
+      "overallRank": 214,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/sarvam-105b",
       "markdownUrl": "https://benchlm.ai/md/models/sarvam-105b.md"
@@ -17256,7 +17256,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 27.1,
-      "overallRank": 212,
+      "overallRank": 213,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/sarvam-30b",
       "markdownUrl": "https://benchlm.ai/md/models/sarvam-30b.md"
@@ -18138,7 +18138,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 39.8,
-      "overallRank": 159,
+      "overallRank": 160,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/spark-x2-6-4b",
       "markdownUrl": "https://benchlm.ai/md/models/spark-x2-6-4b.md"
@@ -18243,7 +18243,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.6,
-      "overallRank": 124,
+      "overallRank": 125,
       "scorePerOutputDollar": 148.667,
       "url": "https://benchlm.ai/models/step-3-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/step-3-5-flash.md"
@@ -18264,7 +18264,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.9,
-      "overallRank": 122,
+      "overallRank": 123,
       "scorePerOutputDollar": 39.043,
       "url": "https://benchlm.ai/models/step-3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/step-3-7-flash.md"
@@ -18306,7 +18306,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 62.5,
-      "overallRank": 48,
+      "overallRank": 49,
       "scorePerOutputDollar": 23.148,
       "url": "https://benchlm.ai/models/step-5-preview",
       "markdownUrl": "https://benchlm.ai/md/models/step-5-preview.md"
@@ -18789,7 +18789,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 45.7,
-      "overallRank": 113,
+      "overallRank": 114,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ternary-bonsai-2-27b",
       "markdownUrl": "https://benchlm.ai/md/models/ternary-bonsai-2-27b.md"
@@ -18998,9 +18998,9 @@
       "note": "Arcee's public pricing page lists Trinity-Large-Thinking at $0.25 input / $0.90 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 36.7,
-      "overallRank": 179,
-      "scorePerOutputDollar": 40.778,
+      "displayScore": 36.8,
+      "overallRank": 178,
+      "scorePerOutputDollar": 40.889,
       "url": "https://benchlm.ai/models/trinity-large-thinking",
       "markdownUrl": "https://benchlm.ai/md/models/trinity-large-thinking.md"
     },
@@ -20028,7 +20028,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 24.9,
-      "overallRank": 216,
+      "overallRank": 217,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/zaya1-8b",
       "markdownUrl": "https://benchlm.ai/md/models/zaya1-8b.md"
@@ -20118,5 +20118,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:17a36684df6edfed294f0c675a5d83b18c6b3c2b7eeeecde8efb4e6a6cbf1bd0"
+  "dataVersion": "sha256:07a98db284b36b2e2f93937069450e122ff03d96168ef0d556f272900b1665d8"
 }
