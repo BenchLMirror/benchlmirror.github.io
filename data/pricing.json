@@ -8,16 +8,16 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-10T11:21:54.650Z",
-  "sourceLastUpdated": "December 8, 2026",
+  "generatedAt": "2026-12-11T13:30:34.819Z",
+  "sourceLastUpdated": "December 10, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
     "src/data/pricingSupplemental.js"
   ],
   "manifestUrl": "https://benchlm.ai/data/manifest.json",
   "counts": {
-    "pricedRows": 957,
-    "numericPricingRows": 438
+    "pricedRows": 961,
+    "numericPricingRows": 442
   },
   "items": [
     {
@@ -1615,6 +1615,27 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/canary-180m-flash",
       "markdownUrl": "https://benchlm.ai/md/models/canary-180m-flash.md"
+    },
+    {
+      "canonicalModelKey": "carina-60b",
+      "slug": "carina-60b",
+      "model": "Carina 60B",
+      "creator": "Multiverse Computing",
+      "sourceType": "Proprietary",
+      "contextWindow": "100K",
+      "contextWindowTokens": 100000,
+      "inputPrice": 0.022,
+      "outputPrice": 0.085,
+      "cachedInputPrice": 0.0022,
+      "trainingPrice": null,
+      "note": "CompactifAI standard API rates per million tokens. The listed context window applies to EU and US 1.",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/carina-60b",
+      "markdownUrl": "https://benchlm.ai/md/models/carina-60b.md"
     },
     {
       "canonicalModelKey": "cartesia-ink-whisper",
@@ -3694,6 +3715,27 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/dessa",
       "markdownUrl": "https://benchlm.ai/md/models/dessa.md"
+    },
+    {
+      "canonicalModelKey": "devstral-small-2",
+      "slug": "devstral-small-2",
+      "model": "Devstral Small 2",
+      "creator": "Mistral",
+      "sourceType": "Open Weight",
+      "contextWindow": "256K",
+      "contextWindowTokens": 256000,
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Mistral publishes Devstral Small 2 under Apache-2.0 for self-hosting. Mistral's API docs list devstral-small-2512 as deprecated since February 27, 2026 and show no current rate, so BenchLM represents the open-weight row as self-host/free-per-token before infrastructure costs.",
+      "hasNumericPricing": true,
+      "isFreePricing": true,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/devstral-small-2",
+      "markdownUrl": "https://benchlm.ai/md/models/devstral-small-2.md"
     },
     {
       "canonicalModelKey": "decision-index-0-3-dinah-0",
@@ -16128,6 +16170,27 @@
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-asr-1-7b.md"
     },
     {
+      "canonicalModelKey": "qwen3-coder-30b-a3b",
+      "slug": "qwen3-coder-30b-a3b",
+      "model": "Qwen3-Coder 30B-A3B",
+      "creator": "Alibaba",
+      "sourceType": "Open Weight",
+      "contextWindow": "256K",
+      "contextWindowTokens": 256000,
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Qwen publishes Qwen3-Coder-30B-A3B-Instruct under Apache-2.0 for self-hosting. Alibaba Model Studio announced it would stop hosting qwen3-coder-30b-a3b-instruct, so BenchLM represents the open-weight row as self-host/free-per-token before infrastructure costs; third-party host prices vary.",
+      "hasNumericPricing": true,
+      "isFreePricing": true,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/qwen3-coder-30b-a3b",
+      "markdownUrl": "https://benchlm.ai/md/models/qwen3-coder-30b-a3b.md"
+    },
+    {
       "canonicalModelKey": "native-judgebench-qwen3-nemotron-32b-genrm-principle",
       "slug": "native-judgebench-qwen3-nemotron-32b-genrm-principle",
       "model": "Qwen3-Nemotron-32B-GenRM-Principle (JudgeBench)",
@@ -18354,6 +18417,27 @@
       "markdownUrl": "https://benchlm.ai/md/models/step-audio-chat-130b.md"
     },
     {
+      "canonicalModelKey": "subq-savant-1-4",
+      "slug": "subq-savant-1-4",
+      "model": "SubQ Savant 1.4",
+      "creator": "Subquadratic",
+      "sourceType": "Proprietary",
+      "contextWindow": "4M",
+      "contextWindowTokens": 4000000,
+      "inputPrice": 0.1,
+      "outputPrice": 0.5,
+      "cachedInputPrice": 0.01,
+      "trainingPrice": null,
+      "note": "Standard rates per million tokens: $0.10 input, $0.01 cached input, $0.50 output. Subquadratic advertised a free launch offer with an end date of December 13, 2026. No cutoff time is published.",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/subq-savant-1-4",
+      "markdownUrl": "https://benchlm.ai/md/models/subq-savant-1-4.md"
+    },
+    {
       "canonicalModelKey": "subq-snap-1-1",
       "slug": "subq-snap-1-1",
       "model": "SubQ Snap 1.1",
@@ -18386,7 +18470,7 @@
       "outputPrice": 0,
       "cachedInputPrice": null,
       "trainingPrice": null,
-      "note": "Standard rates per million tokens: $0.04 for text input, $0.08 for image input, and no output charge. The numeric input field represents text only.",
+      "note": "Standard rates per million tokens: $0.04 for text input, $0.08 for image input, and no output charge. The numeric input field represents text only. Subquadratic advertised a free launch offer ending December 13, 2026, without stating a cutoff time (source: https://subq.ai/snap).",
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": null,
@@ -20118,5 +20202,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:07a98db284b36b2e2f93937069450e122ff03d96168ef0d556f272900b1665d8"
+  "dataVersion": "sha256:54f136b1ead9de9de9faa44bf408062c00eab32e30ff1032952c843498e96be6"
 }

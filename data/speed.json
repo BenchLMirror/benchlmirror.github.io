@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-10T11:21:54.650Z",
+  "generatedAt": "2026-12-11T13:30:34.819Z",
   "sourceLastUpdated": "2026-12-09",
   "sourceFiles": [
     "src/data/modelOperationalMetrics.js"
