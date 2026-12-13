@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-12T12:22:15.080Z",
+  "generatedAt": "2026-12-13T08:11:49.473Z",
   "sourceLastUpdated": "December 11, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -917,7 +917,7 @@
       "note": "Reflection publishes downloadable Apache 2.0 weights and, per the October 16, 2026 launch post, serves Beam-1.0-501B-A23B through its API in public beta, free to start. No per-token tariff is published; the account-gated platform pricing page shows none. Hardware costs for self-hosting are separate. The model id and request limits are documented on the developer Models page.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 42.7,
+      "displayScore": 42.8,
       "overallRank": 143,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/reflection-beam",
@@ -6545,9 +6545,9 @@
       "note": "OpenAI's GPT-5.1-Codex model documentation lists $1.25 input / $0.125 cached input / $10.00 output per million text tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43.6,
+      "displayScore": 43.7,
       "overallRank": 135,
-      "scorePerOutputDollar": 4.36,
+      "scorePerOutputDollar": 4.37,
       "url": "https://benchlm.ai/models/gpt-5-1-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1-codex.md"
     },
@@ -7133,9 +7133,9 @@
       "note": "Standard costs $8 input, $0.40 cached input and $40 output per million tokens up to 272,000 input tokens. Above that threshold, the full request costs $16 input, $0.80 cached input and $60 output. Cache writes cost $10 (30 minutes) or $20 (12 hours) per million short-context tokens; long-context writes cost $20 or $40. Batch is half of Standard; Fast is twice Standard. Ultrafast is not available. OpenAI lists Standard audio input at $8 and cached audio at $0.40 per million audio tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 93.1,
+      "displayScore": 93,
       "overallRank": 2,
-      "scorePerOutputDollar": 2.327,
+      "scorePerOutputDollar": 2.325,
       "url": "https://benchlm.ai/models/gpt-6-3-astra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-3-astra.md"
     },
@@ -7197,7 +7197,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 36.8,
-      "overallRank": 179,
+      "overallRank": 181,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gpt-oss-120b",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-oss-120b.md"
@@ -7554,7 +7554,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 49.8,
-      "overallRank": 100,
+      "overallRank": 99,
       "scorePerOutputDollar": 19.92,
       "url": "https://benchlm.ai/models/grok-4-20-beta",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-20-beta.md"
@@ -8267,8 +8267,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 49.9,
-      "overallRank": 98,
+      "displayScore": 49.8,
+      "overallRank": 100,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy3",
       "markdownUrl": "https://benchlm.ai/md/models/hy3.md"
@@ -12803,9 +12803,9 @@
       "note": "Xiaomi's MiMo-V2.6 launch page lists $0.14/M cache-miss input, $0.0028/M cache-hit input, and $0.28/M output tokens for MiMo-V2.6-Flash; cache writes are free for a limited time.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 62.6,
+      "displayScore": 62.5,
       "overallRank": 50,
-      "scorePerOutputDollar": 223.571,
+      "scorePerOutputDollar": 223.214,
       "url": "https://benchlm.ai/models/mimo-v2-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-6-flash.md"
     },
@@ -12824,9 +12824,9 @@
       "note": "Xiaomi's MiMo-V2.6 launch page lists $0.435/M cache-miss input, $0.0036/M cache-hit input, and $0.87/M output tokens for MiMo-V2.6-Pro; cache writes are free for a limited time.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 62.9,
+      "displayScore": 62.8,
       "overallRank": 49,
-      "scorePerOutputDollar": 72.299,
+      "scorePerOutputDollar": 72.184,
       "url": "https://benchlm.ai/models/mimo-v2-6-pro",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-6-pro.md"
     },
@@ -16521,7 +16521,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 99,
+      "overallRank": 98,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-6-plus",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-6-plus.md"
@@ -16793,7 +16793,7 @@
       "note": "This row represents the Apache 2.0 self-hosted checkpoint, before infrastructure costs. Hosted qwen4-35b-a3b is documented by Qwen Cloud and Alibaba Cloud Model Studio. Region and deployment scope determine Model Studio rates; no single worldwide hosted rate is recorded.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 57.2,
+      "displayScore": 57.1,
       "overallRank": 74,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen4-35b-a3b",
@@ -17339,7 +17339,7 @@
       "note": "Sarvam's official API pricing page lists Sarvam 105B as free per token.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 26.2,
+      "displayScore": 26.3,
       "overallRank": 216,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/sarvam-105b",
@@ -19125,7 +19125,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 36.8,
-      "overallRank": 181,
+      "overallRank": 179,
       "scorePerOutputDollar": 40.889,
       "url": "https://benchlm.ai/models/trinity-large-thinking",
       "markdownUrl": "https://benchlm.ai/md/models/trinity-large-thinking.md"
@@ -20244,5 +20244,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:5ed3ece11cfd9d264b75e0cdfc91ac2aed5fec7f296b5a95f05fcc0747170720"
+  "dataVersion": "sha256:26143a78f682cc25c26fa0559fa5162aeddaf46579c6a334be610926e7a9629b"
 }
