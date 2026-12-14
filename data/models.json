@@ -8,8 +8,8 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-13T08:11:49.473Z",
-  "sourceLastUpdated": "December 13, 2026",
+  "generatedAt": "2026-12-14T12:55:27.656Z",
+  "sourceLastUpdated": "December 14, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
     "src/data/provenance.js",
@@ -674,7 +674,7 @@
           "frontierMathV2Tier4": 73.171
         },
         "external": {
-          "jokeArena": 1475,
+          "jokeArena": 1482,
           "gameArenaGo": 1530,
           "asciiArena": 1473,
           "pelicanArena": 1543,
@@ -691,7 +691,8 @@
           "ebrBench": 45.7,
           "mirrorCode": 87.8,
           "typesafeWorkflowEvals": 73.1,
-          "automationBenchZapier15": 14
+          "automationBenchZapier15": 14,
+          "rudderBench": 1.73
         }
       },
       "benchmarkSources": {
@@ -868,7 +869,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 91.95,
+          "gertLabs": 91.97,
           "terminalBench41": 60.3,
           "lifeVal": 80.6,
           "browseComp": 91.5,
@@ -977,13 +978,13 @@
           "humanitysFirstExam": 84,
           "agenticRlBench": 14,
           "gameArenaGo": 1718,
-          "asciiArena": 1685,
-          "landmarkArena": 1722,
-          "pelicanArena": 1742,
+          "asciiArena": 1686,
+          "landmarkArena": 1721,
+          "pelicanArena": 1741,
           "frontierPhysics": 23.2,
           "nytConnections": 98.4,
-          "jokeArena": 1559,
-          "chartArena": 1568,
+          "jokeArena": 1555,
+          "chartArena": 1569,
           "landingPageArena": 1647,
           "code2Video": 1565,
           "failureSensorIq": 69.6,
@@ -1019,7 +1020,11 @@
           "honeyBench": 50.8,
           "interactMed": 52.8,
           "automationBenchZapier15": 19,
-          "rsiExam": 45.2
+          "rsiExam": 45.2,
+          "orgWorld": 14.3,
+          "roboDeliberator": 87.08,
+          "frontierDrugBench": 50.5,
+          "robotsLastExam": 25
         }
       },
       "benchmarkSources": {
@@ -1139,7 +1144,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 77.45,
+          "gertLabs": 77.61,
           "terminalBench41": 57.6,
           "terminalBench4": 55.8,
           "terminalBenchScience": 52.6,
@@ -1246,13 +1251,13 @@
           "scale-ai4sci": 3.7,
           "qualsBench": 1509,
           "gameArenaGo": 1580,
-          "asciiArena": 1445,
-          "landmarkArena": 1596,
-          "pelicanArena": 1654,
+          "asciiArena": 1444,
+          "landmarkArena": 1597,
+          "pelicanArena": 1653,
           "frontierPhysics": 11.3,
           "nytConnections": 90,
           "jokeArena": 1544,
-          "chartArena": 1519,
+          "chartArena": 1520,
           "landingPageArena": 1552,
           "code2Video": 1536,
           "stealthMark": 62,
@@ -1268,7 +1273,9 @@
           "honeyBench": 61.8,
           "interactMed": 53,
           "automationBenchZapier15": 11,
-          "rsiExam": 41.2
+          "rsiExam": 41.2,
+          "orgWorld": 48.2,
+          "frontierDrugBench": 42.2
         }
       },
       "benchmarkSources": {
@@ -1654,7 +1661,7 @@
           "agentic": 42,
           "coding": 34,
           "reasoning": 36,
-          "multimodalGrounded": 32,
+          "multimodalGrounded": 33,
           "knowledge": 41,
           "instructionFollowing": 34,
           "math": 31
@@ -1766,11 +1773,11 @@
         },
         "external": {
           "factsMultimodal": 51.5,
-          "asciiArena": 1247,
-          "landmarkArena": 1454,
+          "asciiArena": 1245,
+          "landmarkArena": 1455,
           "pelicanArena": 1582,
           "nytConnections": 88.3,
-          "jokeArena": 1454,
+          "jokeArena": 1458,
           "landingPageArena": 1577,
           "code2Video": 1533,
           "stealthMark": 57.9,
@@ -1779,7 +1786,11 @@
           "mysteryGamePuzzles": 38,
           "mirrorCode": 52.2,
           "honeyBench": 66.2,
-          "interactMed": 48.3
+          "interactMed": 48.3,
+          "orgWorld": 10.7,
+          "rudderBench": 55,
+          "roboDeliberator": 46.67,
+          "frontierDrugBench": 45.6
         }
       },
       "benchmarkSources": {
@@ -1955,7 +1966,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 68.67,
+          "gertLabs": 68.73,
           "terminalBench41": 63.9,
           "terminalBench4": 70.6,
           "gdpvalAa": 1844,
@@ -2068,8 +2079,8 @@
           "humanitysFirstExam": 65.6,
           "frontierPhysics": 27.4,
           "gameArenaGo": 1408,
-          "asciiArena": 1502,
-          "pelicanArena": 1712,
+          "asciiArena": 1503,
+          "pelicanArena": 1713,
           "nytConnections": 80.5,
           "jokeArena": 1537,
           "chartArena": 1433,
@@ -2208,7 +2219,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 71.55,
+          "gertLabs": 71.46,
           "terminalBench41": 38.5,
           "lifeVal": 80,
           "frontierBench": 34.59,
@@ -2297,7 +2308,7 @@
         "external": {
           "humanitysFirstExam": 56.5,
           "gameArenaGo": 1000,
-          "pelicanArena": 1581,
+          "pelicanArena": 1579,
           "jokeArena": 1439,
           "factsMultimodal": 46.4,
           "frontierPhysics": 7.1,
@@ -2329,7 +2340,8 @@
           "mirrorCode": 20,
           "typesafeWorkflowEvals": 74.1,
           "automationBenchZapier15": 8,
-          "reproBoundary": 53.2
+          "reproBoundary": 53.2,
+          "roboDeliberator": 57.5
         }
       },
       "benchmarkSources": {
@@ -2506,7 +2518,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 62.53,
+          "gertLabs": 62.51,
           "terminalBench41": 23,
           "finch": 77.3,
           "b3AgentSecurity": 88,
@@ -2605,11 +2617,11 @@
         },
         "math": {},
         "external": {
-          "landmarkArena": 1332,
+          "landmarkArena": 1334,
           "qualsBench": 1321,
           "jokeArena": 1532,
-          "asciiArena": 1270,
-          "pelicanArena": 1488,
+          "asciiArena": 1271,
+          "pelicanArena": 1489,
           "frontierPhysics": 2.4,
           "nytConnections": 93.6,
           "landingPageArena": 1598,
@@ -2625,7 +2637,9 @@
           "furnitureAssembly": 34.2,
           "honeyBench": 78.5,
           "interactMed": 46.9,
-          "reproBoundary": 31.9
+          "reproBoundary": 31.9,
+          "orcaBench": 60,
+          "orgWorld": 8.9
         }
       },
       "benchmarkSources": {
@@ -2716,8 +2730,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 58.06,
-        "upper": 73.58,
+        "lower": 58.07,
+        "upper": 73.59,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -2885,7 +2899,8 @@
           "patchEval": 79.6,
           "honeyBench": 52.6,
           "frontierMl": 8.8,
-          "interactMed": 46.1
+          "interactMed": 46.1,
+          "orcaBench": 63.9
         }
       }
     },
@@ -2965,7 +2980,7 @@
           "multimodalGrounded": 59,
           "knowledge": 51,
           "multilingual": 18,
-          "instructionFollowing": 56,
+          "instructionFollowing": 57,
           "math": 48
         },
         "categoryRankingEligible": {
@@ -2998,7 +3013,7 @@
           "hleWithTools": 53.5,
           "tau2Bench": 94.7,
           "gdpvalAaNormalized": 31.4,
-          "gertLabs": 44.49,
+          "gertLabs": 44.3,
           "researchClawBench": 18.7,
           "valsTerminalBench21": 61,
           "aaAgenticIndex": 23.9,
@@ -3257,7 +3272,7 @@
           "gdpvalAa": 1593,
           "mcpAtlas": 82.2,
           "toolathlon": 59.9,
-          "gertLabs": 54.28,
+          "gertLabs": 54.44,
           "tau2Bench": 94.4,
           "gdpvalAaNormalized": 47.7,
           "researchClawBench": 21.1,
@@ -3519,7 +3534,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 46.95,
+          "gertLabs": 46.94,
           "terminalBench41": 12.1,
           "frontierBench": 14.59,
           "terminalBench21": 80.4,
@@ -3587,7 +3602,7 @@
         "external": {
           "gameArenaGo": 1107,
           "landmarkArena": 1127,
-          "pelicanArena": 1277,
+          "pelicanArena": 1275,
           "jokeArena": 1491,
           "nytConnections": 75.1,
           "landingPageArena": 1425,
@@ -3689,8 +3704,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 42.41,
-        "upper": 55.67,
+        "lower": 42.42,
+        "upper": 55.68,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -3925,7 +3940,7 @@
           "agentic": 37,
           "coding": 30,
           "reasoning": 38,
-          "multimodalGrounded": 30,
+          "multimodalGrounded": 32,
           "knowledge": 37,
           "multilingual": 16,
           "instructionFollowing": 33,
@@ -3951,7 +3966,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.07,
+          "gertLabs": 57.05,
           "terminalBench41": 21.5,
           "frontierBench": 20.81,
           "terminalBench21": 87.4,
@@ -4029,8 +4044,8 @@
         },
         "external": {
           "gameArenaGo": 512,
-          "asciiArena": 1264,
-          "pelicanArena": 1355,
+          "asciiArena": 1262,
+          "pelicanArena": 1354,
           "factsMultimodal": 39.9,
           "frontierPhysics": 3.6,
           "nytConnections": 78.4,
@@ -4356,8 +4371,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 49.88,
-        "upper": 61.08,
+        "lower": 49.89,
+        "upper": 61.07,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -4419,7 +4434,7 @@
           "agentic": 82,
           "coding": 86,
           "reasoning": 60,
-          "multimodalGrounded": 73,
+          "multimodalGrounded": 72,
           "knowledge": 52,
           "multilingual": 37,
           "instructionFollowing": 73,
@@ -4487,7 +4502,7 @@
           "aaAime2025": 94.3
         },
         "external": {
-          "jokeArena": 1476,
+          "jokeArena": 1473,
           "compileBench": 86.7,
           "chessPuzzles": 36,
           "mysteryGamePuzzles": 23,
@@ -4581,8 +4596,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 47.2,
-        "upper": 67.22,
+        "lower": 47.19,
+        "upper": 67.23,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -4665,7 +4680,7 @@
           "terminalBench2": 77.3,
           "osWorldVerified": 64.7,
           "tau2Bench": 86,
-          "gertLabs": 51.99,
+          "gertLabs": 52,
           "jobBench": 33.7,
           "terminalBenchHard": 53
         },
@@ -4685,7 +4700,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 78.5,
-          "designArenaWebsite": 1205
+          "designArenaWebsite": 1204
         },
         "knowledge": {
           "aaGpqaDiamond": 91.5,
@@ -4843,7 +4858,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 55.52,
+          "gertLabs": 55.43,
           "terminalBench21": 80,
           "mcpAtlas": 88.1,
           "toolathlon": 75.6,
@@ -5047,7 +5062,7 @@
           "agentic": 30,
           "coding": 41,
           "reasoning": 18,
-          "multimodalGrounded": 24,
+          "multimodalGrounded": 25,
           "knowledge": 22,
           "instructionFollowing": 22,
           "math": 19
@@ -5082,7 +5097,7 @@
           "tau2Bench": 98,
           "apexAgentsAa": 37.7,
           "gdpvalAaNormalized": 42.5,
-          "gertLabs": 66.2,
+          "gertLabs": 66.17,
           "researchClawBench": 17,
           "osWorld2": 13,
           "jobBench": 42.7,
@@ -5338,7 +5353,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 54,
         "categoryRanks": {
-          "agentic": 70,
+          "agentic": 71,
           "coding": 70,
           "reasoning": 40,
           "multimodalGrounded": 48,
@@ -5617,7 +5632,7 @@
           "agentic": 87,
           "coding": 79,
           "reasoning": 71,
-          "multimodalGrounded": 56,
+          "multimodalGrounded": 55,
           "knowledge": 76,
           "multilingual": 30,
           "instructionFollowing": 78,
@@ -5643,7 +5658,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 35.22,
+          "gertLabs": 35.27,
           "terminalBench2": 70.3,
           "qwenClawBench": 61.8,
           "qwenWebBench": 1536,
@@ -5764,8 +5779,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 48.14,
-        "upper": 63.38,
+        "lower": 48.15,
+        "upper": 63.37,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -6045,7 +6060,7 @@
           "deepSearchQa": 73.6,
           "apexAgentsAa": 33.3,
           "gdpvalAaNormalized": 37.3,
-          "gertLabs": 59.62,
+          "gertLabs": 59.67,
           "researchClawBench": 15.3,
           "jobBench": 38.9,
           "exploitGym": 6,
@@ -6276,7 +6291,7 @@
           "agentic": 60,
           "coding": 69,
           "reasoning": 32,
-          "multimodalGrounded": 55,
+          "multimodalGrounded": 56,
           "knowledge": 46,
           "multilingual": 31,
           "instructionFollowing": 48,
@@ -6302,7 +6317,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 52.71,
+          "gertLabs": 52.67,
           "terminalBench41": 6.7,
           "finch": 67.4,
           "terminalBench2": 67.9,
@@ -6384,7 +6399,8 @@
           "mirrorCode": 33.3,
           "honeyBench": 71.4,
           "typesafeWorkflowEvals": 65.5,
-          "reproBoundary": 27.7
+          "reproBoundary": 27.7,
+          "rudderBench": 42.18
         }
       },
       "benchmarkSources": {
@@ -6544,7 +6560,7 @@
         "verifiedRankingEligible": true,
         "overallRank": 61,
         "categoryRanks": {
-          "agentic": 71,
+          "agentic": 72,
           "coding": 71,
           "reasoning": 50,
           "multimodalGrounded": 42,
@@ -6582,7 +6598,7 @@
           "tau2Bench": 95.3,
           "gdpvalAaNormalized": 42.2,
           "apexAgentsAa": 47.1,
-          "gertLabs": 48.24,
+          "gertLabs": 48.21,
           "researchClawBench": 18,
           "aaEnterpriseOpsGym": 50.1,
           "valsTerminalBench21": 74.2,
@@ -7075,7 +7091,7 @@
           "agentic": 85,
           "coding": 74,
           "reasoning": 78,
-          "multimodalGrounded": 83,
+          "multimodalGrounded": 84,
           "knowledge": 70,
           "multilingual": 32,
           "instructionFollowing": 61,
@@ -7112,7 +7128,7 @@
           "tau2Bench": 95.9,
           "gdpvalAaNormalized": 26.9,
           "apexAgentsAa": 28.5,
-          "gertLabs": 46.8,
+          "gertLabs": 46.78,
           "researchClawBench": 18,
           "osWorld2": 4.6,
           "valsTerminalBench21": 53.6,
@@ -7281,8 +7297,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 46.72,
-        "upper": 58.5,
+        "lower": 46.73,
+        "upper": 58.51,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -7341,7 +7357,7 @@
           "agentic": 99,
           "coding": 91,
           "reasoning": 64,
-          "multimodalGrounded": 84,
+          "multimodalGrounded": 83,
           "instructionFollowing": 88,
           "math": 60
         },
@@ -7367,7 +7383,7 @@
         "agentic": {
           "clawEval": 49.2,
           "tau2Bench": 43.3,
-          "gertLabs": 34.02,
+          "gertLabs": 34.03,
           "jobBench": 11.4,
           "valsTerminalBench21": 53.9
         },
@@ -7619,7 +7635,7 @@
           "aaItbench": 46.7,
           "aaTerminalBench21": 83.1,
           "aaAnalystAgent": 43.8,
-          "gertLabs": 47.7,
+          "gertLabs": 47.69,
           "researchClawBench": 20.7,
           "valsTerminalBench21": 68.5,
           "apprenticeBench": 7
@@ -7874,7 +7890,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 53.43,
+          "gertLabs": 53.44,
           "terminalBench41": 17.6,
           "frontierBench": 14.32,
           "terminalBench21": 84.7,
@@ -7946,11 +7962,11 @@
         "external": {
           "gameArenaGo": 447,
           "asciiArena": 1231,
-          "pelicanArena": 1407,
+          "pelicanArena": 1408,
           "factsMultimodal": 37.4,
           "frontierPhysics": 3.6,
           "nytConnections": 69.4,
-          "chartArena": 1403,
+          "chartArena": 1408,
           "dayjobHealthcare": 1.2,
           "dayjob": 1.1,
           "stealthMark": 36.5,
@@ -8127,7 +8143,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.8,
+          "gertLabs": 48.79,
           "frontierBench": 4.59,
           "terminalBench21": 81,
           "mcpAtlas": 76.8,
@@ -8375,7 +8391,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 29.92,
+          "gertLabs": 29.78,
           "terminalBench41": 7.6,
           "terminalBench21": 66,
           "browseComp": 83.52,
@@ -8447,7 +8463,8 @@
           "stealthMark": 39.7,
           "babaIsBench": 46,
           "chessPuzzles": 17,
-          "mysteryGamePuzzles": 8
+          "mysteryGamePuzzles": 8,
+          "orgWorld": 0
         }
       },
       "benchmarkSources": {
@@ -8632,7 +8649,7 @@
           "wideResearch": 74.3,
           "tau2Bench": 97.7,
           "gdpvalAaNormalized": 24.5,
-          "gertLabs": 31.19,
+          "gertLabs": 31.16,
           "researchClawBench": 18,
           "valsTerminalBench21": 53.2,
           "gdpvalAa": 1066,
@@ -8890,7 +8907,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 26.49,
+          "gertLabs": 26.5,
           "terminalBench41": 0,
           "terminalBench21": 63.8,
           "browseComp": 77.1,
@@ -9038,8 +9055,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 46.77,
-        "upper": 56.39
+        "lower": 46.78,
+        "upper": 56.4
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -9121,7 +9138,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 40.57,
+          "gertLabs": 40.56,
           "kimiClaw247": 46.9,
           "mcpAtlas": 76,
           "mcpMarkVerified": 81.1,
@@ -9282,7 +9299,7 @@
           "agentic": 66,
           "coding": 59,
           "reasoning": 62,
-          "multimodalGrounded": 63,
+          "multimodalGrounded": 62,
           "knowledge": 49,
           "instructionFollowing": 46,
           "math": 44
@@ -9714,7 +9731,7 @@
         "verifiedRankingEligible": true,
         "overallRank": 94,
         "categoryRanks": {
-          "agentic": 94,
+          "agentic": 93,
           "coding": 85,
           "reasoning": 86,
           "multimodalGrounded": 70,
@@ -9965,7 +9982,7 @@
           "agentic": 28,
           "coding": 36,
           "reasoning": 41,
-          "multimodalGrounded": 41,
+          "multimodalGrounded": 38,
           "knowledge": 84,
           "multilingual": 35,
           "instructionFollowing": 39,
@@ -9991,7 +10008,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 58.72,
+          "gertLabs": 58.67,
           "terminalBench41": 40,
           "aaAutomationBenchStrict": 13.9,
           "agentsLastExamLinux": 57,
@@ -10060,8 +10077,8 @@
         "external": {
           "humanitysFirstExam": 42.5,
           "gameArenaGo": 1071,
-          "asciiArena": 1328,
-          "pelicanArena": 1334,
+          "asciiArena": 1327,
+          "pelicanArena": 1333,
           "frontierPhysics": 4.2,
           "nytConnections": 65.7,
           "factsMultimodal": 38.9,
@@ -10143,7 +10160,7 @@
         "verifiedRankingEligible": true,
         "overallRank": 87,
         "categoryRanks": {
-          "agentic": 93,
+          "agentic": 94,
           "coding": 78,
           "reasoning": 70,
           "multimodalGrounded": 80,
@@ -10176,7 +10193,7 @@
           "clawEval": 67.8,
           "cyberGym": 65.2,
           "tau2Bench": 79.5,
-          "gertLabs": 47.34,
+          "gertLabs": 47.33,
           "osWorld2": 8.3,
           "jobBench": 36.9,
           "valsTerminalBench21": 57.3,
@@ -10203,7 +10220,7 @@
         "multimodalGrounded": {
           "charxiv": 77.4,
           "aaMmmuPro": 70.6,
-          "designArenaWebsite": 1327
+          "designArenaWebsite": 1326
         },
         "knowledge": {
           "gpqa": 89.9,
@@ -10796,8 +10813,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 38.84,
-        "upper": 47.58
+        "lower": 38.83,
+        "upper": 47.57
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -10888,7 +10905,7 @@
           "androidWorld": 70.3,
           "tau2Bench": 94.2,
           "gdpvalAaNormalized": 24.3,
-          "gertLabs": 32.25,
+          "gertLabs": 32.2,
           "aaAgenticIndex": 20.07,
           "gdpvalAa": 1069
         },
@@ -10989,8 +11006,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 34.3,
-        "upper": 56.16,
+        "lower": 34.29,
+        "upper": 56.15,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -11072,7 +11089,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 32.62,
+          "gertLabs": 32.59,
           "mcpAtlas": 75.5,
           "deepSearchQa": 74.6,
           "skillsBench": 44.3,
@@ -11647,7 +11664,7 @@
           "tau2Bench": 98.2,
           "cyberGym": 43.2,
           "apexAgentsAa": 14.5,
-          "gertLabs": 27.69,
+          "gertLabs": 27.68,
           "terminalBenchHard": 43.2
         },
         "coding": {
@@ -11849,7 +11866,8 @@
         "math": {},
         "external": {
           "nytConnections": 51.7,
-          "mysteryGamePuzzles": 17
+          "mysteryGamePuzzles": 17,
+          "roboDeliberator": 16.67
         }
       }
     },
@@ -11867,8 +11885,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 55.43,
-        "upper": 64.07
+        "lower": 55.44,
+        "upper": 64.08
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -12019,7 +12037,7 @@
         },
         "korean": {},
         "external": {
-          "jokeArena": 1537,
+          "jokeArena": 1530,
           "gameArenaGo": 561,
           "benchflowSkillsBench": 51.7,
           "nytConnections": 83.6,
@@ -12029,7 +12047,8 @@
           "mysteryGamePuzzles": 23,
           "furnitureAssembly": 38.3,
           "ebrBench": 23,
-          "mirrorCode": 32.2
+          "mirrorCode": 32.2,
+          "experienceReaderBench": 31.18
         }
       },
       "benchmarkSources": {
@@ -12175,7 +12194,7 @@
         "verifiedRankingEligible": true,
         "overallRank": 138,
         "categoryRanks": {
-          "agentic": 147,
+          "agentic": 148,
           "coding": 103,
           "reasoning": 121,
           "knowledge": 118,
@@ -12212,7 +12231,7 @@
           "clawEval": 48.7,
           "apexAgentsAa": 10.6,
           "gdpvalAaNormalized": 25.5,
-          "gertLabs": 28.79,
+          "gertLabs": 28.76,
           "valsTerminalBench21": 48.7,
           "aaAgenticIndex": 16.81,
           "gdpvalAa": 1087
@@ -12238,7 +12257,7 @@
           "critpt": 0.6
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1284
+          "designArenaWebsite": 1283
         },
         "knowledge": {
           "hle": 28,
@@ -12465,7 +12484,7 @@
           "wideResearch": 76.4,
           "cyberGym": 50.6,
           "tau2Bench": 86.3,
-          "gertLabs": 45.95,
+          "gertLabs": 45.94,
           "jobBench": 32.3
         },
         "coding": {
@@ -12712,7 +12731,7 @@
           "tau2Bench": 95.9,
           "bfclV4": 68.3,
           "apexAgentsAa": 11.5,
-          "gertLabs": 35.43,
+          "gertLabs": 35.41,
           "researchClawBench": 14,
           "jobBench": 8.73,
           "gdpvalAaNormalized": 17,
@@ -12903,7 +12922,7 @@
           "browseComp": 61,
           "osWorldVerified": 56.2,
           "tau2Bench": 93.9,
-          "gertLabs": 28.98,
+          "gertLabs": 28.96,
           "aaItbench": 35.5
         },
         "coding": {
@@ -12947,7 +12966,8 @@
         },
         "math": {},
         "external": {
-          "nytConnections": 47.9
+          "nytConnections": 47.9,
+          "experienceReaderBench": 46.5
         }
       }
     },
@@ -12965,8 +12985,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 32.02,
-        "upper": 43.18,
+        "lower": 32.03,
+        "upper": 43.19,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -13055,7 +13075,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 19.6,
+          "gertLabs": 19.58,
           "tau2Bench": 43.6,
           "gdpvalAaNormalized": 3.2,
           "gdpvalAa": 713
@@ -13095,7 +13115,7 @@
         },
         "math": {},
         "external": {
-          "chartArena": 1326,
+          "chartArena": 1327,
           "factsMultimodal": 39.5,
           "stealthMark": 19.7
         }
@@ -13257,8 +13277,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 37.9,
-        "upper": 52.26,
+        "lower": 37.91,
+        "upper": 52.27,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -13317,7 +13337,7 @@
           "agentic": 117,
           "coding": 118,
           "reasoning": 116,
-          "multimodalGrounded": 72,
+          "multimodalGrounded": 73,
           "knowledge": 119,
           "multilingual": 56,
           "instructionFollowing": 102,
@@ -13520,7 +13540,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 27.25,
+          "gertLabs": 27.24,
           "terminalBench21": 56.4,
           "pinchBench": 90,
           "browseComp": 44.4,
@@ -13767,7 +13787,7 @@
           "cyberHarmfulRefusal": 84,
           "tau2Bench": 59.9,
           "gdpvalAaNormalized": 5.9,
-          "gertLabs": 27.6,
+          "gertLabs": 27.57,
           "aaAgenticIndex": 6.73,
           "gdpvalAa": 755,
           "aaItbench": 37.3
@@ -13913,7 +13933,7 @@
           "apexAgentsAa": 3.1,
           "tau2Bench": 65.8,
           "gdpvalAaNormalized": 5.4,
-          "gertLabs": 21.04,
+          "gertLabs": 21,
           "aaAgenticIndex": 6.21,
           "gdpvalAa": 745
         },
@@ -14072,7 +14092,7 @@
           "wideResearch": 60.1,
           "tau2Bench": 95.3,
           "gdpvalAaNormalized": 19.6,
-          "gertLabs": 20.88,
+          "gertLabs": 20.85,
           "aaAgenticIndex": 15.02,
           "gdpvalAa": 992
         },
@@ -14151,8 +14171,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 37.35,
-        "upper": 50.41,
+        "lower": 37.36,
+        "upper": 50.42,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -14160,7 +14180,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 133,
+      "overallRank": 132,
       "url": "https://benchlm.ai/models/glm-4-7",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-7.md",
       "id": 48,
@@ -14206,7 +14226,7 @@
       "ranking": {
         "rankingEligible": true,
         "verifiedRankingEligible": false,
-        "overallRank": 133,
+        "overallRank": 132,
         "categoryRanks": {
           "agentic": 155,
           "coding": 122,
@@ -14360,8 +14380,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 28.7,
-        "upper": 42.86,
+        "lower": 28.69,
+        "upper": 42.85,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -14419,7 +14439,7 @@
         "verifiedRankingEligible": true,
         "overallRank": 185,
         "categoryRanks": {
-          "agentic": 164,
+          "agentic": 165,
           "coding": 171,
           "reasoning": 151,
           "multimodalGrounded": 103,
@@ -14450,7 +14470,7 @@
           "browseComp": 61,
           "osWorldVerified": 54.5,
           "tau2Bench": 89.2,
-          "gertLabs": 20.18
+          "gertLabs": 20.12
         },
         "coding": {
           "sweVerified": 69.2,
@@ -14626,6 +14646,9 @@
           "aime2024": 79.8,
           "math500": 97.3,
           "aaMath500": 98.3
+        },
+        "external": {
+          "frontierDrugBench": 37.8
         }
       }
     },
@@ -14905,8 +14928,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 32.35,
-        "upper": 44.01,
+        "lower": 32.37,
+        "upper": 44.03,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -16234,7 +16257,11 @@
           "mirrorCode": 98.9,
           "interactMed": 58.3,
           "automationBenchZapier15": 45,
-          "rsiExam": 47.2
+          "rsiExam": 47.2,
+          "orcaBench": 78,
+          "orgWorld": 69.6,
+          "robotsLastExam": 57.5,
+          "experienceReaderBench": 80.23
         }
       }
     },
@@ -16460,7 +16487,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 65.18,
+          "gertLabs": 65.2,
           "terminalBench41": 59.7,
           "terminalBench4": 65.7,
           "terminalBenchScience": 38.1,
@@ -16550,9 +16577,9 @@
         "instructionFollowing": {},
         "math": {},
         "external": {
-          "chartArena": 1496,
-          "fpsArena": 1380,
-          "pelicanArena": 1589,
+          "chartArena": 1485,
+          "fpsArena": 1374,
+          "pelicanArena": 1593,
           "frontierPhysics": 6.5,
           "nytConnections": 93.4,
           "stealthMark": 55.2,
@@ -16570,7 +16597,12 @@
           "frontierEcon": 31.5,
           "interactMed": 48.3,
           "automationBenchZapier15": 45,
-          "rsiExam": 35.6
+          "rsiExam": 35.6,
+          "orcaBench": 59.8,
+          "orgWorld": 48.2,
+          "frontierDrugBench": 46.9,
+          "robotsLastExam": 12.5,
+          "experienceReaderBench": 73
         }
       }
     },
@@ -16724,9 +16756,9 @@
           "coworkerBench": 68.2,
           "kaggleBenchCad21": 86.2,
           "scale-ai4sci": 24.3,
-          "chartArena": 1507,
+          "chartArena": 1506,
           "factsMultimodal": 54.9,
-          "fpsArena": 1635,
+          "fpsArena": 1644,
           "qualsBench": 1530,
           "gameArenaGo": 1729,
           "humanitysFirstExam": 90.7,
@@ -16746,7 +16778,11 @@
           "exploitBenchInternalPort": 53.5,
           "exploitGymHoneypot": 0,
           "frontierEcon": 80.67,
-          "rsiExam": 48.7
+          "rsiExam": 48.7,
+          "orcaBench": 62.2,
+          "orgWorld": 23.2,
+          "robotsLastExam": 32.5,
+          "experienceReaderBench": 79.8
         }
       }
     },
@@ -16850,7 +16886,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 83.07,
+          "gertLabs": 83.06,
           "terminalBench41": 65.8,
           "terminalBench4": 66.4,
           "terminalBenchScience": 58.7,
@@ -16939,7 +16975,7 @@
           "biomedicalImageAnalysis": 71.4,
           "officeQa": 78.9,
           "officeQaPro": 67.7,
-          "designArenaWebsite": 1381,
+          "designArenaWebsite": 1382,
           "benchCad21": 49,
           "benchCad21WithTools": 65.3
         },
@@ -16990,15 +17026,15 @@
           "coworkerBench": 47,
           "kaggleBenchCad21": 59.4,
           "scale-ai4sci": 7.3,
-          "fpsArena": 1563,
+          "fpsArena": 1566,
           "qualsBench": 1463,
           "shellBench": 51.3,
           "humanitysFirstExam": 70,
           "agenticRlBench": 14,
           "gameArenaGo": 1415,
-          "asciiArena": 1618,
-          "landmarkArena": 1770,
-          "pelicanArena": 1716,
+          "asciiArena": 1617,
+          "landmarkArena": 1771,
+          "pelicanArena": 1715,
           "frontierPhysics": 27.4,
           "cookieBench": 91.5,
           "blenderWorldText": 86.1,
@@ -17025,7 +17061,13 @@
           "interactMed": 52.1,
           "automationBenchZapier15": 27,
           "rsiExam": 45.5,
-          "cadAgentBench": 63
+          "cadAgentBench": 63,
+          "orcaBench": 76.7,
+          "orgWorld": 19.6,
+          "roboDeliberator": 77.5,
+          "frontierDrugBench": 49.3,
+          "robotsLastExam": 48.75,
+          "experienceReaderBench": 69.83
         }
       },
       "benchmarkSources": {
@@ -17212,15 +17254,15 @@
           "humanitysFirstExam": 81.7,
           "agenticRlBench": 22.8,
           "gameArenaGo": 1463,
-          "asciiArena": 1644,
-          "landmarkArena": 1664,
+          "asciiArena": 1643,
+          "landmarkArena": 1667,
           "pelicanArena": 1736,
           "frontierPhysics": 19.6,
           "cookieBench": 89.7,
           "blenderWorldText": 85.3,
           "nytConnections": 97.8,
-          "jokeArena": 1523,
-          "chartArena": 1579,
+          "jokeArena": 1527,
+          "chartArena": 1580,
           "landingPageArena": 1703,
           "dayjobHealthcare": 10.8,
           "dayjob": 15.5,
@@ -17242,7 +17284,10 @@
           "interactMed": 52.4,
           "automationBenchZapier15": 16,
           "cadAgentBench": 73,
-          "dejaVuBench": 62.85
+          "dejaVuBench": 62.85,
+          "orcaBench": 69.5,
+          "roboDeliberator": 70.83,
+          "frontierDrugBench": 50.1
         }
       }
     },
@@ -17401,19 +17446,19 @@
           "coworkerBench": 55.3,
           "kaggleBenchCad21": 64.5,
           "scale-ai4sci": 11.7,
-          "fpsArena": 1473,
+          "fpsArena": 1468,
           "qualsBench": 1596,
-          "jokeArena": 1438,
+          "jokeArena": 1432,
           "shellBench": 58.3,
           "humanitysFirstExam": 79.2,
           "agenticRlBench": 19.3,
           "frontierPhysics": 19,
           "gameArenaGo": 1840,
-          "asciiArena": 2043,
-          "landmarkArena": 1531,
+          "asciiArena": 2045,
+          "landmarkArena": 1527,
           "pelicanArena": 1652,
           "nytConnections": 99.3,
-          "chartArena": 1476,
+          "chartArena": 1477,
           "landingPageArena": 1472,
           "dayjobHealthcare": 15.6,
           "dayjob": 19.7,
@@ -17426,7 +17471,10 @@
           "spireClimb": 31.2,
           "interactMed": 55.3,
           "automationBenchZapier15": 45,
-          "rsiExam": 44.9
+          "rsiExam": 44.9,
+          "orgWorld": 55.4,
+          "robotsLastExam": 30,
+          "experienceReaderBench": 72.7
         }
       }
     },
@@ -17444,7 +17492,7 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 82.16,
+        "lower": 82.15,
         "upper": 100,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
@@ -17571,8 +17619,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 81.14,
-        "upper": 89.84
+        "lower": 81.12,
+        "upper": 89.82
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -17656,7 +17704,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 86.77,
+          "gertLabs": 86.62,
           "terminalBench41": 61.5,
           "terminalBenchScience": 68,
           "lifeVal": 83.8,
@@ -17714,7 +17762,7 @@
           "kaggleBenchCad21": 73.3,
           "chartArena": 1622,
           "factsMultimodal": 55.3,
-          "fpsArena": 1502,
+          "fpsArena": 1505,
           "qualsBench": 1457,
           "gameArenaGo": 1493,
           "humanitysFirstExam": 87.5,
@@ -17730,7 +17778,9 @@
           "furnitureAssembly": 90.8,
           "ebrBench": 67.6,
           "mirrorCode": 70,
-          "rsiExam": 43.3
+          "rsiExam": 43.3,
+          "rudderBench": 59.59,
+          "experienceReaderBench": 74.8
         }
       }
     },
@@ -17873,19 +17923,19 @@
           "stealthMark": 65,
           "kaggleBenchCad21": 70,
           "scale-ai4sci": 14.3,
-          "chartArena": 1519,
+          "chartArena": 1518,
           "factsMultimodal": 65,
           "medTerm90": 94.4,
           "qualsBench": 1716,
-          "landmarkArena": 1697,
+          "landmarkArena": 1694,
           "gameArenaGo": 1890,
           "landingPageArena": 1489,
           "dayjobHealthcare": 21.6,
           "dayjob": 25.2,
           "humanitysFirstExam": 85.6,
-          "asciiArena": 1907,
+          "asciiArena": 1912,
           "agenticRlBench": 10.5,
-          "pelicanArena": 1642,
+          "pelicanArena": 1646,
           "frontierPhysics": 23.2,
           "chessPuzzles": 83,
           "mysteryGamePuzzles": 85,
@@ -17894,7 +17944,8 @@
           "spireClimb": 51.2,
           "mirrorCode": 61.1,
           "frontierEcon": 58.68,
-          "automationBenchZapier15": 71
+          "automationBenchZapier15": 71,
+          "orcaBench": 78.4
         }
       }
     },
@@ -17997,7 +18048,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 83.61,
+          "gertLabs": 83.65,
           "terminalBench41": 53.3,
           "terminalBench4": 50.3,
           "terminalBenchScience": 58.3,
@@ -18069,7 +18120,9 @@
           "chessPuzzles": 66,
           "interactMed": 47.9,
           "automationBenchZapier15": 24,
-          "cadAgentBench": 62
+          "cadAgentBench": 62,
+          "rudderBench": 58.05,
+          "roboDeliberator": 81.25
         }
       }
     },
@@ -18173,7 +18226,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 80.33,
+          "gertLabs": 80.35,
           "terminalBench41": 55.5,
           "automationBench": 51.3,
           "financeAgentV2": 65.4,
@@ -18249,13 +18302,13 @@
           "humanitysFirstExam": 76.6,
           "agenticRlBench": 7,
           "gameArenaGo": 1655,
-          "asciiArena": 1937,
-          "landmarkArena": 1594,
-          "pelicanArena": 1654,
+          "asciiArena": 1938,
+          "landmarkArena": 1598,
+          "pelicanArena": 1656,
           "frontierPhysics": 8.3,
           "nytConnections": 98.6,
-          "jokeArena": 1460,
-          "chartArena": 1509,
+          "jokeArena": 1461,
+          "chartArena": 1510,
           "landingPageArena": 1404,
           "code2Video": 1539,
           "dayjobHealthcare": 11.6,
@@ -18273,7 +18326,8 @@
           "interactMed": 49.6,
           "automationBenchZapier15": 28,
           "rsiExam": 42.1,
-          "cadAgentBench": 75
+          "cadAgentBench": 75,
+          "frontierDrugBench": 52.8
         }
       },
       "benchmarkSources": {
@@ -18709,13 +18763,13 @@
         "external": {
           "humanitysFirstExam": 56.1,
           "gameArenaGo": 1165,
-          "asciiArena": 1639,
-          "landmarkArena": 1344,
+          "asciiArena": 1640,
+          "landmarkArena": 1347,
           "pelicanArena": 1544,
           "frontierPhysics": 0,
           "nytConnections": 97.4,
-          "jokeArena": 1500,
-          "chartArena": 1490,
+          "jokeArena": 1501,
+          "chartArena": 1491,
           "landingPageArena": 1326,
           "code2Video": 1440,
           "failureSensorIq": 69,
@@ -18732,7 +18786,9 @@
           "honeyBench": 80.5,
           "interactMed": 37.9,
           "automationBenchZapier15": 18,
-          "cadAgentBench": 51
+          "cadAgentBench": 51,
+          "orgWorld": 3.6,
+          "roboDeliberator": 50.83
         }
       },
       "benchmarkSources": {
@@ -18985,8 +19041,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 62.66,
-        "upper": 70.56
+        "lower": 62.65,
+        "upper": 70.55
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -19045,7 +19101,7 @@
           "agentic": 45,
           "coding": 42,
           "reasoning": 25,
-          "multimodalGrounded": 33,
+          "multimodalGrounded": 31,
           "knowledge": 20,
           "multilingual": 14,
           "instructionFollowing": 29,
@@ -19071,7 +19127,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 61.53,
+          "gertLabs": 61.46,
           "terminalBench41": 12.4,
           "terminalBench21": 85.8,
           "frontierBench": 14.9,
@@ -19420,7 +19476,7 @@
           "agentic": 16,
           "coding": 21,
           "reasoning": 15,
-          "multimodalGrounded": 14,
+          "multimodalGrounded": 13,
           "knowledge": 13,
           "multilingual": 9,
           "instructionFollowing": 18,
@@ -19446,7 +19502,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 78.83,
+          "gertLabs": 78.79,
           "terminalBench41": 50.3,
           "agentsLastExam": 56.4,
           "automationBench": 33.2,
@@ -19505,7 +19561,7 @@
         },
         "external": {
           "gameArenaGo": 897,
-          "asciiArena": 1466,
+          "asciiArena": 1465,
           "pelicanArena": 1634,
           "factsMultimodal": 43.9,
           "frontierPhysics": 14.3,
@@ -19523,7 +19579,8 @@
           "furnitureAssembly": 58.3,
           "ebrBench": 53.3,
           "mirrorCode": 48.9,
-          "automationBenchZapier15": 12
+          "automationBenchZapier15": 12,
+          "orgWorld": 0
         }
       },
       "benchmarkSources": {
@@ -20099,7 +20156,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 34.54,
+          "gertLabs": 34.51,
           "terminalBench21": 73,
           "coworkBench": 70.7,
           "jobBench": 33.4,
@@ -20193,7 +20250,9 @@
           "mysteryGamePuzzles": 17,
           "furnitureAssembly": 15,
           "cadAgentBench": 13.5,
-          "dejaVuBench": 51.83
+          "dejaVuBench": 51.83,
+          "rudderBench": 21.59,
+          "roboDeliberator": 29.17
         }
       },
       "benchmarkSources": {
@@ -20478,7 +20537,7 @@
           "agentic": 54,
           "coding": 65,
           "reasoning": 47,
-          "multimodalGrounded": 40,
+          "multimodalGrounded": 41,
           "knowledge": 28,
           "multilingual": 19,
           "instructionFollowing": 37,
@@ -20504,7 +20563,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 59.34,
+          "gertLabs": 59.29,
           "osWorldVerified": 83,
           "gdpvalAa": 1423,
           "gdpvalAaNormalized": 39.2,
@@ -20643,13 +20702,13 @@
       "reasoningType": "Reasoning",
       "contextWindow": "256K",
       "contextWindowTokens": 256000,
-      "displayScore": 49.8,
+      "displayScore": 49.9,
       "provisionalDisplayScore": 72,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 37.66,
-        "upper": 62.02,
+        "lower": 37.68,
+        "upper": 62.04,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -20657,7 +20716,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 100,
+      "overallRank": 99,
       "url": "https://benchlm.ai/models/hy3",
       "markdownUrl": "https://benchlm.ai/md/models/hy3.md",
       "id": 273,
@@ -20705,7 +20764,7 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 100,
+        "overallRank": 99,
         "categoryRanks": {
           "agentic": 86,
           "reasoning": 90,
@@ -20731,7 +20790,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 26.38,
+          "gertLabs": 25.96,
           "gdpvalAaNormalized": 28.2,
           "aaAgenticIndex": 25.64,
           "gdpvalAa": 1136
@@ -20962,8 +21021,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 66.62,
-        "upper": 74.72
+        "lower": 66.61,
+        "upper": 74.73
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -21046,7 +21105,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 62.1,
+          "gertLabs": 62.05,
           "terminalBench41": 38.5,
           "terminalBench21": 90.6,
           "terminalBench3": 30,
@@ -21125,7 +21184,7 @@
         "external": {
           "coworkerBench": 17.7,
           "shellBench": 33.3,
-          "landmarkArena": 1408,
+          "landmarkArena": 1410,
           "frontierPhysics": 3.6,
           "cookieBench": 87.9,
           "blenderWorldText": 79.2,
@@ -21143,7 +21202,14 @@
           "automationBenchZapier15": 14,
           "rsiExam": 34.6,
           "cadAgentBench": 34,
-          "dejaVuBench": 69.07
+          "dejaVuBench": 69.07,
+          "orcaBench": 66.8,
+          "orgWorld": 7.1,
+          "rudderBench": 44.41,
+          "roboDeliberator": 57.5,
+          "frontierDrugBench": 47.5,
+          "robotsLastExam": 8.75,
+          "experienceReaderBench": 26.63
         }
       }
     },
@@ -21246,7 +21312,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.87,
+          "gertLabs": 57.83,
           "terminalBench41": 27,
           "gdpvalAa": 1673,
           "toolathlonVerified": 76.9,
@@ -21297,7 +21363,8 @@
           "frontierPhysics": 1.2,
           "stealthMark": 45.8,
           "exploitBench": 47.9,
-          "secBenchPro": 66.3
+          "secBenchPro": 66.3,
+          "orgWorld": 12.5
         }
       },
       "benchmarkSources": {
@@ -21416,7 +21483,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 45.03,
+          "gertLabs": 45.01,
           "terminalBench21": 82.9,
           "gdpvalAa": 1631,
           "gdpvalAaNormalized": 48.6,
@@ -21609,7 +21676,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 41.54,
+          "gertLabs": 41.36,
           "locaBench256k": 60.3,
           "sweRefactorBench": 23,
           "automationBench": 62.2,
@@ -21650,7 +21717,8 @@
         "math": {},
         "external": {
           "nytConnections": 28.3,
-          "stealthMark": 42.9
+          "stealthMark": 42.9,
+          "robotsLastExam": 6.25
         }
       }
     },
@@ -21729,7 +21797,7 @@
           "agentic": 12,
           "coding": 18,
           "reasoning": 11,
-          "multimodalGrounded": 13,
+          "multimodalGrounded": 14,
           "knowledge": 9,
           "instructionFollowing": 13,
           "math": 12
@@ -21754,7 +21822,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 78.71,
+          "gertLabs": 78.72,
           "terminalBench41": 56.4,
           "aaAutomationBench": 76.1,
           "osWorld21Offline": 77.6,
@@ -21781,7 +21849,7 @@
           "extractBenchPro": 42,
           "extractBenchLlamaIndex": 94.03,
           "chartography": 66.6,
-          "designArenaWebsite": 1356
+          "designArenaWebsite": 1355
         },
         "knowledge": {
           "artificialAnalysis": 54.07,
@@ -21797,15 +21865,15 @@
         },
         "external": {
           "kaggleBenchCad21": 15.4,
-          "chartArena": 1609,
-          "fpsArena": 1448,
+          "chartArena": 1606,
+          "fpsArena": 1443,
           "medTerm90": 93.1,
           "qualsBench": 1611,
-          "landmarkArena": 1606,
+          "landmarkArena": 1591,
           "gameArenaGo": 1456,
           "humanitysFirstExam": 70.5,
-          "asciiArena": 1753,
-          "pelicanArena": 1651,
+          "asciiArena": 1752,
+          "pelicanArena": 1652,
           "landingPageArena": 1439,
           "dayjobHealthcare": 5.6,
           "dayjob": 14,
@@ -21917,7 +21985,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 43.91,
+          "gertLabs": 43.84,
           "jobBench": 61.8,
           "mcpAtlas": 89.2,
           "hleWithTools": 61,
@@ -22035,10 +22103,10 @@
         "categoryRanks": {
           "agentic": 61,
           "coding": 63,
-          "multimodalGrounded": 62,
+          "multimodalGrounded": 64,
           "knowledge": 58,
           "multilingual": 33,
-          "instructionFollowing": 57
+          "instructionFollowing": 56
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -22305,7 +22373,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.74,
+          "gertLabs": 57.75,
           "terminalBench41": 14.9,
           "terminalBench21": 88.8,
           "gdpvalAa": 1754,
@@ -22366,7 +22434,8 @@
           "mirrorCode": 54.4,
           "honeyBench": 83.6,
           "psival": 16.8,
-          "interactMed": 55.2
+          "interactMed": 55.2,
+          "orcaBench": 54.6
         }
       },
       "benchmarkSources": {
@@ -22534,7 +22603,9 @@
           "furnitureAssembly": 34.2,
           "ebrBench": 40,
           "mirrorCode": 47.8,
-          "rsiExam": 36.4
+          "rsiExam": 36.4,
+          "rudderBench": 40.5,
+          "robotsLastExam": 22.5
         }
       }
     },
@@ -22552,8 +22623,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 18.5,
-        "upper": 53.38,
+        "lower": 18.51,
+        "upper": 53.37,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -22734,7 +22805,7 @@
           "agentic": 67,
           "coding": 60,
           "reasoning": 63,
-          "multimodalGrounded": 64,
+          "multimodalGrounded": 63,
           "knowledge": 50,
           "instructionFollowing": 47,
           "math": 45
@@ -22969,7 +23040,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 68.35,
+          "gertLabs": 68.3,
           "terminalBench41": 19.7,
           "frontierBench": 26.49,
           "apexAgents": 57.5,
@@ -23029,8 +23100,8 @@
         "external": {
           "jokeArena": 1548,
           "gameArenaGo": 1017,
-          "landmarkArena": 1297,
-          "pelicanArena": 1419,
+          "landmarkArena": 1306,
+          "pelicanArena": 1418,
           "factsMultimodal": 39.3,
           "frontierPhysics": 2.4,
           "nytConnections": 80,
@@ -23041,7 +23112,8 @@
           "mysteryGamePuzzles": 34,
           "furnitureAssembly": 40,
           "ebrBench": 30.5,
-          "mirrorCode": 41.1
+          "mirrorCode": 41.1,
+          "experienceReaderBench": 67.45
         }
       },
       "benchmarkSources": {
@@ -23132,8 +23204,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 27.4,
-        "upper": 59.92,
+        "lower": 27.41,
+        "upper": 59.93,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -23651,7 +23723,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 55.02,
+          "gertLabs": 55.41,
           "terminalBench41": 41.2,
           "finch": 65.1,
           "b3AgentSecurity": 93,
@@ -23728,13 +23800,13 @@
         },
         "external": {
           "qualsBench": 1337,
-          "landmarkArena": 1460,
-          "pelicanArena": 1551,
+          "landmarkArena": 1461,
+          "pelicanArena": 1549,
           "frontierPhysics": 4.2,
           "cookieBench": 80.4,
           "blenderWorldText": 69.7,
           "nytConnections": 74.2,
-          "jokeArena": 1544,
+          "jokeArena": 1545,
           "landingPageArena": 1482,
           "code2Video": 1496,
           "stealthMark": 49.5,
@@ -23746,7 +23818,10 @@
           "honeyBench": 76.8,
           "frontierMl": 19.6,
           "interactMed": 49.2,
-          "rsiExam": 32.1
+          "rsiExam": 32.1,
+          "orgWorld": 8.9,
+          "rudderBench": 24.36,
+          "frontierDrugBench": 44.6
         }
       },
       "benchmarkSources": {
@@ -24204,8 +24279,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 61.58,
-        "upper": 74.52,
+        "lower": 61.57,
+        "upper": 74.53,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -24343,7 +24418,9 @@
         "external": {
           "nytConnections": 68.2,
           "stealthMark": 42.5,
-          "rsiExam": 31.4
+          "rsiExam": 31.4,
+          "orgWorld": 0,
+          "frontierDrugBench": 40.9
         }
       },
       "benchmarkSources": {
@@ -24499,8 +24576,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 45.31,
-        "upper": 64.31,
+        "lower": 45.32,
+        "upper": 64.32,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -24562,7 +24639,7 @@
           "agentic": 75,
           "coding": 90,
           "reasoning": 84,
-          "knowledge": 79,
+          "knowledge": 80,
           "instructionFollowing": 54
         },
         "categoryRankingEligible": {
@@ -24592,7 +24669,7 @@
           "tau2Bench": 94.2,
           "gdpvalAaNormalized": 31,
           "apexAgentsAa": 2.4,
-          "gertLabs": 43.89,
+          "gertLabs": 43.9,
           "valsTerminalBench21": 57.3,
           "aaAgenticIndex": 22.67,
           "mazeBench": 0,
@@ -25057,13 +25134,13 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 57.8,
+      "displayScore": 57.7,
       "provisionalDisplayScore": 69,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 53.5,
-        "upper": 62
+        "lower": 53.49,
+        "upper": 61.99
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -25151,7 +25228,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.89,
+          "gertLabs": 48.63,
           "terminalBench41": 37,
           "terminalBench21": 84.3,
           "toolathlonVerified": 78.4,
@@ -25207,17 +25284,19 @@
           "frontierMathV2Tier4": 17.073
         },
         "external": {
-          "pelicanArena": 1544,
+          "pelicanArena": 1543,
           "cookieBench": 76.9,
           "blenderWorldText": 71.4,
-          "chartArena": 1480,
+          "chartArena": 1481,
           "code2Video": 1467,
           "babaIsBench": 67,
           "maxxBench": 55.1,
           "chessPuzzles": 21,
           "mysteryGamePuzzles": 8,
           "interactMed": 42.7,
-          "cadAgentBench": 11
+          "cadAgentBench": 11,
+          "orcaBench": 58.2,
+          "roboDeliberator": 42.92
         }
       },
       "benchmarkSources": {
@@ -25303,13 +25382,13 @@
       "reasoningType": "Non-Reasoning",
       "contextWindow": "128K",
       "contextWindowTokens": 128000,
-      "displayScore": 49.5,
+      "displayScore": 49.6,
       "provisionalDisplayScore": 69,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 42.39,
-        "upper": 56.71,
+        "lower": 42.38,
+        "upper": 56.72,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -25667,8 +25746,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 66.83,
-        "upper": 75.99
+        "lower": 66.81,
+        "upper": 75.97
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -25725,7 +25804,7 @@
           "agentic": 25,
           "coding": 26,
           "reasoning": 19,
-          "multimodalGrounded": 31,
+          "multimodalGrounded": 30,
           "knowledge": 23,
           "instructionFollowing": 17
         },
@@ -25749,7 +25828,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 65.99,
+          "gertLabs": 65.51,
           "terminalBench41": 47,
           "jobBench": 70.5,
           "financeAgentV2": 56.6,
@@ -25945,7 +26024,7 @@
           "parseBenchLlamaIndex": 73.72,
           "mmmuPro": 78.6,
           "zeroBenchPython": 55.4,
-          "designArenaWebsite": 1306
+          "designArenaWebsite": 1305
         },
         "knowledge": {
           "hle": 59.1,
@@ -25962,7 +26041,8 @@
           "coworkerBench": 32.3,
           "cookieBench": 88.8,
           "blenderWorldText": 76.8,
-          "nytConnections": 83.5
+          "nytConnections": 83.5,
+          "experienceReaderBench": 63.88
         }
       }
     },
@@ -26753,7 +26833,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 59,
         "categoryRanks": {
-          "agentic": 69,
+          "agentic": 70,
           "coding": 56,
           "reasoning": 52,
           "multimodalGrounded": 44,
@@ -26838,7 +26918,7 @@
           "gameArenaGo": 898,
           "pelicanArena": 1368,
           "nytConnections": 79.9,
-          "chartArena": 1456,
+          "chartArena": 1457,
           "babaIsBench": 75,
           "chessPuzzles": 35,
           "furnitureAssembly": 22.5,
@@ -27017,7 +27097,7 @@
           "tau2Bench": 97.7,
           "gdpvalAaNormalized": 29.2,
           "apexAgentsAa": 17,
-          "gertLabs": 21.45,
+          "gertLabs": 21.42,
           "researchClawBench": 12.4,
           "valsTerminalBench21": 41.9,
           "aaAgenticIndex": 17.24,
@@ -27673,13 +27753,13 @@
       "reasoningType": "Hybrid",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 56.4,
+      "displayScore": 57,
       "provisionalDisplayScore": 67,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 50.1,
-        "upper": 62.7,
+        "lower": 50.73,
+        "upper": 63.21,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -27739,11 +27819,11 @@
         "verifiedRankingEligible": false,
         "overallRank": 75,
         "categoryRanks": {
-          "agentic": 73,
+          "agentic": 69,
           "coding": 73,
           "reasoning": 44,
           "multimodalGrounded": 65,
-          "knowledge": 80,
+          "knowledge": 79,
           "multilingual": 38,
           "math": 61
         },
@@ -27767,6 +27847,7 @@
       },
       "benchmarks": {
         "agentic": {
+          "gertLabs": 53.75,
           "terminalBench4": 5.6,
           "terminalBench21": 71.6,
           "terminalBenchScience": 1.4,
@@ -28434,7 +28515,7 @@
           "agentic": 46,
           "coding": 48,
           "reasoning": 58,
-          "multimodalGrounded": 39,
+          "multimodalGrounded": 40,
           "knowledge": 35,
           "multilingual": 29,
           "instructionFollowing": 43,
@@ -28460,7 +28541,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 58.29,
+          "gertLabs": 58.27,
           "terminalBench41": 15.2,
           "aaAutomationBenchStrict": 20.2,
           "agentsLastExamLinux": 57.1,
@@ -28532,11 +28613,11 @@
         "external": {
           "shellBench": 20.2,
           "gameArenaGo": 474,
-          "asciiArena": 1241,
-          "pelicanArena": 1505,
+          "asciiArena": 1239,
+          "pelicanArena": 1506,
           "nytConnections": 68.7,
           "jokeArena": 1469,
-          "chartArena": 1423,
+          "chartArena": 1424,
           "code2Video": 1469,
           "dayjobHealthcare": 1.2,
           "dayjob": 1.2,
@@ -28553,7 +28634,8 @@
           "mirrorCode": 26.7,
           "interactMed": 45.9,
           "automationBenchZapier15": 5,
-          "dejaVuBench": 45.81
+          "dejaVuBench": 45.81,
+          "experienceReaderBench": 54.68
         }
       },
       "benchmarkSources": {
@@ -28583,7 +28665,7 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 42.8,
+      "displayScore": 42.7,
       "provisionalDisplayScore": 65,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -28672,7 +28754,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 36.36,
+          "gertLabs": 36.33,
           "terminalBench41": 6.4,
           "tau3Bench": 36.1,
           "hleWithTools": 51.1,
@@ -28974,8 +29056,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 24.12,
-        "upper": 55.26,
+        "lower": 24.14,
+        "upper": 55.28,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -29322,7 +29404,8 @@
         "external": {
           "chessPuzzles": 13,
           "mysteryGamePuzzles": 5,
-          "failureSensorIq": 64.8
+          "failureSensorIq": 64.8,
+          "frontierDrugBench": 40.3
         }
       },
       "benchmarkSources": {
@@ -29450,7 +29533,7 @@
           "agentic": 55,
           "coding": 62,
           "reasoning": 48,
-          "multimodalGrounded": 38,
+          "multimodalGrounded": 39,
           "knowledge": 65,
           "multilingual": 20,
           "instructionFollowing": 42,
@@ -29661,8 +29744,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 37.35,
-        "upper": 59.59,
+        "lower": 37.36,
+        "upper": 59.6,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -29923,7 +30006,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 74,
         "categoryRanks": {
-          "agentic": 72,
+          "agentic": 73,
           "coding": 51,
           "reasoning": 65,
           "knowledge": 87,
@@ -30301,8 +30384,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 29.92,
-        "upper": 58.08,
+        "lower": 29.91,
+        "upper": 58.09,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -30964,7 +31047,10 @@
         "instructionFollowing": {
           "aaIfBench": 52
         },
-        "math": {}
+        "math": {},
+        "external": {
+          "roboDeliberator": 9.17
+        }
       }
     },
     {
@@ -30981,8 +31067,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 30.51,
-        "upper": 54.11,
+        "lower": 30.52,
+        "upper": 54.12,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -31250,8 +31336,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 43.28,
-        "upper": 52.74
+        "lower": 43.29,
+        "upper": 52.75
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -31334,7 +31420,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 23.6,
+          "gertLabs": 23.61,
           "terminalBench21": 54,
           "osWorldVerified": 74,
           "gdpvalAa": 1139,
@@ -31380,9 +31466,9 @@
         "external": {
           "medTerm90": 67.3,
           "asciiArena": 1238,
-          "pelicanArena": 1221,
+          "pelicanArena": 1220,
           "nytConnections": 60.4,
-          "chartArena": 1541,
+          "chartArena": 1542,
           "dayjobHealthcare": 0,
           "dayjob": 0,
           "factsMultimodal": 36.1,
@@ -32802,7 +32888,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 47.44,
+          "gertLabs": 47.43,
           "terminalBench2": 65.4,
           "qwenClawBench": 59,
           "qwenWebBench": 1532,
@@ -33070,7 +33156,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 46.35,
+          "gertLabs": 46.33,
           "terminalBench2": 56.9,
           "browseComp": 73.2,
           "hleWithTools": 45.1,
@@ -33236,8 +33322,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 32.58,
-        "upper": 52.44,
+        "lower": 32.59,
+        "upper": 52.45,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -33321,7 +33407,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 25.7,
+          "gertLabs": 25.68,
           "valsTerminalBench21": 34.1
         },
         "coding": {
@@ -33645,7 +33731,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 71.31,
+          "gertLabs": 71.27,
           "terminalBench41": 38.8,
           "aaBriefcaseElo": 1657,
           "terminalBench4": 38,
@@ -33709,8 +33795,8 @@
         "external": {
           "coworkerBench": 26,
           "gameArenaGo": 999,
-          "landmarkArena": 1397,
-          "pelicanArena": 1330,
+          "landmarkArena": 1394,
+          "pelicanArena": 1332,
           "frontierPhysics": 4.2,
           "nytConnections": 76.8,
           "jokeArena": 1495,
@@ -33724,7 +33810,8 @@
           "mirrorCode": 54.4,
           "honeyBench": 85.1,
           "interactMed": 46.2,
-          "rsiExam": 32.3
+          "rsiExam": 32.3,
+          "experienceReaderBench": 73.58
         }
       },
       "benchmarkSources": {
@@ -33953,7 +34040,7 @@
           "toolathlon": 49.5,
           "clawEval": 67.1,
           "hleWithTools": 47.2,
-          "gertLabs": 19.98,
+          "gertLabs": 19.96,
           "tau2Bench": 98.5,
           "apexAgentsAa": 14.8,
           "gdpvalAa": 954
@@ -34652,7 +34739,7 @@
       "reasoningType": "Non-Reasoning",
       "contextWindow": "128K",
       "contextWindowTokens": 128000,
-      "displayScore": 40.7,
+      "displayScore": 40.8,
       "provisionalDisplayScore": 60,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -35263,8 +35350,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 28.12,
-        "upper": 58.26,
+        "lower": 28.11,
+        "upper": 58.27,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -35601,8 +35688,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 36.74,
-        "upper": 54.5,
+        "lower": 36.73,
+        "upper": 54.49,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -35688,7 +35775,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 30.68,
+          "gertLabs": 30.61,
           "terminalBench41": 0.3,
           "terminalBench21": 66.7,
           "tau2Airline": 76.5,
@@ -35720,7 +35807,7 @@
           "vStar": 85.6,
           "mathVision": 78.16,
           "charxiv": 80.82,
-          "designArenaWebsite": 1203
+          "designArenaWebsite": 1204
         },
         "knowledge": {
           "gpqaDiamond": 89.52,
@@ -35951,7 +36038,7 @@
         "categoryRanks": {
           "agentic": 22,
           "reasoning": 35,
-          "multimodalGrounded": 25,
+          "multimodalGrounded": 24,
           "math": 21
         },
         "categoryRankingEligible": {
@@ -36116,7 +36203,8 @@
         },
         "reasoning": {},
         "multimodalGrounded": {
-          "officeQaProV2": 67.9
+          "officeQaProV2": 67.9,
+          "designArenaWebsite": 1280
         },
         "knowledge": {
           "hleNoTools": 46.4,
@@ -36699,8 +36787,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 9.83,
-        "upper": 40.03,
+        "lower": 9.82,
+        "upper": 40.02,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -36821,8 +36909,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 32.26,
-        "upper": 53.26,
+        "lower": 32.27,
+        "upper": 53.27,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -37156,8 +37244,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 23.15,
-        "upper": 58.67,
+        "lower": 23.14,
+        "upper": 58.66,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -37406,7 +37494,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 132,
+      "overallRank": 133,
       "url": "https://benchlm.ai/models/o1",
       "markdownUrl": "https://benchlm.ai/md/models/o1.md",
       "id": 58,
@@ -37455,7 +37543,7 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 132,
+        "overallRank": 133,
         "categoryRanks": {
           "coding": 115,
           "reasoning": 119,
@@ -37745,8 +37833,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 33.6,
-        "upper": 50.82,
+        "lower": 33.61,
+        "upper": 50.83,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -37974,8 +38062,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 25.25,
-        "upper": 48.37,
+        "lower": 25.26,
+        "upper": 48.38,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -38034,7 +38122,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 180,
         "categoryRanks": {
-          "agentic": 165,
+          "agentic": 164,
           "coding": 147,
           "knowledge": 141,
           "instructionFollowing": 116
@@ -39683,7 +39771,7 @@
       "reasoningType": "Non-Reasoning",
       "contextWindow": "128K",
       "contextWindowTokens": 128000,
-      "displayScore": 40.4,
+      "displayScore": 40.5,
       "provisionalDisplayScore": 53,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -39781,7 +39869,7 @@
           "critpt": 0
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1163
+          "designArenaWebsite": 1162
         },
         "knowledge": {
           "gpqa": 74.9,
@@ -40307,7 +40395,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 38.96,
+          "gertLabs": 38.93,
           "terminalBench41": 27.6,
           "finch": 73.3,
           "b3AgentSecurity": 97.1,
@@ -40409,8 +40497,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 35.36,
-        "upper": 62.3,
+        "lower": 35.37,
+        "upper": 62.31,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -41117,8 +41205,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 23.39,
-        "upper": 50.23,
+        "lower": 23.4,
+        "upper": 50.24,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -41201,7 +41289,7 @@
         "agentic": {
           "tau2Airline": 88,
           "tau2Bench": 90.1,
-          "gertLabs": 25.41,
+          "gertLabs": 25.4,
           "gdpvalAaNormalized": 0,
           "aaAgenticIndex": 1.16,
           "gdpvalAa": 512
@@ -41360,8 +41448,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 22.49,
-        "upper": 56.87,
+        "lower": 22.48,
+        "upper": 56.86,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -42832,8 +42920,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 21.46,
-        "upper": 37.8,
+        "lower": 21.45,
+        "upper": 37.79,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -43077,8 +43165,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 46.12,
-        "upper": 75.48,
+        "lower": 46.11,
+        "upper": 75.47,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -43163,7 +43251,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.5,
+          "gertLabs": 57.41,
           "terminalBench41": 30.6,
           "terminalBench4": 40.9,
           "aaGdpPdf": 22.8,
@@ -43518,7 +43606,7 @@
           "aaMlcr": 18.3
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1240
+          "designArenaWebsite": 1239
         },
         "knowledge": {
           "artificialAnalysis": 24.45,
@@ -43647,7 +43735,7 @@
       "reasoningType": "Reasoning",
       "contextWindow": "2M",
       "contextWindowTokens": 2000000,
-      "displayScore": 49.8,
+      "displayScore": 49.9,
       "provisionalDisplayScore": 49,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -43661,7 +43749,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 99,
+      "overallRank": 100,
       "url": "https://benchlm.ai/models/grok-4-20-beta",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-20-beta.md",
       "id": 85,
@@ -43709,7 +43797,7 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 99,
+        "overallRank": 100,
         "categoryRanks": {
           "agentic": 134,
           "coding": 101,
@@ -43740,7 +43828,7 @@
         "agentic": {
           "terminalBench2": 47.1,
           "deepSearchQa": 62.8,
-          "gertLabs": 22.2,
+          "gertLabs": 22.19,
           "valsTerminalBench21": 44.2,
           "mazeBench": 0
         },
@@ -44145,8 +44233,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 19.53,
-        "upper": 45.09,
+        "lower": 19.57,
+        "upper": 45.11,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -44225,7 +44313,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 11.42,
+          "gertLabs": 11.41,
           "tau2Bench": 24.6,
           "gdpvalAaNormalized": 0,
           "aaAgenticIndex": 2.44,
@@ -44567,8 +44655,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 29.68,
-        "upper": 52.54,
+        "lower": 29.64,
+        "upper": 52.5,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -44652,7 +44740,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 24.86
+          "gertLabs": 24.77
         },
         "coding": {},
         "reasoning": {},
@@ -46605,8 +46693,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 21.52,
-        "upper": 54.46,
+        "lower": 21.51,
+        "upper": 54.45,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -47345,8 +47433,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 11.6,
-        "upper": 40.48,
+        "lower": 11.61,
+        "upper": 40.49,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -48345,13 +48433,13 @@
       "reasoningType": "Reasoning",
       "contextWindow": "256K",
       "contextWindowTokens": 256000,
-      "displayScore": 34.9,
+      "displayScore": 35,
       "provisionalDisplayScore": 42,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 22.18,
-        "upper": 47.7,
+        "lower": 22.2,
+        "upper": 47.72,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -48784,8 +48872,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 30.42,
-        "upper": 51.46,
+        "lower": 30.43,
+        "upper": 51.47,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -50122,8 +50210,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 20.37,
-        "upper": 43.65,
+        "lower": 20.4,
+        "upper": 43.68,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -50412,8 +50500,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 7.3,
-        "upper": 45.2,
+        "lower": 7.31,
+        "upper": 45.21,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -52043,7 +52131,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "agentic": 148
+          "agentic": 147
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -53049,8 +53137,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 20.63,
-        "upper": 52.39,
+        "lower": 20.64,
+        "upper": 52.4,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -57731,7 +57819,7 @@
           "extractBenchPro": 3,
           "mmmuPro": 75.8,
           "zeroBenchPython": 45.8,
-          "designArenaWebsite": 1274
+          "designArenaWebsite": 1273
         },
         "knowledge": {
           "hle": 55.2
@@ -57831,7 +57919,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 50.5,
+          "gertLabs": 50.48,
           "tau3Bench": 30.24,
           "browseCompPlus": 55.18,
           "deepSearchQa": 71.33
@@ -58578,7 +58666,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 58.02,
+          "gertLabs": 57.99,
           "terminalBench41": 21.8,
           "terminalBench21": 82,
           "tau2Airline": 66
@@ -58788,7 +58876,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 17.11,
+          "gertLabs": 17.1,
           "terminalBench2": 37.5
         },
         "coding": {
@@ -92206,7 +92294,10 @@
         "knowledge": {},
         "multilingual": {},
         "instructionFollowing": {},
-        "math": {}
+        "math": {},
+        "external": {
+          "orgWorld": 8.9
+        }
       }
     },
     {
@@ -99622,7 +99713,10 @@
         "knowledge": {},
         "multilingual": {},
         "instructionFollowing": {},
-        "math": {}
+        "math": {},
+        "external": {
+          "roboDeliberator": 5.83
+        }
       }
     },
     {
@@ -99718,7 +99812,10 @@
         "knowledge": {},
         "multilingual": {},
         "instructionFollowing": {},
-        "math": {}
+        "math": {},
+        "external": {
+          "roboDeliberator": 9.58
+        }
       }
     },
     {
@@ -100093,7 +100190,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 26.81
+          "gertLabs": 26.76
         },
         "coding": {},
         "reasoning": {},
@@ -155195,5 +155292,5 @@
       }
     }
   ],
-  "dataVersion": "sha256:3f7c44e2316ae86649ef119eb97be9f6ce78c9ca482e4477c46b3843592f0c10"
+  "dataVersion": "sha256:837eb394efd233f3da6cfd8c2aecbfb170eb4831bf314e7c796c1fc36d71e143"
 }
