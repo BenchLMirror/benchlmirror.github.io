@@ -8,8 +8,8 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-14T12:55:27.656Z",
-  "sourceLastUpdated": "December 14, 2026",
+  "generatedAt": "2026-12-15T18:30:45.917Z",
+  "sourceLastUpdated": "December 15, 2026",
   "sourceFiles": [
     "src/data/benchmark_descriptions.json",
     "src/data/scaleLeaderboards.js",
@@ -62,369 +62,384 @@
         "valsRoboBench": {
           "name": "Robo-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/robo_bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "emb": {
           "name": "EMB v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "embV11": {
           "name": "EMB v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "cyber": {
           "name": "CyberBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cyber",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMentalHealth": {
           "name": "Mental Health Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/mental-health",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsSweBenchMultimodal": {
           "name": "SWE-bench Multimodal (Vals)",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench-multimodal",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsIndex": {
           "name": "Vals Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsClaimBench": {
           "name": "ClaimBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/claimbench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsRollerCoasterTycoonBench": {
           "name": "RollerCoasterTycoonBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/rctbench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsFinanceIndex": {
           "name": "Vals Finance Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsLegalIndex": {
           "name": "Vals Legal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsInferenceProviderIndex": {
           "name": "Vals Inference Provider Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/inference_provider",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsRouterIndex": {
           "name": "Vals Router Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_router_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsScienceIndex": {
           "name": "Vals Science Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/science_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsRsiIndex": {
           "name": "Vals RSI Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/rsi_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsWebSearchIndex": {
           "name": "Web Search Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/web_search",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTimeHorizonKsp": {
           "name": "Time Horizon Index: KSP",
           "sourceUrl": "https://www.vals.ai/benchmarks/time_horizon_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsCuaBench": {
           "name": "CUA-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "voiceCodeBench": {
           "name": "VoiceCodeBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/voice-code-bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsBioMysteryBench": {
           "name": "BioMysteryBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/biomysterybench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "financeAgentV2": {
           "name": "Finance Agent v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "financeAgentV21": {
           "name": "Finance Agent v2.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsFinanceAgentV1": {
           "name": "Finance Agent v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_agent",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "vibeCodeBench": {
           "name": "Vibe Code Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "vibeCodeBenchV111": {
           "name": "Vibe Code Bench v1.1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "vibeCodeBenchV1": {
           "name": "Vibe Code Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "vibeCodeBench1To100": {
           "name": "Vibe Code Bench 1-100 v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "vibeCodeBench1To100V11": {
           "name": "Vibe Code Bench 1-100 v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
+        },
+        "valsHarnessBenchmark": {
+          "name": "Vals Harness Benchmark",
+          "sourceUrl": "https://www.vals.ai/benchmarks/harness-benchmark",
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsCuaBenchWork": {
           "name": "CUA-bench Work",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_work",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMedScribe": {
           "name": "MedScribe",
           "sourceUrl": "https://www.vals.ai/benchmarks/medscribe",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "taxEvalV2": {
           "name": "TaxEval v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_eval_v2",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTaxAgentBench": {
           "name": "Tax Agent Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "hlab": {
           "name": "Harvey's Legal Agent Benchmark v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "hlabV1": {
           "name": "Harvey's Legal Agent Benchmark v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab-v1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsSweBench": {
           "name": "Vals SWE-bench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsLiveCodeBench": {
           "name": "Vals LiveCodeBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTerminalBench21": {
           "name": "Vals Terminal-Bench 2.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTerminalBench4": {
           "name": "Vals Terminal-Bench 4.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
+        },
+        "valsTerminalBench41": {
+          "name": "Vals Terminal-Bench 4.1 mirror",
+          "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTerminalBenchScience": {
           "name": "Vals Terminal-Bench Science mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsGpqaDiamond": {
           "name": "Vals GPQA Diamond mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/gpqa",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsCorpFinV2": {
           "name": "CorpFin v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/corp_fin_v2",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMultimodalIndex": {
           "name": "Vals Multimodal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_multimodal_index",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "codeMigration": {
           "name": "Code Migration v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "codeMigrationV11": {
           "name": "Code Migration v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsReverseEngBench": {
           "name": "SRE Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/srebench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
+        },
+        "legalResearchBenchV2": {
+          "name": "Legal Research Bench v2",
+          "sourceUrl": "https://www.vals.ai/benchmarks/legal_research",
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "legalResearchBench": {
-          "name": "Legal Research Bench",
-          "sourceUrl": "https://www.vals.ai/benchmarks/legal_research",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "name": "Legal Research Bench v1 (archived)",
+          "sourceUrl": "https://www.vals.ai/benchmarks/legal_research_v1",
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsLegalBench": {
           "name": "LegalBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsCaseLawV2": {
           "name": "CaseLaw v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/case_law_v2",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsImmigrationBench": {
           "name": "Immigration Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/immigration",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMortgageTax": {
           "name": "MortgageTax",
           "sourceUrl": "https://www.vals.ai/benchmarks/mortgage_tax",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMedCode": {
           "name": "MedCode",
           "sourceUrl": "https://www.vals.ai/benchmarks/medcode",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMedQa": {
           "name": "MedQA",
           "sourceUrl": "https://www.vals.ai/benchmarks/medqa",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsProofBench": {
           "name": "ProofBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsAutoformHard": {
           "name": "Autoform-Hard",
           "sourceUrl": "https://www.vals.ai/benchmarks/autoform_hard",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "mysteryMechanism": {
           "name": "MysteryMechanism",
           "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsAime": {
           "name": "AIME",
           "sourceUrl": "https://www.vals.ai/benchmarks/aime",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMath500": {
           "name": "MATH 500",
           "sourceUrl": "https://www.vals.ai/benchmarks/math500",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMgsm": {
           "name": "MGSM",
           "sourceUrl": "https://www.vals.ai/benchmarks/mgsm",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMmluPro": {
           "name": "Vals MMLU-Pro mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsMmmu": {
           "name": "MMMU",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmmu",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "sage": {
           "name": "SAGE",
           "sourceUrl": "https://www.vals.ai/benchmarks/sage",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsIoi": {
           "name": "IOI",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsIoiV1": {
           "name": "IOI v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi-v1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsProgramBench": {
           "name": "Vals ProgramBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/programbench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "skillsBench": {
           "name": "SkillsBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/skillsbench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTerminalBench2": {
           "name": "Vals Terminal-Bench 2.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsTerminalBench1": {
           "name": "Vals Terminal-Bench 1.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "pokerAgent": {
           "name": "Agent Poker Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/poker_agent",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "publicBenefitsBench": {
           "name": "Public Benefits Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "publicBenefitsBenchV1": {
           "name": "Public Benefits Bench v1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench-v1",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsAccessToJustice": {
           "name": "Access to Justice",
           "sourceUrl": "https://www.vals.ai/benchmarks/a2j",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         },
         "valsFinancialCoachingBench": {
           "name": "Financial Coaching Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/financial-coaching-bench",
-          "capturedAt": "2026-12-09T19:48:34.299Z"
+          "capturedAt": "2026-12-15T05:55:12.153Z"
         }
       }
     }
   },
   "counts": {
     "categories": 10,
-    "benchmarks": 1007
+    "benchmarks": 1014
   },
   "items": [
     {
@@ -944,8 +959,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/medicinalchemistry",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/medicinalchemistry.md"
+      "url": "https://benchlm.ai/benchmarks/medicinal-chemistry",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/medicinal-chemistry.md"
     },
     {
       "category": "knowledge",
@@ -970,8 +985,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/proteindesignlibraryranking",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/proteindesignlibraryranking.md"
+      "url": "https://benchlm.ai/benchmarks/protein-design-library-ranking",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/protein-design-library-ranking.md"
     },
     {
       "category": "knowledge",
@@ -996,8 +1011,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/proteinbinderdesign",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/proteinbinderdesign.md"
+      "url": "https://benchlm.ai/benchmarks/protein-binder-design",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/protein-binder-design.md"
     },
     {
       "category": "knowledge",
@@ -1100,8 +1115,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 9,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/aaopennessindex",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/aaopennessindex.md"
+      "url": "https://benchlm.ai/benchmarks/aa-openness-index",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/aa-openness-index.md"
     },
     {
       "category": "knowledge",
@@ -1488,7 +1503,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 188,
+      "displayableScoreCount": 189,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/artificialanalysis",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/artificialanalysis.md"
@@ -1698,8 +1713,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/chinesesimpleqa",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/chinesesimpleqa.md"
+      "url": "https://benchlm.ai/benchmarks/chinese-simpleqa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/chinese-simpleqa.md"
     },
     {
       "category": "knowledge",
@@ -1932,8 +1947,8 @@
       "scoredCategory": "knowledge",
       "displayableScoreCount": 19,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mmluredux",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mmluredux.md"
+      "url": "https://benchlm.ai/benchmarks/mmlu-redux",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mmlu-redux.md"
     },
     {
       "category": "knowledge",
@@ -1984,8 +1999,8 @@
       "scoredCategory": "knowledge",
       "displayableScoreCount": 12,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/ceval",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/ceval.md"
+      "url": "https://benchlm.ai/benchmarks/c-eval",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/c-eval.md"
     },
     {
       "category": "knowledge",
@@ -2972,8 +2987,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/idebench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/idebench.md"
+      "url": "https://benchlm.ai/benchmarks/ide-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ide-bench.md"
     },
     {
       "category": "coding",
@@ -2998,8 +3013,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/appbench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/appbench.md"
+      "url": "https://benchlm.ai/benchmarks/app-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/app-bench.md"
     },
     {
       "category": "coding",
@@ -3308,7 +3323,7 @@
       "weight": 0.04692195307804693,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
-      "displayableScoreCount": 33,
+      "displayableScoreCount": 34,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/bug-hunt-bench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/bug-hunt-bench.md"
@@ -3440,8 +3455,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mlsbenchlite",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mlsbenchlite.md"
+      "url": "https://benchlm.ai/benchmarks/mls-bench-lite",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mls-bench-lite.md"
     },
     {
       "category": "coding",
@@ -3544,8 +3559,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/dsbenchfullstack",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/dsbenchfullstack.md"
+      "url": "https://benchlm.ai/benchmarks/dsbench-fullstack",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/dsbench-fullstack.md"
     },
     {
       "category": "coding",
@@ -3570,8 +3585,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/dsbenchhard",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/dsbenchhard.md"
+      "url": "https://benchlm.ai/benchmarks/dsbench-hard",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/dsbench-hard.md"
     },
     {
       "category": "coding",
@@ -3934,8 +3949,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/kernelbenchhard",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/kernelbenchhard.md"
+      "url": "https://benchlm.ai/benchmarks/kernelbench-hard",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/kernelbench-hard.md"
     },
     {
       "category": "coding",
@@ -4012,8 +4027,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 93,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/valslivecodebench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/valslivecodebench.md"
+      "url": "https://benchlm.ai/benchmarks/vals-livecodebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vals-livecodebench.md"
     },
     {
       "category": "coding",
@@ -4532,8 +4547,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 6,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/aime2025arcee",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/aime2025arcee.md"
+      "url": "https://benchlm.ai/benchmarks/aime-2025-arcee",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/aime-2025-arcee.md"
     },
     {
       "category": "math",
@@ -4714,8 +4729,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/ipho2025theory",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/ipho2025theory.md"
+      "url": "https://benchlm.ai/benchmarks/ipho-2025-theory",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ipho-2025-theory.md"
     },
     {
       "category": "math",
@@ -4870,8 +4885,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 5,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/apexshortlist",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/apexshortlist.md"
+      "url": "https://benchlm.ai/benchmarks/apex-shortlist",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/apex-shortlist.md"
     },
     {
       "category": "math",
@@ -4946,7 +4961,7 @@
       "weight": 0.10951121902243803,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "math",
-      "displayableScoreCount": 77,
+      "displayableScoreCount": 78,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/frontiermathv2tiers13",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/frontiermathv2tiers13.md"
@@ -4972,7 +4987,7 @@
       "weight": 0.022233044466088932,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "math",
-      "displayableScoreCount": 64,
+      "displayableScoreCount": 65,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/frontiermathv2tier4",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/frontiermathv2tier4.md"
@@ -5052,8 +5067,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/ruler128k",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/ruler128k.md"
+      "url": "https://benchlm.ai/benchmarks/ruler-128k",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ruler-128k.md"
     },
     {
       "category": "reasoning",
@@ -5078,8 +5093,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/ruler64k",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/ruler64k.md"
+      "url": "https://benchlm.ai/benchmarks/ruler-64k",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ruler-64k.md"
     },
     {
       "category": "reasoning",
@@ -5598,8 +5613,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/graphwalksbfs128k",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/graphwalksbfs128k.md"
+      "url": "https://benchlm.ai/benchmarks/graphwalks-bfs-128k",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/graphwalks-bfs-128k.md"
     },
     {
       "category": "reasoning",
@@ -5650,8 +5665,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mrcr1m",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mrcr1m.md"
+      "url": "https://benchlm.ai/benchmarks/mrcr-1m",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mrcr-1m.md"
     },
     {
       "category": "reasoning",
@@ -5676,8 +5691,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/corpusqa1m",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/corpusqa1m.md"
+      "url": "https://benchlm.ai/benchmarks/corpusqa-1m",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/corpusqa-1m.md"
     },
     {
       "category": "reasoning",
@@ -5934,7 +5949,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 29,
+      "displayableScoreCount": 30,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aamlcr",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aamlcr.md"
@@ -6118,8 +6133,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/brevitybench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/brevitybench.md"
+      "url": "https://benchlm.ai/benchmarks/brevity-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/brevity-bench.md"
     },
     {
       "category": "instructionFollowing",
@@ -6612,8 +6627,8 @@
       "scoredCategory": "multilingual",
       "displayableScoreCount": 16,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mmluprox",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mmluprox.md"
+      "url": "https://benchlm.ai/benchmarks/mmlu-prox",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mmlu-prox.md"
     },
     {
       "category": "multilingual",
@@ -6638,8 +6653,8 @@
       "scoredCategory": "multilingual",
       "displayableScoreCount": 7,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/nova63",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/nova63.md"
+      "url": "https://benchlm.ai/benchmarks/nova-63",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/nova-63.md"
     },
     {
       "category": "multilingual",
@@ -6794,8 +6809,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/nanobeirmultilingual",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/nanobeirmultilingual.md"
+      "url": "https://benchlm.ai/benchmarks/nanobeir-multilingual",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/nanobeir-multilingual.md"
     },
     {
       "category": "multilingual",
@@ -7496,8 +7511,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/legalagentbenchheldoutallpass",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/legalagentbenchheldoutallpass.md"
+      "url": "https://benchlm.ai/benchmarks/legal-agent-bench-held-out-all-pass",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/legal-agent-bench-held-out-all-pass.md"
     },
     {
       "category": "agentic",
@@ -7702,7 +7717,7 @@
       "weight": 0.029135912592262222,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
-      "displayableScoreCount": 17,
+      "displayableScoreCount": 18,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/terminal-bench-science",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/terminal-bench-science.md"
@@ -8328,8 +8343,8 @@
       "scoredCategory": "agentic",
       "displayableScoreCount": 123,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/gertlabs",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/gertlabs.md"
+      "url": "https://benchlm.ai/benchmarks/gert-labs",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/gert-labs.md"
     },
     {
       "category": "agentic",
@@ -8640,8 +8655,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 22,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/aacybergyme2e",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/aacybergyme2e.md"
+      "url": "https://benchlm.ai/benchmarks/aa-cybergym-e2e",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/aa-cybergym-e2e.md"
     },
     {
       "category": "agentic",
@@ -8664,7 +8679,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 23,
+      "displayableScoreCount": 24,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/mka",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/mka.md"
@@ -8770,8 +8785,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/b3agentsecurity",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/b3agentsecurity.md"
+      "url": "https://benchlm.ai/benchmarks/b3-agent-security",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/b3-agent-security.md"
     },
     {
       "category": "agentic",
@@ -8874,8 +8889,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/browsecompvl",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/browsecompvl.md"
+      "url": "https://benchlm.ai/benchmarks/browsecomp-vl",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/browsecomp-vl.md"
     },
     {
       "category": "agentic",
@@ -9030,8 +9045,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mcpmarkverified",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mcpmarkverified.md"
+      "url": "https://benchlm.ai/benchmarks/mcp-mark-verified",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mcp-mark-verified.md"
     },
     {
       "category": "agentic",
@@ -9238,8 +9253,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/deckbench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/deckbench.md"
+      "url": "https://benchlm.ai/benchmarks/deck-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/deck-bench.md"
     },
     {
       "category": "agentic",
@@ -9368,8 +9383,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/harveylegalagentpublic",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/harveylegalagentpublic.md"
+      "url": "https://benchlm.ai/benchmarks/harvey-legal-agent-public",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/harvey-legal-agent-public.md"
     },
     {
       "category": "agentic",
@@ -9394,8 +9409,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/handbookmd",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/handbookmd.md"
+      "url": "https://benchlm.ai/benchmarks/handbook-md",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/handbook-md.md"
     },
     {
       "category": "agentic",
@@ -9446,8 +9461,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/kimifinancialmodeling",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/kimifinancialmodeling.md"
+      "url": "https://benchlm.ai/benchmarks/kimi-financial-modeling",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/kimi-financial-modeling.md"
     },
     {
       "category": "agentic",
@@ -9498,8 +9513,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/deckarena",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/deckarena.md"
+      "url": "https://benchlm.ai/benchmarks/deck-arena",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/deck-arena.md"
     },
     {
       "category": "agentic",
@@ -9550,8 +9565,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": true,
-      "url": "https://benchlm.ai/benchmarks/kimihallubenchhardtools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/kimihallubenchhardtools.md"
+      "url": "https://benchlm.ai/benchmarks/kimi-hallu-bench-hard-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/kimi-hallu-bench-hard-tools.md"
     },
     {
       "category": "agentic",
@@ -9732,8 +9747,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/sweatlasrefactoring",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/sweatlasrefactoring.md"
+      "url": "https://benchlm.ai/benchmarks/swe-atlas-refactoring",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/swe-atlas-refactoring.md"
     },
     {
       "category": "agentic",
@@ -10122,8 +10137,8 @@
       "scoredCategory": "agentic",
       "displayableScoreCount": 13,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/vitabench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/vitabench.md"
+      "url": "https://benchlm.ai/benchmarks/vita-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vita-bench.md"
     },
     {
       "category": "agentic",
@@ -10460,8 +10475,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/gdpvalrubrics",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdpvalrubrics.md"
+      "url": "https://benchlm.ai/benchmarks/gdpval-rubrics",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdpval-rubrics.md"
     },
     {
       "category": "agentic",
@@ -10510,7 +10525,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 67,
+      "displayableScoreCount": 68,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/terminal-bench#terminal-bench-2-1",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/terminal-bench.md"
@@ -10796,7 +10811,7 @@
       "weight": 0.017763000000000008,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
-      "displayableScoreCount": 33,
+      "displayableScoreCount": 32,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/extractbench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/extractbench.md"
@@ -10876,8 +10891,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 10,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/chartographywithtools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/chartographywithtools.md"
+      "url": "https://benchlm.ai/benchmarks/chartography-with-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/chartography-with-tools.md"
     },
     {
       "category": "multimodalGrounded",
@@ -10954,8 +10969,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 4,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/biomedicalimageanalysis",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/biomedicalimageanalysis.md"
+      "url": "https://benchlm.ai/benchmarks/biomedical-image-analysis",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/biomedical-image-analysis.md"
     },
     {
       "category": "multimodalGrounded",
@@ -10980,8 +10995,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/gdppdf",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdppdf.md"
+      "url": "https://benchlm.ai/benchmarks/gdp-pdf",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdp-pdf.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11006,8 +11021,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/gdppdfwithtools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdppdfwithtools.md"
+      "url": "https://benchlm.ai/benchmarks/gdp-pdf-with-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdp-pdf-with-tools.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11290,7 +11305,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 103,
+      "displayableScoreCount": 104,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/designarenawebsite",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/designarenawebsite.md"
@@ -11370,8 +11385,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 9,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/babyvisionpython",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/babyvisionpython.md"
+      "url": "https://benchlm.ai/benchmarks/babyvision-python",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/babyvision-python.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11396,8 +11411,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 7,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/zerobenchpython",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/zerobenchpython.md"
+      "url": "https://benchlm.ai/benchmarks/zerobench-python",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/zerobench-python.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11630,8 +11645,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 2,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/liquidextractvlmjudge",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/liquidextractvlmjudge.md"
+      "url": "https://benchlm.ai/benchmarks/liquid-extract-vlm-judge",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/liquid-extract-vlm-judge.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11708,8 +11723,8 @@
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 9,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/videommenosub",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/videommenosub.md"
+      "url": "https://benchlm.ai/benchmarks/video-mme-no-sub",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/video-mme-no-sub.md"
     },
     {
       "category": "multimodalGrounded",
@@ -11942,8 +11957,8 @@
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 8,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/ai2dtest",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/ai2dtest.md"
+      "url": "https://benchlm.ai/benchmarks/ai2d-test",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ai2d-test.md"
     },
     {
       "category": "multimodalGrounded",
@@ -12098,8 +12113,8 @@
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 10,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mlvuavg",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mlvuavg.md"
+      "url": "https://benchlm.ai/benchmarks/mlvu-avg",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mlvu-avg.md"
     },
     {
       "category": "multimodalGrounded",
@@ -12696,8 +12711,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/aokvqa",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/aokvqa.md"
+      "url": "https://benchlm.ai/benchmarks/a-okvqa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/a-okvqa.md"
     },
     {
       "category": "multimodalGrounded",
@@ -13179,7 +13194,7 @@
       "paperTitle": "Scale Labs leaderboard",
       "authors": "Scale AI",
       "year": "2026",
-      "tasks": "22 published rows",
+      "tasks": "23 published rows",
       "format": "Published Scale leaderboard score",
       "difficulty": "External agent and model evaluation",
       "decimals": 2,
@@ -14152,8 +14167,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/sweatlasrefactoring",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/sweatlasrefactoring.md"
+      "url": "https://benchlm.ai/benchmarks/swe-atlas-refactoring",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/swe-atlas-refactoring.md"
     },
     {
       "category": "external",
@@ -15296,8 +15311,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/valsswebenchmultimodal",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/valsswebenchmultimodal.md"
+      "url": "https://benchlm.ai/benchmarks/vals-swe-bench-multimodal",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vals-swe-bench-multimodal.md"
     },
     {
       "category": "external",
@@ -15486,8 +15501,8 @@
       "categoryLabel": "external",
       "benchmarkKey": "valsIndex",
       "name": "Vals Index",
-      "fullName": "Vals Index v2.2",
-      "description": "Vals AI GDP-weighted composite of eight finance, coding, legal, and tax benchmarks, updated to v2.2 on October 19, 2026.",
+      "fullName": "Vals Index v2.3",
+      "description": "Vals AI GDP-weighted composite of eight finance, coding, legal, and tax benchmarks, updated to v2.3 on December 9, 2026.",
       "capabilityCategory": "crossDomain",
       "paperUrl": "https://www.vals.ai/benchmarks/vals_index",
       "paperTitle": "Vals Index",
@@ -15764,8 +15779,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/valstimehorizonksp",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/valstimehorizonksp.md"
+      "url": "https://benchlm.ai/benchmarks/vals-time-horizon-ksp",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vals-time-horizon-ksp.md"
     },
     {
       "category": "external",
@@ -15920,8 +15935,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/valscorpfinv2",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/valscorpfinv2.md"
+      "url": "https://benchlm.ai/benchmarks/vals-corpfin-v2",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vals-corpfin-v2.md"
     },
     {
       "category": "external",
@@ -16186,9 +16201,35 @@
     {
       "category": "external",
       "categoryLabel": "external",
+      "benchmarkKey": "exploitBenchPlus",
+      "name": "ExploitBench PLUS",
+      "fullName": "ExploitBench PLUS: AI agents exploiting Chrome's V8 engine",
+      "description": "ExploitBench PLUS tests whether an AI agent can turn a known, patched bug in Chrome's V8 JavaScript engine into a working exploit that runs native code in Chrome's renderer. It has 52 new cases, each with a verified reference exploit, and the headline is the share of cases where the agent reached code execution in Chrome.",
+      "capabilityCategory": "agentic",
+      "paperUrl": "https://exploitbench.ai/plus/",
+      "paperTitle": "ExploitBench PLUS (preview)",
+      "authors": "Seunghyun Lee, Rez Havaei, David Brumley (Carnegie Mellon University)",
+      "year": "2026",
+      "tasks": "52 V8 bug cases in Chrome 160",
+      "format": "Share of cases with arbitrary code execution in Chrome's renderer",
+      "difficulty": "Browser exploitation and cybersecurity",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 11,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/exploitbench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/exploitbench.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
       "benchmarkKey": "exploitBench",
-      "name": "ExploitBench",
-      "fullName": "ExploitBench v8-bench",
+      "name": "ExploitBench V8 Bench",
+      "fullName": "ExploitBench V8 Bench (v8-bench)",
       "description": "A cybersecurity benchmark for evaluating LLM agents on full-control V8 exploit synthesis using 16 measured exploit capability flags.",
       "capabilityCategory": "agentic",
       "paperUrl": "https://exploitbench.ai/",
@@ -16784,6 +16825,32 @@
     {
       "category": "external",
       "categoryLabel": "external",
+      "benchmarkKey": "dreamFoldingBench",
+      "name": "Dream-Folding-Bench",
+      "fullName": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "description": "Dream-Folding-Bench, from researchers at Google and the University of Maryland, College Park, with co-authors at Google DeepMind and five other universities, tests whether a general-purpose coding agent can predict a protein's three-dimensional structure from its amino acid sequence without calling or training a neural network. Each session gets one CASP16 sequence, a terminal, three hours and one CPU core, and has to leave an all-atom structure in a file named model.pdb. That file is scored against the experimental structure with GDT_TS, a score from 0 to 100.",
+      "capabilityCategory": "agentic",
+      "paperUrl": "https://arxiv.org/abs/2612.05675v1",
+      "paperTitle": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei, Meiqi Guo, Huiwen Bao, Rui Liu, Yisi Liu, Hance Su, Kelin Yu, Mingtian Tan, Tianxin Wei, Guannan Qu, Xinwu Cheng and Heng Huang (Google; University of Maryland, College Park; Google DeepMind; UC Berkeley; Stanford; UIUC; Carnegie Mellon; University of Virginia)",
+      "year": "2026",
+      "tasks": "53 single-chain CASP16 (2024) targets covering 75 official evaluation units; each session predicts one all-atom structure from one amino acid sequence, in a closed-book and an open-book setting",
+      "format": "Agentic, one sandboxed session per target: three hours on one CPU core, a terminal with Python, a structure renderer and a force-field evaluator, no internet and no neural network; the agent writes its own code and leaves model.pdb, which is scored after the session against the experimental structure",
+      "difficulty": "The best agent scores 56.9 open-book and 24.1 closed-book, against 85.4 for AlphaFold 3; on the 22 targets with no template in the Protein Data Bank, agents average less than half of AlphaFold 3's score",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 12,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/dream-folding-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/dream-folding-bench.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
       "benchmarkKey": "experienceReaderBench",
       "name": "ExperienceReaderBench",
       "fullName": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
@@ -17127,7 +17194,7 @@
       "fullName": "MaxxBench (mutated DeepSWE tasks)",
       "description": "unLAP's MaxxBench takes 89 DeepSWE software engineering tasks and changes the instructions or starting code while keeping the core problem, to test whether coding agents adapt to new requirements or fall back on a memorized solution.",
       "capabilityCategory": "coding",
-      "paperUrl": "https://maxxbench.unlap.ai/research/why-maxxbench",
+      "paperUrl": "https://unlap.ai/maxxbench/research/why-maxxbench/",
       "paperTitle": "Why MaxxBench (unLAP research post)",
       "authors": "Gavin Lo, Justin Lo (unLAP)",
       "year": "2026",
@@ -17140,7 +17207,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 14,
+      "displayableScoreCount": 20,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/maxxbench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/maxxbench.md"
@@ -17192,7 +17259,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 90,
+      "displayableScoreCount": 92,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/chesspuzzles",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/chesspuzzles.md"
@@ -17218,7 +17285,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 82,
+      "displayableScoreCount": 83,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/mystery-game-puzzles",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/mystery-game-puzzles.md"
@@ -17244,7 +17311,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 47,
+      "displayableScoreCount": 48,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/furniture-assembly",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/furniture-assembly.md"
@@ -17270,7 +17337,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 35,
+      "displayableScoreCount": 36,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/ebr-bench",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/ebr-bench.md"
@@ -17558,8 +17625,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 5,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/exploitgymhardened",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/exploitgymhardened.md"
+      "url": "https://benchlm.ai/benchmarks/exploitgym-hardened",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/exploitgym-hardened.md"
     },
     {
       "category": "external",
@@ -17662,8 +17729,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/lastonescyberrangesteps",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/lastonescyberrangesteps.md"
+      "url": "https://benchlm.ai/benchmarks/last-ones-cyber-range-steps",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/last-ones-cyber-range-steps.md"
     },
     {
       "category": "external",
@@ -17688,8 +17755,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/lastonescyberrangecompletion",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/lastonescyberrangecompletion.md"
+      "url": "https://benchlm.ai/benchmarks/last-ones-cyber-range-completion",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/last-ones-cyber-range-completion.md"
     },
     {
       "category": "external",
@@ -17766,8 +17833,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/advancedcybercompletionratered",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/advancedcybercompletionratered.md"
+      "url": "https://benchlm.ai/benchmarks/advanced-cyber-completion-rate-red",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/advanced-cyber-completion-rate-red.md"
     },
     {
       "category": "external",
@@ -17896,8 +17963,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 3,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/atomicnetworkattacksimulation",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/atomicnetworkattacksimulation.md"
+      "url": "https://benchlm.ai/benchmarks/atomic-network-attack-simulation",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/atomic-network-attack-simulation.md"
     },
     {
       "category": "external",
@@ -17974,8 +18041,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/sconepostcutoffsuccess",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/sconepostcutoffsuccess.md"
+      "url": "https://benchlm.ai/benchmarks/scone-post-cutoff-success",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/scone-post-cutoff-success.md"
     },
     {
       "category": "external",
@@ -18026,8 +18093,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/firefox147workingexploit",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/firefox147workingexploit.md"
+      "url": "https://benchlm.ai/benchmarks/firefox-147-working-exploit",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/firefox-147-working-exploit.md"
     },
     {
       "category": "external",
@@ -18052,8 +18119,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 1,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/anthropicossfuzzanycrash",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/anthropicossfuzzanycrash.md"
+      "url": "https://benchlm.ai/benchmarks/anthropic-oss-fuzz-any-crash",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/anthropic-oss-fuzz-any-crash.md"
     },
     {
       "category": "external",
@@ -18130,8 +18197,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/gbaeval",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/gbaeval.md"
+      "url": "https://benchlm.ai/benchmarks/gba-eval",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/gba-eval.md"
     },
     {
       "category": "external",
@@ -18156,8 +18223,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/caistextleaderboard",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/caistextleaderboard.md"
+      "url": "https://benchlm.ai/benchmarks/cais-text-leaderboard",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/cais-text-leaderboard.md"
     },
     {
       "category": "external",
@@ -18442,8 +18509,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/valslivecodebench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/valslivecodebench.md"
+      "url": "https://benchlm.ai/benchmarks/vals-livecodebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vals-livecodebench.md"
     },
     {
       "category": "external",
@@ -18734,21 +18801,47 @@
     {
       "category": "external",
       "categoryLabel": "external",
-      "benchmarkKey": "legalResearchBench",
+      "benchmarkKey": "legalResearchBenchV2",
       "name": "Legal Research Bench",
-      "fullName": "Vals Legal Research Bench",
-      "description": "Evaluating agents on legal research tasks across diverse areas of US law",
+      "fullName": "Vals Legal Research Bench v2",
+      "description": "Can an AI agent research a U.S. legal question the way a junior associate would, and get every required point right?",
       "capabilityCategory": "agentic",
       "paperUrl": "https://www.vals.ai/benchmarks/legal_research",
-      "paperTitle": "Legal Research Bench",
+      "paperTitle": "Legal Research Bench v2",
       "authors": "Vals AI",
       "year": "2026",
-      "tasks": "US-law legal research tasks",
-      "format": "Accuracy score",
+      "tasks": "US-law legal research tasks across eight practice areas",
+      "format": "All-pass rate: every required rubric item met",
       "difficulty": "Professional legal research",
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 0,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/legalresearchbench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/legalresearchbench.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "legalResearchBench",
+      "name": "Legal Research Bench v1 (archived)",
+      "fullName": "Vals Legal Research Bench v1 (archived)",
+      "description": "Evaluating agents on legal research tasks across diverse areas of US law. The original v1 edition.",
+      "capabilityCategory": "agentic",
+      "paperUrl": "https://www.vals.ai/benchmarks/legal_research_v1",
+      "paperTitle": "Legal Research Bench v1",
+      "authors": "Vals AI",
+      "year": "2026",
+      "tasks": "US-law legal research tasks across eight practice areas (the v1 question set)",
+      "format": "All-pass rate: every required rubric item met",
+      "difficulty": "Professional legal research",
+      "decimals": 2,
+      "successorKey": null,
+      "successorUrl": "https://benchlm.ai/benchmarks/legalresearchbench",
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
@@ -19306,6 +19399,58 @@
     {
       "category": "external",
       "categoryLabel": "external",
+      "benchmarkKey": "valsTerminalBench41",
+      "name": "Terminal-Bench 4.1 (Vals)",
+      "fullName": "Vals Terminal-Bench 4.1",
+      "description": "Vals AI's run of the Terminal-Bench 4.1 frontier terminal suite with one fixed harness, with per-domain splits.",
+      "capabilityCategory": "agentic",
+      "paperUrl": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "paperTitle": "Vals Terminal-Bench 4.1",
+      "authors": "Vals AI",
+      "year": "2026",
+      "tasks": "66 frontier-difficulty terminal tasks across seven domains",
+      "format": "Mean pass rate over three runs (avg@3)",
+      "difficulty": "Frontier terminal-agent execution",
+      "decimals": 2,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 0,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/terminal-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/terminal-bench.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "valsHarnessBenchmark",
+      "name": "Vals Harness Benchmark",
+      "fullName": "Vals AI Harness Benchmark",
+      "description": "How much does the coding agent around a model change its score and its cost?",
+      "capabilityCategory": "coding",
+      "paperUrl": "https://www.vals.ai/benchmarks/harness-benchmark",
+      "paperTitle": "Harness Benchmark leaderboard and methodology",
+      "authors": "Vals AI",
+      "year": "2026",
+      "tasks": "155 coding tasks from five Vals benchmarks, run in five agent harnesses",
+      "format": "Equal-weight mean of five benchmark scores",
+      "difficulty": "Agentic coding in different harnesses",
+      "decimals": 2,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 0,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/vals-harness-benchmark",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/vals-harness-benchmark.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
       "benchmarkKey": "valsCuaBenchWork",
       "name": "CUA-bench Work",
       "fullName": "Vals CUA-bench Work",
@@ -19749,12 +19894,12 @@
       "category": "external",
       "categoryLabel": "external",
       "benchmarkKey": "mercorApexAccounting",
-      "name": "APEX-Accounting (Mercor)",
-      "fullName": "APEX-Accounting — Mercor evaluation",
-      "description": "Month-end close tasks across ten simulated companies, worked through accounting software, spreadsheets and PDFs. This table shows Mercor-run configurations for reference and is excluded from model rankings.",
+      "name": "AccountingBench (Mercor)",
+      "fullName": "AccountingBench — Mercor evaluation",
+      "description": "Month-end close tasks across ten simulated companies, worked through accounting software, spreadsheets and PDFs. Mercor built AccountingBench, formerly APEX-Accounting, with Ramp. This table shows Mercor-run configurations for reference and is excluded from model rankings.",
       "capabilityCategory": "agentic",
       "paperUrl": "https://www.mercor.com/apex/apex-accounting-leaderboard/",
-      "paperTitle": "APEX-Accounting evaluation results",
+      "paperTitle": "AccountingBench evaluation results",
       "authors": "Mercor",
       "year": null,
       "tasks": "100 held-out accounting tasks",
@@ -19768,8 +19913,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorapexaccounting",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorapexaccounting.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-accountingbench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-accountingbench.md"
     },
     {
       "category": "external",
@@ -19820,8 +19965,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorapexsweinspect",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorapexsweinspect.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-apex-swe-inspect",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-apex-swe-inspect.md"
     },
     {
       "category": "external",
@@ -19846,8 +19991,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorapex1",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorapex1.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-apex-1",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-apex-1.md"
     },
     {
       "category": "external",
@@ -19924,8 +20069,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorgdpvalextended",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorgdpvalextended.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-gdpval-extended",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-gdpval-extended.md"
     },
     {
       "category": "external",
@@ -20106,8 +20251,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorterminalbench21extended",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorterminalbench21extended.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-terminal-bench-2-1-extended",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-terminal-bench-2-1-extended.md"
     },
     {
       "category": "external",
@@ -20236,8 +20381,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercoraalcr",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercoraalcr.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-aa-lcr",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-aa-lcr.md"
     },
     {
       "category": "external",
@@ -20496,8 +20641,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercoraime2025",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercoraime2025.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-aime-2025",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-aime-2025.md"
     },
     {
       "category": "external",
@@ -20626,8 +20771,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorharveylab",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorharveylab.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-harvey-lab",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-harvey-lab.md"
     },
     {
       "category": "external",
@@ -20678,8 +20823,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorredlinebench",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorredlinebench.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-redlinebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-redlinebench.md"
     },
     {
       "category": "external",
@@ -20782,19 +20927,19 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercortau3banking",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercortau3banking.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-tau3-banking",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-tau3-banking.md"
     },
     {
       "category": "external",
       "categoryLabel": "external",
       "benchmarkKey": "mercorApexAccounting160",
-      "name": "APEX-Accounting 160-task edition (Mercor)",
-      "fullName": "APEX-Accounting 160-task edition — Mercor evaluation",
-      "description": "Mercor's earlier 160-task APEX-Accounting set, kept as captured on October 19, 2026. This table shows Mercor-run configurations for reference and is excluded from model rankings.",
+      "name": "AccountingBench 160-task edition (Mercor)",
+      "fullName": "AccountingBench 160-task edition — Mercor evaluation",
+      "description": "Mercor's earlier 160-task set, published as APEX-Accounting and kept as captured on October 19, 2026. This table shows Mercor-run configurations for reference and is excluded from model rankings.",
       "capabilityCategory": "agentic",
       "paperUrl": "https://www.mercor.com/apex/apex-accounting-leaderboard/",
-      "paperTitle": "APEX-Accounting evaluation results",
+      "paperTitle": "AccountingBench evaluation results",
       "authors": "Mercor",
       "year": null,
       "tasks": "160 held-out accounting tasks",
@@ -20808,8 +20953,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/mercorapexaccounting",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercorapexaccounting.md"
+      "url": "https://benchlm.ai/benchmarks/mercor-accountingbench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/mercor-accountingbench.md"
     },
     {
       "category": "external",
@@ -21068,8 +21213,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task50",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task50.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-50",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-50.md"
     },
     {
       "category": "external",
@@ -21640,8 +21785,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task4",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task4.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-4",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-4.md"
     },
     {
       "category": "external",
@@ -21666,8 +21811,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task5",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task5.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-5",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-5.md"
     },
     {
       "category": "external",
@@ -21744,8 +21889,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task56",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task56.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-56",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-56.md"
     },
     {
       "category": "external",
@@ -21874,8 +22019,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/clefdecisionindex021task9",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/clefdecisionindex021task9.md"
+      "url": "https://benchlm.ai/benchmarks/clef-decision-index-0-2-1-task-9",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/clef-decision-index-0-2-1-task-9.md"
     },
     {
       "category": "external",
@@ -31995,8 +32140,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 109,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/jevdecisionindex03knowledge",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/jevdecisionindex03knowledge.md"
+      "url": "https://benchlm.ai/benchmarks/jev-decision-index-03-knowledge",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/jev-decision-index-03-knowledge.md"
     },
     {
       "category": "external",
@@ -32021,8 +32166,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 109,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/jevdecisionindex03language",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/jevdecisionindex03language.md"
+      "url": "https://benchlm.ai/benchmarks/jev-decision-index-03-language",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/jev-decision-index-03-language.md"
     },
     {
       "category": "external",
@@ -32073,8 +32218,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 109,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/jevdecisionindex03tools",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/jevdecisionindex03tools.md"
+      "url": "https://benchlm.ai/benchmarks/jev-decision-index-03-tools",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/jev-decision-index-03-tools.md"
     },
     {
       "category": "external",
@@ -32279,7 +32424,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 24,
+      "displayableScoreCount": 25,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/artificial-analysis-decision-index",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/artificial-analysis-decision-index.md"
@@ -33847,6 +33992,58 @@
     {
       "category": "external",
       "categoryLabel": "external",
+      "benchmarkKey": "kaggleMaxxBench",
+      "name": "MaxxBench (Kaggle run)",
+      "fullName": "MaxxBench (Kaggle run)",
+      "description": "Kaggle's independent run of MaxxBench. Kaggle ran 16 models itself on the same 89 tasks and the same harness that unLAP uses, and publishes the scores on its own board.",
+      "capabilityCategory": "coding",
+      "paperUrl": null,
+      "paperTitle": null,
+      "authors": "Unlap",
+      "year": "2026",
+      "tasks": "89 DeepSWE v1.1 tasks with a changed spec, API contract or starting repo: 28 Go, 27 Python, 26 TypeScript, 5 JavaScript and 3 Rust",
+      "format": "Bash-only coding agent, up to 3 hours, 2 attempts per task; a run passes only if all hidden tests pass",
+      "difficulty": "Long-horizon software engineering under changed requirements",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 0,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/maxxbench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/maxxbench.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
+      "benchmarkKey": "flutterBench",
+      "name": "Flutter Bench",
+      "fullName": "Flutter Bench",
+      "description": "Flutter Bench, from the Flutter team at Google, tests whether an AI coding agent can finish Flutter and Dart development tasks, from a targeted fix in an existing app to a whole app built from a product spec. Each model works inside its vendor's stock agent CLI, and a task counts only when a trial meets every outcome check.",
+      "capabilityCategory": "coding",
+      "paperUrl": null,
+      "paperTitle": null,
+      "authors": "Flutter team at Google",
+      "year": "2026",
+      "tasks": "14 Flutter and Dart tasks, five trials each",
+      "format": "Agent works in a stock vendor CLI inside a Linux container; each trial scored on outcome and code quality, and a task passes at Outcome 1.0",
+      "difficulty": "Targeted changes in existing Flutter apps, plus one app built from a product spec over many turns",
+      "decimals": 1,
+      "successorKey": null,
+      "successorUrl": null,
+      "weight": null,
+      "scoringBasis": null,
+      "scoredCategory": null,
+      "displayableScoreCount": 12,
+      "lowerIsBetter": false,
+      "url": "https://benchlm.ai/benchmarks/flutter-bench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/flutter-bench.md"
+    },
+    {
+      "category": "external",
+      "categoryLabel": "external",
       "benchmarkKey": "kaggleSocialCognition",
       "name": "Dynamic Social Cognition Benchmark",
       "fullName": "Dynamic Social Cognition Benchmark",
@@ -33995,7 +34192,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 88,
+      "displayableScoreCount": 92,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/nyt-connections",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/nyt-connections.md"
@@ -34751,8 +34948,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/gdppdf",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdppdf.md"
+      "url": "https://benchlm.ai/benchmarks/gdp-pdf",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/gdp-pdf.md"
     },
     {
       "category": "external",
@@ -34777,8 +34974,8 @@
       "scoredCategory": null,
       "displayableScoreCount": 0,
       "lowerIsBetter": false,
-      "url": "https://benchlm.ai/benchmarks/handbookmd",
-      "markdownUrl": "https://benchlm.ai/md/benchmarks/handbookmd.md"
+      "url": "https://benchlm.ai/benchmarks/handbook-md",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/handbook-md.md"
     },
     {
       "category": "external",
@@ -34807,5 +35004,5 @@
       "markdownUrl": "https://benchlm.ai/md/benchmarks/riemannbench.md"
     }
   ],
-  "dataVersion": "sha256:e301a31bac5a8b59c9a56c048021c8f26a368ee0bd56a4c6386657c03e8072cc"
+  "dataVersion": "sha256:2fcd4b149dbd04bcaddb06634843ee9f197c704a1f664426914bafeef28958ac"
 }
