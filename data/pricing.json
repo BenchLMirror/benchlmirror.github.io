@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-15T18:30:45.917Z",
+  "generatedAt": "2026-12-16T08:58:46.554Z",
   "sourceLastUpdated": "December 14, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -224,9 +224,9 @@
       "note": "Amazon Bedrock lists Amazon Ergo-1.0 at $1.00 per million input tokens, $0.03 per million cache-read tokens, $1.25 per million cache-write tokens (30-minute TTL) and $3.00 per million output tokens on the Global cross-Region inference profile (Standard tier; Flex and Batch bill the same rate). The US Geo profile is $1.10 / $0.033 / $1.375 / $3.30. In-Region inference is not offered. Turbo mode (Trainium3SR, about 2,200 output tokens per second) is in limited preview with pricing to be announced. The weights are free under the Amazon Ergo Open-Weights License for self-hosting.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 69.5,
-      "overallRank": 27,
-      "scorePerOutputDollar": 23.167,
+      "displayScore": 69.8,
+      "overallRank": 28,
+      "scorePerOutputDollar": 23.267,
       "url": "https://benchlm.ai/models/amazon-ergo",
       "markdownUrl": "https://benchlm.ai/md/models/amazon-ergo.md"
     },
@@ -308,8 +308,8 @@
       "note": "Apodex's web workbench uses dynamic credit billing based on model tokens and tool calls, while the release post says bare-model API access will roll out later. Apodex does not publish a comparable first-party input/output token rate or context limit for the full 397B model.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 54,
-      "overallRank": 86,
+      "displayScore": 54.1,
+      "overallRank": 89,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/apodex-1-1",
       "markdownUrl": "https://benchlm.ai/md/models/apodex-1-1.md"
@@ -353,8 +353,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-claude-3-5-sonnet-20240620",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-claude-3-5-sonnet-20240620.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-claude-3-haiku-20240307",
@@ -374,8 +374,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-claude-3-haiku-20240307",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-claude-3-haiku-20240307.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-deepseek-r1-250120",
@@ -395,8 +395,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-deepseek-r1-250120",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-deepseek-r1-250120.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-gemini-1-5-flash-001",
@@ -416,8 +416,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-gemini-1-5-flash-001",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-gemini-1-5-flash-001.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-gemini-1-5-pro-001",
@@ -437,8 +437,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-gemini-1-5-pro-001",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-gemini-1-5-pro-001.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-gpt-4o-2024-05-13",
@@ -458,8 +458,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-gpt-4o-2024-05-13",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-gpt-4o-2024-05-13.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-gpt-4o-mini-2024-07-18",
@@ -479,8 +479,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-gpt-4o-mini-2024-07-18",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-gpt-4o-mini-2024-07-18.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-llama-3-1-405b-instruct",
@@ -500,8 +500,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-llama-3-1-405b-instruct",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-llama-3-1-405b-instruct.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-llama-3-1-70b-instruct",
@@ -521,8 +521,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-llama-3-1-70b-instruct",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-llama-3-1-70b-instruct.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-llama-3-1-8b-instruct",
@@ -542,8 +542,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-llama-3-1-8b-instruct",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-llama-3-1-8b-instruct.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-mistral-7b-v0-1-instruct",
@@ -563,8 +563,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-mistral-7b-v0-1-instruct",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-mistral-7b-v0-1-instruct.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-o1-mini-2024-09-12",
@@ -584,8 +584,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-o1-mini-2024-09-12",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-o1-mini-2024-09-12.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-o1-preview-2024-09-12",
@@ -605,8 +605,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-o1-preview-2024-09-12",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-o1-preview-2024-09-12.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-o3-mini-2025-01-31-high",
@@ -626,8 +626,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-o3-mini-2025-01-31-high",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-o3-mini-2025-01-31-high.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-o3-mini-2025-01-31-low",
@@ -647,8 +647,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-o3-mini-2025-01-31-low",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-o3-mini-2025-01-31-low.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-arena-hard-o3-mini-2025-01-31-medium",
@@ -668,8 +668,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-arena-hard-o3-mini-2025-01-31-medium",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-arena-hard-o3-mini-2025-01-31-medium.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "atria-dawn-preview",
@@ -752,8 +752,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-auto-j",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-auto-j.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "autojev-27b",
@@ -918,7 +918,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 42.5,
-      "overallRank": 147,
+      "overallRank": 149,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/reflection-beam",
       "markdownUrl": "https://benchlm.ai/md/models/reflection-beam.md"
@@ -1046,8 +1046,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-bert-base-fine-tuned-on-case-law-and-contract-corpora-chalkidis-et-al-2020",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-bert-base-fine-tuned-on-case-law-and-contract-corpora-chalkidis-et-al-2020.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-bert-base-fine-tuned-on-ndas",
@@ -1067,8 +1067,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-bert-base-fine-tuned-on-ndas",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-bert-base-fine-tuned-on-ndas.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-bert-base-none",
@@ -1088,8 +1088,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-bert-base-none",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-bert-base-none.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-bert-base-pretrained-from-scratch-using-a-case-law-corpus-zheng-et-al-2021",
@@ -1109,8 +1109,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-bert-base-pretrained-from-scratch-using-a-case-law-corpus-zheng-et-al-2021",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-bert-base-pretrained-from-scratch-using-a-case-law-corpus-zheng-et-al-2021.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-tabfact-bert-classifier-w-o-table",
@@ -1130,8 +1130,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-bert-classifier-w-o-table",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-bert-classifier-w-o-table.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-contractnli-bert-large-fine-tuned-on-ndas",
@@ -1151,8 +1151,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-bert-large-fine-tuned-on-ndas",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-bert-large-fine-tuned-on-ndas.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-bert-large-none",
@@ -1172,8 +1172,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-bert-large-none",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-bert-large-none.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-circa-bert-boolq-yn",
@@ -1193,8 +1193,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-bert-boolq-yn",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-bert-boolq-yn.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "native-circa-bert-dis-yn",
@@ -1214,8 +1214,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-bert-dis-yn",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-bert-dis-yn.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "native-circa-bert-mnli-yn",
@@ -1235,8 +1235,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-bert-mnli-yn",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-bert-mnli-yn.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "native-circa-bert-yn-answer",
@@ -1256,8 +1256,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-bert-yn-answer",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-bert-yn-answer.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "native-circa-bert-yn",
@@ -1277,8 +1277,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-bert-yn",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-bert-yn.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "native-circa-bert-yn-question",
@@ -1298,8 +1298,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-bert-yn-question",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-bert-yn-question.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "nimble-9b",
@@ -1424,8 +1424,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-bloomz-7-1b-zero-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-bloomz-7-1b-zero-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "blsp-7b",
@@ -1466,8 +1466,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-boolq",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-boolq.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "bosun-v31-0-6b",
@@ -1802,8 +1802,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-chateval-gpt-4o-2024-05-13",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-chateval-gpt-4o-2024-05-13.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "classifier-dev-fast",
@@ -1842,7 +1842,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 34.7,
-      "overallRank": 192,
+      "overallRank": 194,
       "scorePerOutputDollar": 27.76,
       "url": "https://benchlm.ai/models/claude-3-haiku",
       "markdownUrl": "https://benchlm.ai/md/models/claude-3-haiku.md"
@@ -1863,7 +1863,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 31.6,
-      "overallRank": 208,
+      "overallRank": 210,
       "scorePerOutputDollar": 0.421,
       "url": "https://benchlm.ai/models/claude-3-opus",
       "markdownUrl": "https://benchlm.ai/md/models/claude-3-opus.md"
@@ -1884,7 +1884,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39,
-      "overallRank": 170,
+      "overallRank": 172,
       "scorePerOutputDollar": 2.6,
       "url": "https://benchlm.ai/models/claude-3-5-sonnet",
       "markdownUrl": "https://benchlm.ai/md/models/claude-3-5-sonnet.md"
@@ -1905,7 +1905,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.2,
-      "overallRank": 149,
+      "overallRank": 151,
       "scorePerOutputDollar": 2.813,
       "url": "https://benchlm.ai/models/claude-4-sonnet",
       "markdownUrl": "https://benchlm.ai/md/models/claude-4-sonnet.md"
@@ -1926,7 +1926,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44,
-      "overallRank": 132,
+      "overallRank": 134,
       "scorePerOutputDollar": 0.587,
       "url": "https://benchlm.ai/models/claude-4-1-opus",
       "markdownUrl": "https://benchlm.ai/md/models/claude-4-1-opus.md"
@@ -1947,7 +1947,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 74.8,
-      "overallRank": 17,
+      "overallRank": 18,
       "scorePerOutputDollar": 1.496,
       "url": "https://benchlm.ai/models/claude-fable",
       "markdownUrl": "https://benchlm.ai/md/models/claude-fable.md"
@@ -1988,9 +1988,9 @@
       "note": "Anthropic's November 9, 2026 launch page and Claude API pricing page list `claude-fable-5-2` at $8 input / $40 output per million tokens, down from $10 / $50 for Fable 5.1. Cache writes cost $10 (5-minute) and $16 (1-hour), cache reads $0.20, and the Batch API halves input and output to $4 / $20. Fast mode costs $16 / $80.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 93.3,
+      "displayScore": 93.2,
       "overallRank": 2,
-      "scorePerOutputDollar": 2.333,
+      "scorePerOutputDollar": 2.33,
       "url": "https://benchlm.ai/models/claude-fable-5-2",
       "markdownUrl": "https://benchlm.ai/md/models/claude-fable-5-2.md"
     },
@@ -2010,7 +2010,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 33.6,
-      "overallRank": 200,
+      "overallRank": 202,
       "scorePerOutputDollar": 6.72,
       "url": "https://benchlm.ai/models/claude-haiku-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-haiku-4-5.md"
@@ -2031,7 +2031,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.2,
-      "overallRank": 46,
+      "overallRank": 47,
       "scorePerOutputDollar": 126.4,
       "url": "https://benchlm.ai/models/claude-haiku-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-haiku-5-5.md"
@@ -2136,7 +2136,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 54.3,
-      "overallRank": 84,
+      "overallRank": 86,
       "scorePerOutputDollar": 2.172,
       "url": "https://benchlm.ai/models/claude-opus-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-5.md"
@@ -2156,9 +2156,9 @@
       "note": "Anthropic public pricing updated for the current Opus tier; Anthropic's April 16, 2026 Claude Opus 4.7 announcement says pricing remains the same as Opus 4.6 at $5/$25 per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 59.6,
-      "overallRank": 65,
-      "scorePerOutputDollar": 2.384,
+      "displayScore": 59.7,
+      "overallRank": 66,
+      "scorePerOutputDollar": 2.388,
       "url": "https://benchlm.ai/models/claude-opus-4-6",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-6.md"
     },
@@ -2177,9 +2177,9 @@
       "note": "Anthropic official pricing from the Claude Opus 4.7 announcement dated April 16, 2026. Anthropic states pricing remains the same as Opus 4.6: $5 input / $25 output per million tokens, at every effort setting.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 63.1,
-      "overallRank": 47,
-      "scorePerOutputDollar": 2.524,
+      "displayScore": 63.2,
+      "overallRank": 48,
+      "scorePerOutputDollar": 2.528,
       "url": "https://benchlm.ai/models/claude-opus-4-7",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-7.md"
     },
@@ -2198,9 +2198,9 @@
       "note": "Anthropic's May 28, 2026 Claude Opus 4.8 launch announcement says Opus 4.8 is available at the same price as Opus 4.7. BenchLM maps that to the current Opus API rate of $5 input / $25 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 66.4,
-      "overallRank": 37,
-      "scorePerOutputDollar": 2.656,
+      "displayScore": 66.5,
+      "overallRank": 39,
+      "scorePerOutputDollar": 2.66,
       "url": "https://benchlm.ai/models/claude-opus-4-8",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-8.md"
     },
@@ -2220,7 +2220,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 75,
-      "overallRank": 16,
+      "overallRank": 17,
       "scorePerOutputDollar": 3,
       "url": "https://benchlm.ai/models/claude-opus-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-5.md"
@@ -2262,7 +2262,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 46.8,
-      "overallRank": 113,
+      "overallRank": 115,
       "scorePerOutputDollar": 3.12,
       "url": "https://benchlm.ai/models/claude-sonnet-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-4-5.md"
@@ -2283,7 +2283,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 53.9,
-      "overallRank": 88,
+      "overallRank": 90,
       "scorePerOutputDollar": 3.593,
       "url": "https://benchlm.ai/models/claude-sonnet-4-6",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-4-6.md"
@@ -2304,7 +2304,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61,
-      "overallRank": 58,
+      "overallRank": 59,
       "scorePerOutputDollar": 6.1,
       "url": "https://benchlm.ai/models/claude-sonnet-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-5.md"
@@ -2325,7 +2325,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 77.4,
-      "overallRank": 14,
+      "overallRank": 15,
       "scorePerOutputDollar": 7.74,
       "url": "https://benchlm.ai/models/claude-sonnet-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-5-5.md"
@@ -2348,8 +2348,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-claude-3-5-sonnet-solver",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-claude-3-5-sonnet-solver.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "cloudflare-clef",
@@ -2600,8 +2600,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-compassjudger-1-1-5b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-compassjudger-1-1-5b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-compassjudger-1-14b",
@@ -2621,8 +2621,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-compassjudger-1-14b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-compassjudger-1-14b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-compassjudger-1-32b",
@@ -2642,8 +2642,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-compassjudger-1-32b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-compassjudger-1-32b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-compassjudger-1-7b",
@@ -2663,8 +2663,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-compassjudger-1-7b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-compassjudger-1-7b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "composer-2",
@@ -3020,8 +3020,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-deberta-v2-xlarge-fine-tuned-on-span-identification-hendrycks-et-al-2021",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-deberta-v2-xlarge-fine-tuned-on-span-identification-hendrycks-et-al-2021.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-deberta-v2-xlarge-none",
@@ -3041,8 +3041,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-deberta-v2-xlarge-none",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-deberta-v2-xlarge-none.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "decision-index-0-3-decider-4b",
@@ -3521,9 +3521,9 @@
       "note": "DeepSeek's official DeepSeek-R1 release page lists $0.55 input (cache miss) / $2.19 output per million tokens, with cache-hit input at $0.14.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 44.2,
-      "overallRank": 131,
-      "scorePerOutputDollar": 20.183,
+      "displayScore": 44.3,
+      "overallRank": 133,
+      "scorePerOutputDollar": 20.228,
       "url": "https://benchlm.ai/models/deepseek-r1",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-r1.md"
     },
@@ -3564,7 +3564,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 37.2,
-      "overallRank": 179,
+      "overallRank": 181,
       "scorePerOutputDollar": 33.818,
       "url": "https://benchlm.ai/models/deepseek-v3",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3.md"
@@ -3585,7 +3585,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 37.5,
-      "overallRank": 188,
+      "overallRank": 190,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/deepseek-v3-0324",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3-0324.md"
@@ -3606,7 +3606,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 40.5,
-      "overallRank": 159,
+      "overallRank": 161,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/deepseek-v3-1",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3-1.md"
@@ -3627,7 +3627,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.8,
-      "overallRank": 158,
+      "overallRank": 160,
       "scorePerOutputDollar": 97.143,
       "url": "https://benchlm.ai/models/deepseek-v3-2",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v3-2.md"
@@ -3668,9 +3668,9 @@
       "note": "DeepSeek's pricing page, read September 25, 2026, lists `deepseek-v4-pro` (model version DeepSeek-V4-Pro-0813) with peak and off-peak rates, effective 16:00 UTC on August 16, 2026 per DeepSeek's August 13, 2026 V4-Pro GA announcement and change log (https://api-docs.deepseek.com/news/news260813, https://api-docs.deepseek.com/updates/). The stored values are the peak rates: $1.32 cache-miss input / $0.044 cache-hit input / $3.96 output per million tokens. Off-peak rates are half of peak: $0.66 / $0.022 / $1.98. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays; all other hours are off-peak. The page lists a 1M context length, a 384K maximum output, and a 500-request concurrency limit, and no Batch API discount. DeepSeek's September 10, 2026 V4.1 Flash announcement said `deepseek-v4-pro` requests would route to DeepSeek-V4.1-Flash and bill at the V4.1 Flash rate from 04:00 UTC on September 14, 2026 until V4.1 Pro launches. DeepSeek then said V4 Pro API service continues after September 14, 2026 with the billing method unchanged and that it will give notice of any change: on its pricing page, read September 17, 2026, and in its change log entry for September 10, read September 25, 2026 (https://api-docs.deepseek.com/news/news260910). This row previously stored the flat $0.435 cache-miss input / $0.003625 cache-hit input / $0.87 output rate from the pricing page checked August 12, 2026, before the peak/off-peak schedule took effect.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 61.4,
-      "overallRank": 54,
-      "scorePerOutputDollar": 15.505,
+      "displayScore": 61.5,
+      "overallRank": 55,
+      "scorePerOutputDollar": 15.53,
       "url": "https://benchlm.ai/models/deepseek-v4-pro",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v4-pro.md"
     },
@@ -3690,7 +3690,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.6,
-      "overallRank": 22,
+      "overallRank": 23,
       "scorePerOutputDollar": 58.833,
       "url": "https://benchlm.ai/models/deepseek-v4-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v4-1-flash.md"
@@ -3710,9 +3710,9 @@
       "note": "DeepSeek's pricing page read December 14, 2026 lists `deepseek-flash` with model version DeepSeek-V4.1-Flash-1214, and DeepSeek's December 14, 2026 changelog says the update leaves the API calling method and pricing unchanged (https://api-docs.deepseek.com/updates). The stored values are the peak rates: $0.30 cache-miss input / $0.006 cache-hit input / $1.20 output per million tokens. Off-peak rates are half of peak: $0.15 / $0.003 / $0.60. Peak hours are 01:00-04:00 and 06:00-10:00 UTC, Monday through Friday, excluding Chinese public holidays; all other hours are off-peak. The page lists a 1M context length, a 384K maximum output, and a 2,500-request concurrency limit. The legacy `deepseek-v4-flash` and `deepseek-v4-flash-vision-exp` IDs are served by 1214 at the Flash price. MIT-licensed 1214 weights are also published on Hugging Face for self-hosting.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": null,
-      "overallRank": null,
-      "scorePerOutputDollar": null,
+      "displayScore": 78,
+      "overallRank": 14,
+      "scorePerOutputDollar": 65,
       "url": "https://benchlm.ai/models/deepseek-v4-1-flash-1214",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-v4-1-flash-1214.md"
     },
@@ -3881,8 +3881,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-doc-tf-idf-svm",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-doc-tf-idf-svm.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "dots3-note-preview",
@@ -3900,7 +3900,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 59.5,
-      "overallRank": 68,
+      "overallRank": 69,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/dots3-note-preview",
       "markdownUrl": "https://benchlm.ai/md/models/dots3-note-preview.md"
@@ -4322,8 +4322,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-falcon-40b-5-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-falcon-40b-5-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "fara-1-5-27b",
@@ -4406,8 +4406,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-finetuned-llama-2-13b-detector",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-finetuned-llama-2-13b-detector.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "fish-audio-drama-3",
@@ -4740,7 +4740,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 35.6,
-      "overallRank": 187,
+      "overallRank": 189,
       "scorePerOutputDollar": 7.12,
       "url": "https://benchlm.ai/models/gemini-1-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-1-5-pro.md"
@@ -4761,7 +4761,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.5,
-      "overallRank": 130,
+      "overallRank": 132,
       "scorePerOutputDollar": 17.8,
       "url": "https://benchlm.ai/models/gemini-2-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-2-5-flash.md"
@@ -4824,7 +4824,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.1,
-      "overallRank": 125,
+      "overallRank": 127,
       "scorePerOutputDollar": 4.51,
       "url": "https://benchlm.ai/models/gemini-2-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-2-5-pro.md"
@@ -4845,7 +4845,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 52.6,
-      "overallRank": 92,
+      "overallRank": 94,
       "scorePerOutputDollar": 17.533,
       "url": "https://benchlm.ai/models/gemini-3-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-flash.md"
@@ -4865,9 +4865,9 @@
       "note": "Last published rate. Google's Gemini Developer API pricing page listed Gemini 3 Pro Preview at $2.00 input / $12.00 output per million tokens for prompts up to 200K tokens, rising to $4.00 / $18.00 above 200K. The pricing page, read September 25, 2026, no longer lists it.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 60.3,
-      "overallRank": 60,
-      "scorePerOutputDollar": 5.025,
+      "displayScore": 60.4,
+      "overallRank": 61,
+      "scorePerOutputDollar": 5.033,
       "url": "https://benchlm.ai/models/gemini-3-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-pro.md"
     },
@@ -4908,7 +4908,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.5,
-      "overallRank": 146,
+      "overallRank": 148,
       "scorePerOutputDollar": 28.333,
       "url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-1-flash-lite.md"
@@ -4929,7 +4929,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61.3,
-      "overallRank": 55,
+      "overallRank": 56,
       "scorePerOutputDollar": 5.108,
       "url": "https://benchlm.ai/models/gemini-3-1-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-1-pro.md"
@@ -4950,7 +4950,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 59.8,
-      "overallRank": 62,
+      "overallRank": 63,
       "scorePerOutputDollar": 6.644,
       "url": "https://benchlm.ai/models/gemini-3-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-5-flash.md"
@@ -4992,7 +4992,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 48.1,
-      "overallRank": 110,
+      "overallRank": 112,
       "scorePerOutputDollar": 19.24,
       "url": "https://benchlm.ai/models/gemini-3-5-flash-lite",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-5-flash-lite.md"
@@ -5034,7 +5034,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61.8,
-      "overallRank": 53,
+      "overallRank": 54,
       "scorePerOutputDollar": 16.48,
       "url": "https://benchlm.ai/models/gemini-3-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-6-flash.md"
@@ -5055,7 +5055,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 66.7,
-      "overallRank": 34,
+      "overallRank": 36,
       "scorePerOutputDollar": 17.787,
       "url": "https://benchlm.ai/models/gemini-3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-7-flash.md"
@@ -5076,7 +5076,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 67.9,
-      "overallRank": 32,
+      "overallRank": 34,
       "scorePerOutputDollar": 18.107,
       "url": "https://benchlm.ai/models/gemini-3-8-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-8-flash.md"
@@ -5201,9 +5201,9 @@
       "note": "Google's Gemini API pricing page lists gemini-4-argon on the paid tier, not the Free tier. Standard input/output is $4.00 / $20.00 per million tokens starting December 1, 2026, up from the introductory $2.00 / $10.00 through November 30, 2026; implicit cached input is $0.20 (was $0.10), and explicit caching is unsupported. Batch and Flex input/output is $2.00 / $10.00 from December 1 (was $1.00 / $5.00), with implicit cached input at $0.10 (was $0.05). Priority input/output is $7.20 / $36.00 from December 1 (was $3.60 / $18.00), with implicit cached input at $0.36 (was $0.18). An invite-only Contributor tier, whose content is used to improve Google's products, lists $1.00 / $5.00 with $0.05 cached input.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 79.3,
+      "displayScore": 79.4,
       "overallRank": 11,
-      "scorePerOutputDollar": 3.965,
+      "scorePerOutputDollar": 3.97,
       "url": "https://benchlm.ai/models/gemini-4-argon",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-4-argon.md"
     },
@@ -5243,9 +5243,9 @@
       "note": "Google made gemini-4-hydrogen generally available on the Gemini API and in Google AI Studio on November 12, 2026, on the free and paid tiers. Paid-tier Standard input/output is $1.50 / $7.50 per million tokens, with implicit cached input at $0.075; explicit caching is unsupported. Batch and Flex input/output is $0.75 / $3.75, with implicit cached input at $0.0375. Priority input/output is $2.70 / $13.50, with implicit cached input at $0.135. Output includes thinking tokens. The free tier is free of charge, and its content is used to improve Google's products. An invite-only Contributor tier, whose content is also used to improve Google's products, lists $0.75 / $3.75 with $0.0375 cached input.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 79,
+      "displayScore": 79.1,
       "overallRank": 12,
-      "scorePerOutputDollar": 10.533,
+      "scorePerOutputDollar": 10.547,
       "url": "https://benchlm.ai/models/gemini-4-hydrogen",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-4-hydrogen.md"
     },
@@ -5306,9 +5306,9 @@
       "note": "Standard rates are $3 input, $15 output and $0.15 implicit cached input per million tokens. Batch and Flex are $1.50 input, $7.50 output and $0.075 cached input. Priority is $5.40 input, $27 output and $0.27 cached input. Output includes thinking tokens. Google offers paid API access for this model.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 92.4,
+      "displayScore": 92.5,
       "overallRank": 3,
-      "scorePerOutputDollar": 6.16,
+      "scorePerOutputDollar": 6.167,
       "url": "https://benchlm.ai/models/gemini-4-neon",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-4-neon.md"
     },
@@ -5351,8 +5351,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-gemini-1-5-pro-solver",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-gemini-1-5-pro-solver.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "gemma-3-27b",
@@ -5370,7 +5370,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.6,
-      "overallRank": 199,
+      "overallRank": 201,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-3-27b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-3-27b.md"
@@ -5391,7 +5391,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 37.6,
-      "overallRank": 176,
+      "overallRank": 177,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-26b-a4b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-26b-a4b.md"
@@ -5412,7 +5412,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 44.9,
-      "overallRank": 127,
+      "overallRank": 129,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-31b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-31b.md"
@@ -5433,7 +5433,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.9,
-      "overallRank": 196,
+      "overallRank": 198,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-e2b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-e2b.md"
@@ -5454,7 +5454,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.8,
-      "overallRank": 198,
+      "overallRank": 200,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-4-e4b",
       "markdownUrl": "https://benchlm.ai/md/models/gemma-4-e4b.md"
@@ -5769,7 +5769,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39,
-      "overallRank": 169,
+      "overallRank": 171,
       "scorePerOutputDollar": 17.727,
       "url": "https://benchlm.ai/models/glm-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-5.md"
@@ -5790,7 +5790,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39.7,
-      "overallRank": 174,
+      "overallRank": 176,
       "scorePerOutputDollar": 36.091,
       "url": "https://benchlm.ai/models/glm-4-5-air",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-5-air.md"
@@ -5811,7 +5811,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 43.9,
-      "overallRank": 133,
+      "overallRank": 135,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-4-7",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-7.md"
@@ -5832,7 +5832,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 37.5,
-      "overallRank": 177,
+      "overallRank": 179,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-4-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-7-flash.md"
@@ -5853,7 +5853,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.5,
-      "overallRank": 122,
+      "overallRank": 124,
       "scorePerOutputDollar": 14.219,
       "url": "https://benchlm.ai/models/glm-5",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5.md"
@@ -5874,7 +5874,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.1,
-      "overallRank": 124,
+      "overallRank": 126,
       "scorePerOutputDollar": 11.275,
       "url": "https://benchlm.ai/models/glm-5-turbo",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-turbo.md"
@@ -5895,7 +5895,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 51.7,
-      "overallRank": 95,
+      "overallRank": 97,
       "scorePerOutputDollar": 11.75,
       "url": "https://benchlm.ai/models/glm-5-1",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-1.md"
@@ -5916,7 +5916,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 58.6,
-      "overallRank": 71,
+      "overallRank": 72,
       "scorePerOutputDollar": 13.318,
       "url": "https://benchlm.ai/models/glm-5-2",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-2.md"
@@ -5936,8 +5936,8 @@
       "note": "Z.AI publishes the GLM-5.3 FP8 checkpoint under the custom GLM-5.3 License for self-hosting and does not publish a distinct first-party hosted per-token rate for this exact checkpoint. We represent the open-weight row as self-host/free-per-token before infrastructure costs. The hosted Z.AI route and Coding Plan must not be read as free from this self-host placeholder.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 63.4,
-      "overallRank": 45,
+      "displayScore": 63.5,
+      "overallRank": 46,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-5-3",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-3.md"
@@ -5958,7 +5958,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 57.8,
-      "overallRank": 73,
+      "overallRank": 74,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-5-3-flash",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-3-flash.md"
@@ -6000,7 +6000,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39.7,
-      "overallRank": 164,
+      "overallRank": 166,
       "scorePerOutputDollar": 9.925,
       "url": "https://benchlm.ai/models/glm-5v-turbo",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5v-turbo.md"
@@ -6023,8 +6023,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-gnn-tabfact-maintainer",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-gnn-tabfact-maintainer.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "gpt-audio-1-5",
@@ -6233,8 +6233,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-gpt-3-5-turbo-0613-ragtruth-generator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-gpt-3-5-turbo-0613-ragtruth-generator.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "gpt-4-turbo",
@@ -6252,7 +6252,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 35.1,
-      "overallRank": 190,
+      "overallRank": 192,
       "scorePerOutputDollar": 1.17,
       "url": "https://benchlm.ai/models/gpt-4-turbo",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-turbo.md"
@@ -6275,8 +6275,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-gpt-4-0613-ragtruth-generator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-gpt-4-0613-ragtruth-generator.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "gpt-4-1",
@@ -6294,7 +6294,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 38.2,
-      "overallRank": 172,
+      "overallRank": 174,
       "scorePerOutputDollar": 4.775,
       "url": "https://benchlm.ai/models/gpt-4-1",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-1.md"
@@ -6315,7 +6315,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 33,
-      "overallRank": 203,
+      "overallRank": 205,
       "scorePerOutputDollar": 20.625,
       "url": "https://benchlm.ai/models/gpt-4-1-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-1-mini.md"
@@ -6336,7 +6336,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 22.4,
-      "overallRank": 221,
+      "overallRank": 223,
       "scorePerOutputDollar": 56,
       "url": "https://benchlm.ai/models/gpt-4-1-nano",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4-1-nano.md"
@@ -6377,9 +6377,9 @@
       "note": "OpenAI's GPT-4o model page lists $2.50 input / $10.00 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 31.4,
-      "overallRank": 209,
-      "scorePerOutputDollar": 3.14,
+      "displayScore": 31.5,
+      "overallRank": 211,
+      "scorePerOutputDollar": 3.15,
       "url": "https://benchlm.ai/models/gpt-4o",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4o.md"
     },
@@ -6420,7 +6420,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 30.5,
-      "overallRank": 212,
+      "overallRank": 214,
       "scorePerOutputDollar": 50.833,
       "url": "https://benchlm.ai/models/gpt-4o-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-4o-mini.md"
@@ -6485,8 +6485,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-gpt-4o-solver",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-gpt-4o-solver.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "gpt-5",
@@ -6504,7 +6504,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 55.5,
-      "overallRank": 79,
+      "overallRank": 81,
       "scorePerOutputDollar": 5.55,
       "url": "https://benchlm.ai/models/gpt-5",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5.md"
@@ -6525,7 +6525,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 41.8,
-      "overallRank": 150,
+      "overallRank": 152,
       "scorePerOutputDollar": 20.9,
       "url": "https://benchlm.ai/models/gpt-5-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-mini.md"
@@ -6546,7 +6546,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 41.2,
-      "overallRank": 153,
+      "overallRank": 155,
       "scorePerOutputDollar": 103,
       "url": "https://benchlm.ai/models/gpt-5-nano",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-nano.md"
@@ -6567,7 +6567,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 52.2,
-      "overallRank": 93,
+      "overallRank": 95,
       "scorePerOutputDollar": 5.22,
       "url": "https://benchlm.ai/models/gpt-5-1",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1.md"
@@ -6587,9 +6587,9 @@
       "note": "OpenAI's GPT-5.1-Codex model documentation lists $1.25 input / $0.125 cached input / $10.00 output per million text tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43.7,
-      "overallRank": 136,
-      "scorePerOutputDollar": 4.37,
+      "displayScore": 43.6,
+      "overallRank": 138,
+      "scorePerOutputDollar": 4.36,
       "url": "https://benchlm.ai/models/gpt-5-1-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1-codex.md"
     },
@@ -6609,7 +6609,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.7,
-      "overallRank": 118,
+      "overallRank": 120,
       "scorePerOutputDollar": 4.57,
       "url": "https://benchlm.ai/models/gpt-5-1-codex-max",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-1-codex-max.md"
@@ -6630,7 +6630,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 59.8,
-      "overallRank": 63,
+      "overallRank": 64,
       "scorePerOutputDollar": 4.271,
       "url": "https://benchlm.ai/models/gpt-5-2",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-2.md"
@@ -6672,7 +6672,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.7,
-      "overallRank": 44,
+      "overallRank": 45,
       "scorePerOutputDollar": 0.379,
       "url": "https://benchlm.ai/models/gpt-5-2-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-2-pro.md"
@@ -6693,7 +6693,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 49.1,
-      "overallRank": 103,
+      "overallRank": 105,
       "scorePerOutputDollar": 3.507,
       "url": "https://benchlm.ai/models/gpt-5-2-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-2-codex.md"
@@ -6714,7 +6714,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 57.2,
-      "overallRank": 75,
+      "overallRank": 76,
       "scorePerOutputDollar": 4.086,
       "url": "https://benchlm.ai/models/gpt-5-3-codex",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-3-codex.md"
@@ -6777,7 +6777,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 63.1,
-      "overallRank": 48,
+      "overallRank": 49,
       "scorePerOutputDollar": 4.207,
       "url": "https://benchlm.ai/models/gpt-5-4",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4.md"
@@ -6798,7 +6798,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 99,
+      "overallRank": 100,
       "scorePerOutputDollar": 11.089,
       "url": "https://benchlm.ai/models/gpt-5-4-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-mini.md"
@@ -6819,7 +6819,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.6,
-      "overallRank": 137,
+      "overallRank": 139,
       "scorePerOutputDollar": 34.88,
       "url": "https://benchlm.ai/models/gpt-5-4-nano",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-nano.md"
@@ -6840,7 +6840,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 68.3,
-      "overallRank": 30,
+      "overallRank": 31,
       "scorePerOutputDollar": 0.379,
       "url": "https://benchlm.ai/models/gpt-5-4-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-pro.md"
@@ -6860,9 +6860,9 @@
       "note": "OpenAI's current API pricing page lists gpt-5.5 at $5.00 input / $0.50 cached input / $30.00 output per million tokens for short-context requests. Batch and Flex are available at half the standard rate, and Priority is 2.5x the standard rate.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 69.3,
-      "overallRank": 28,
-      "scorePerOutputDollar": 2.31,
+      "displayScore": 69.4,
+      "overallRank": 29,
+      "scorePerOutputDollar": 2.313,
       "url": "https://benchlm.ai/models/gpt-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-5.md"
     },
@@ -6881,9 +6881,9 @@
       "note": "OpenAI's current API pricing page lists gpt-5.5-pro at $30.00 input / $180.00 output per million tokens for short-context requests and does not list a cached-input rate.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 70.2,
-      "overallRank": 24,
-      "scorePerOutputDollar": 0.39,
+      "displayScore": 70.3,
+      "overallRank": 25,
+      "scorePerOutputDollar": 0.391,
       "url": "https://benchlm.ai/models/gpt-5-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-5-pro.md"
     },
@@ -6924,7 +6924,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61,
-      "overallRank": 57,
+      "overallRank": 58,
       "scorePerOutputDollar": 50.833,
       "url": "https://benchlm.ai/models/gpt-5-6-luna",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-6-luna.md"
@@ -6945,7 +6945,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 73.5,
-      "overallRank": 19,
+      "overallRank": 20,
       "scorePerOutputDollar": 2.45,
       "url": "https://benchlm.ai/models/gpt-5-6-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-6-sol.md"
@@ -6965,9 +6965,9 @@
       "note": "OpenAI's API pricing page lists GPT-5.6 Terra at $2.00 input / $0.20 cached input / $12.00 output per million tokens for short-context requests. Prompts above 272K input tokens use the published $4.00 input / $0.40 cached input / $18.00 output long-context tier; cache writes cost $2.50 per million tokens. Observed September 11, 2026; the $2.50 / $15.00 launch rate is retained in the price history.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 66.4,
-      "overallRank": 36,
-      "scorePerOutputDollar": 5.533,
+      "displayScore": 66.5,
+      "overallRank": 38,
+      "scorePerOutputDollar": 5.542,
       "url": "https://benchlm.ai/models/gpt-5-6-terra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-6-terra.md"
     },
@@ -7029,7 +7029,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 61.3,
-      "overallRank": 56,
+      "overallRank": 57,
       "scorePerOutputDollar": 122.6,
       "url": "https://benchlm.ai/models/gpt-6-luna",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-luna.md"
@@ -7071,7 +7071,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 73.8,
-      "overallRank": 18,
+      "overallRank": 19,
       "scorePerOutputDollar": 7.38,
       "url": "https://benchlm.ai/models/gpt-6-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-sol.md"
@@ -7091,9 +7091,9 @@
       "note": "OpenAI's GPT-6.1 Sol model page lists $2.00 input / $0.10 cached input / $2.50 cache writes / $10.00 output per million tokens. Prompts above 272K input tokens are charged at 2x input and cache rates and 1.5x output for the full request; regional processing adds 10% where available; Batch and Flex are 50% of Standard and Fast mode is 2x.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 81,
+      "displayScore": 81.1,
       "overallRank": 9,
-      "scorePerOutputDollar": 8.1,
+      "scorePerOutputDollar": 8.11,
       "url": "https://benchlm.ai/models/gpt-6-1-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-1-sol.md"
     },
@@ -7112,9 +7112,9 @@
       "note": "OpenAI's GPT-6.1 Terra model page lists $1.00 input / $0.05 cached input / $1.25 cache writes (30-minute retention; $2.50 for 12-hour retention) / $5.00 output per million tokens. Prompts above 272K input tokens are charged at 2x input and cache rates and 1.5x output for the full request; regional processing adds 10% where available; Batch and Flex are 50% of Standard and Fast mode is 2x.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 80.7,
+      "displayScore": 80.8,
       "overallRank": 10,
-      "scorePerOutputDollar": 16.14,
+      "scorePerOutputDollar": 16.16,
       "url": "https://benchlm.ai/models/gpt-6-1-terra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-1-terra.md"
     },
@@ -7154,9 +7154,9 @@
       "note": "OpenAI's GPT-6.2 Sol model page lists $2.00 input / $0.10 cached input / $2.50 cache writes (30-minute retention; $5 for 12-hour retention) / $10.00 output per million tokens, the same rates as GPT-6.1 Sol. Requests above 272K input tokens are charged at 2x input and cache rates and 1.5x output for the full request; Batch is 50% of Standard, Fast mode is 2x, and Ultrafast is 3x through February 28, 2027 and 6x from March 1, 2027. A Responses API background-completion beta cuts token rates by 30% (two-hour window) or 40% (eight-hour window).",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 85.5,
+      "displayScore": 85.6,
       "overallRank": 6,
-      "scorePerOutputDollar": 8.55,
+      "scorePerOutputDollar": 8.56,
       "url": "https://benchlm.ai/models/gpt-6-2-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-2-sol.md"
     },
@@ -7175,9 +7175,9 @@
       "note": "Standard costs $8 input, $0.40 cached input and $40 output per million tokens up to 272,000 input tokens. Above that threshold, the full request costs $16 input, $0.80 cached input and $60 output. Cache writes cost $10 (30 minutes) or $20 (12 hours) per million short-context tokens; long-context writes cost $20 or $40. Batch is half of Standard; Fast is twice Standard. Ultrafast is not available. OpenAI lists Standard audio input at $8 and cached audio at $0.40 per million audio tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 95.5,
+      "displayScore": 94.7,
       "overallRank": 1,
-      "scorePerOutputDollar": 2.388,
+      "scorePerOutputDollar": 2.368,
       "url": "https://benchlm.ai/models/gpt-6-3-astra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-3-astra.md"
     },
@@ -7239,7 +7239,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 36.8,
-      "overallRank": 182,
+      "overallRank": 184,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gpt-oss-120b",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-oss-120b.md"
@@ -7260,7 +7260,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 29.6,
-      "overallRank": 213,
+      "overallRank": 215,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gpt-oss-20b",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-oss-20b.md"
@@ -7283,8 +7283,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-gpt3-5-turbo-unk-zero-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-gpt3-5-turbo-unk-zero-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "granite-4-2-30b",
@@ -7344,7 +7344,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 31.1,
-      "overallRank": 211,
+      "overallRank": 213,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/granite-4-2-8b",
       "markdownUrl": "https://benchlm.ai/md/models/granite-4-2-8b.md"
@@ -7472,8 +7472,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-grm-gemma-2b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-grm-gemma-2b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "grok-3-beta",
@@ -7491,7 +7491,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 39.3,
-      "overallRank": 166,
+      "overallRank": 168,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/grok-3-beta",
       "markdownUrl": "https://benchlm.ai/md/models/grok-3-beta.md"
@@ -7512,7 +7512,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.8,
-      "overallRank": 157,
+      "overallRank": 159,
       "scorePerOutputDollar": 81.6,
       "url": "https://benchlm.ai/models/grok-3-mini",
       "markdownUrl": "https://benchlm.ai/md/models/grok-3-mini.md"
@@ -7533,7 +7533,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 49.6,
-      "overallRank": 102,
+      "overallRank": 104,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/grok-4",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4.md"
@@ -7575,7 +7575,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.9,
-      "overallRank": 155,
+      "overallRank": 157,
       "scorePerOutputDollar": 81.8,
       "url": "https://benchlm.ai/models/grok-4-1-fast",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-1-fast.md"
@@ -7596,7 +7596,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 101,
+      "overallRank": 102,
       "scorePerOutputDollar": 19.96,
       "url": "https://benchlm.ai/models/grok-4-20-beta",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-20-beta.md"
@@ -7638,7 +7638,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.5,
-      "overallRank": 121,
+      "overallRank": 123,
       "scorePerOutputDollar": 18.2,
       "url": "https://benchlm.ai/models/grok-4-3",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-3.md"
@@ -7659,7 +7659,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 60.5,
-      "overallRank": 59,
+      "overallRank": 60,
       "scorePerOutputDollar": 10.083,
       "url": "https://benchlm.ai/models/grok-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-5.md"
@@ -7679,9 +7679,9 @@
       "note": "xAI's August 12, 2026 release notes list grok-4.6 at $2.00 input / $0.50 cached input / $6.00 output per million tokens below 200K prompt tokens. Prompts above 200K use the published $4.00 / $1.00 / $12.00 long-context tier; BenchLM stores the short-context rate.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 65.3,
-      "overallRank": 39,
-      "scorePerOutputDollar": 10.883,
+      "displayScore": 65.4,
+      "overallRank": 40,
+      "scorePerOutputDollar": 10.9,
       "url": "https://benchlm.ai/models/grok-4-6",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4-6.md"
     },
@@ -7743,7 +7743,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.1,
-      "overallRank": 162,
+      "overallRank": 164,
       "scorePerOutputDollar": 26.733,
       "url": "https://benchlm.ai/models/grok-code-fast-1",
       "markdownUrl": "https://benchlm.ai/md/models/grok-code-fast-1.md"
@@ -8309,8 +8309,8 @@
       "note": "Open-weight model. Self-hosted or third-party hosted costs vary by provider and infrastructure.",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 50.1,
-      "overallRank": 98,
+      "displayScore": 49.9,
+      "overallRank": 103,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy3",
       "markdownUrl": "https://benchlm.ai/md/models/hy3.md"
@@ -8331,7 +8331,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 48.8,
-      "overallRank": 104,
+      "overallRank": 106,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy3-preview",
       "markdownUrl": "https://benchlm.ai/md/models/hy3-preview.md"
@@ -8351,9 +8351,9 @@
       "note": "Tencent Cloud TokenHub lists Hy4 at $0.834 input, $0.042 cached input, and $2.501 output per million tokens, the same list price as Hy4 preview, which Tencent's launch post confirms. Until December 31, 2026 (Beijing time), TokenHub bills Hy4 at 50% of list price, and OpenRouter's tencent/hy4 listing shows the same half rate ($0.417 input, $0.021 cached input, $1.2505 output). We store the list price. Tencent plans to open-source the weights, so source type stays pending until a checkpoint is public.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 68.5,
-      "overallRank": 29,
-      "scorePerOutputDollar": 27.389,
+      "displayScore": 68.6,
+      "overallRank": 30,
+      "scorePerOutputDollar": 27.429,
       "url": "https://benchlm.ai/models/hy4",
       "markdownUrl": "https://benchlm.ai/md/models/hy4.md"
     },
@@ -8372,9 +8372,9 @@
       "note": "Tencent Cloud TokenHub lists Hy4 flash at $0.07 input, $0.003 cached input, and $0.281 output per million tokens, the same rates Tencent's launch post gives. Until 12:00 on November 30, 2026 (Beijing time), TokenHub bills Hy4 flash at 50% of list price, and OpenRouter's tencent/hy4-flash listing shows the same half rate ($0.035 input, $0.0015 cached input, $0.1405 output). We store the list price. Tencent plans to release open weights, so source type stays pending until a checkpoint is public.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": null,
-      "overallRank": null,
-      "scorePerOutputDollar": null,
+      "displayScore": 55.7,
+      "overallRank": 80,
+      "scorePerOutputDollar": 198.221,
       "url": "https://benchlm.ai/models/hy4-flash",
       "markdownUrl": "https://benchlm.ai/md/models/hy4-flash.md"
     },
@@ -8394,7 +8394,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 68.2,
-      "overallRank": 31,
+      "overallRank": 33,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy4-preview",
       "markdownUrl": "https://benchlm.ai/md/models/hy4-preview.md"
@@ -8480,8 +8480,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-infoxlm-large-550m-english-fine-tuning",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-infoxlm-large-550m-english-fine-tuning.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-infoxlm-large-550m-translate-train-all",
@@ -8501,8 +8501,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-infoxlm-large-550m-translate-train-all",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-infoxlm-large-550m-translate-train-all.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "inkling",
@@ -8520,7 +8520,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 48.3,
-      "overallRank": 108,
+      "overallRank": 110,
       "scorePerOutputDollar": 10.321,
       "url": "https://benchlm.ai/models/inkling",
       "markdownUrl": "https://benchlm.ai/md/models/inkling.md"
@@ -8540,9 +8540,9 @@
       "note": "Thinking Machines Lab’s Tinker models and pricing page lists Inkling 2 Mini at $0.15 prefill / $0.015 cached prefill / $0.50 sample per million tokens on both the 64K training tier (thinkingmachines/Inkling-2-Mini, $0.75 training) and the 256K training tier (thinkingmachines/Inkling-2-Mini:peft:262144, $1.50 training), with 1M sampling context on both options. Open weights (~20GB NVFP4/MXFP8) are also available under Apache 2.0 on Hugging Face for local and self-hosted inference.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 56.3,
-      "overallRank": 76,
-      "scorePerOutputDollar": 112.6,
+      "displayScore": 56,
+      "overallRank": 77,
+      "scorePerOutputDollar": 112,
       "url": "https://benchlm.ai/models/inkling-2-mini",
       "markdownUrl": "https://benchlm.ai/md/models/inkling-2-mini.md"
     },
@@ -8561,9 +8561,9 @@
       "note": "Thinking Machines Lab's Tinker models and pricing page lists Inkling 2 Small at $0.30 prefill / $0.03 cached prefill / $1.00 sample per million tokens, the same rate for the 64K and 256K fine-tuning tiers and for the 256K beta serverless endpoint (thinkingmachines/Inkling-2-Small:peft:262144:sampling-nvfp4). Training costs $1.50 per million tokens at 64K and $3.00 at 256K. The model card lists a 1M-token context window; hosted Tinker tiers top out at 256K.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 65.3,
-      "overallRank": 40,
-      "scorePerOutputDollar": 65.3,
+      "displayScore": 64.3,
+      "overallRank": 44,
+      "scorePerOutputDollar": 64.3,
       "url": "https://benchlm.ai/models/inkling-2-small",
       "markdownUrl": "https://benchlm.ai/md/models/inkling-2-small.md"
     },
@@ -8582,9 +8582,9 @@
       "note": "Thinking Machines Lab's Tinker pricing docs list the 64K Inkling-Small tier at $0.58 prefill / $0.116 cached prefill / $1.44 sample per million tokens during a limited-time 50% discount. The hosted 256K fine-tuning tier costs $1.16 / $0.232 cached / $2.89, while the beta 256K serverless endpoint costs $0.30 / $0.06 cached / $1.20. We store the lower-context fine-tuning tier as the headline Tinker rate and the open checkpoint's 1M-token ceiling separately.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 48.5,
-      "overallRank": 105,
-      "scorePerOutputDollar": 33.681,
+      "displayScore": 48.4,
+      "overallRank": 108,
+      "scorePerOutputDollar": 33.611,
       "url": "https://benchlm.ai/models/inkling-small",
       "markdownUrl": "https://benchlm.ai/md/models/inkling-small.md"
     },
@@ -8753,8 +8753,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-internlm2-20b-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-internlm2-20b-reward.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-internlm2-7b-reward",
@@ -8774,8 +8774,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-internlm2-7b-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-internlm2-7b-reward.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "inworld-tts-2",
@@ -9761,8 +9761,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-judgelm-13b-v1-0",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-judgelm-13b-v1-0.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-judgelm-33b-v1-0",
@@ -9782,8 +9782,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-judgelm-33b-v1-0",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-judgelm-33b-v1-0.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-judgelm-7b-v1-0",
@@ -9803,8 +9803,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-judgelm-7b-v1-0",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-judgelm-7b-v1-0.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "decision-index-0-3-julia-1",
@@ -10115,9 +10115,9 @@
       "note": "Moonshot's Kimi API chat pricing page, read September 25, 2026, lists kimi-k2.6 at $0.95 cache-miss input / $0.16 cache-hit input / $4.00 output per million tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 54.3,
-      "overallRank": 83,
-      "scorePerOutputDollar": 13.575,
+      "displayScore": 54.4,
+      "overallRank": 85,
+      "scorePerOutputDollar": 13.6,
       "url": "https://benchlm.ai/models/kimi-2-6",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-2-6.md"
     },
@@ -10137,7 +10137,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 34.1,
-      "overallRank": 195,
+      "overallRank": 197,
       "scorePerOutputDollar": 13.64,
       "url": "https://benchlm.ai/models/kimi-k2",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k2.md"
@@ -10158,7 +10158,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.5,
-      "overallRank": 129,
+      "overallRank": 131,
       "scorePerOutputDollar": 14.833,
       "url": "https://benchlm.ai/models/kimi-k2-5",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k2-5.md"
@@ -10179,7 +10179,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 51.6,
-      "overallRank": 96,
+      "overallRank": 98,
       "scorePerOutputDollar": 12.9,
       "url": "https://benchlm.ai/models/kimi-k2-7-code",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k2-7-code.md"
@@ -10221,7 +10221,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.2,
-      "overallRank": 25,
+      "overallRank": 26,
       "scorePerOutputDollar": 7.02,
       "url": "https://benchlm.ai/models/kimi-3-1-pro",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-3-1-pro.md"
@@ -10326,7 +10326,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 35,
-      "overallRank": 191,
+      "overallRank": 193,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/laguna-m-1",
       "markdownUrl": "https://benchlm.ai/md/models/laguna-m-1.md"
@@ -10347,7 +10347,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.8,
-      "overallRank": 144,
+      "overallRank": 146,
       "scorePerOutputDollar": 214,
       "url": "https://benchlm.ai/models/laguna-s-2-1",
       "markdownUrl": "https://benchlm.ai/md/models/laguna-s-2-1.md"
@@ -10725,7 +10725,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 37.9,
-      "overallRank": 173,
+      "overallRank": 175,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/lfm2-5-2-6b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm2-5-2-6b.md"
@@ -10788,7 +10788,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 40.3,
-      "overallRank": 160,
+      "overallRank": 162,
       "scorePerOutputDollar": 40.3,
       "url": "https://benchlm.ai/models/lfm2-5-24b-a2b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm2-5-24b-a2b.md"
@@ -10851,7 +10851,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 35.8,
-      "overallRank": 185,
+      "overallRank": 187,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/lfm2-5-8b-a1b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm2-5-8b-a1b.md"
@@ -10956,7 +10956,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.1,
-      "overallRank": 202,
+      "overallRank": 204,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/lfm3-1-7b",
       "markdownUrl": "https://benchlm.ai/md/models/lfm3-1-7b.md"
@@ -11061,7 +11061,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 46.9,
-      "overallRank": 112,
+      "overallRank": 114,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-2-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-2-6-flash.md"
@@ -11082,7 +11082,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 47.2,
-      "overallRank": 111,
+      "overallRank": 113,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-3-0-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-3-0-flash.md"
@@ -11208,7 +11208,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 66.6,
-      "overallRank": 35,
+      "overallRank": 37,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-3-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-3-1-flash.md"
@@ -11294,8 +11294,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-1-13b-5-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-1-13b-5-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-1-30b-5-shot",
@@ -11315,8 +11315,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-1-30b-5-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-1-30b-5-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-1-65b-5-shot",
@@ -11336,8 +11336,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-1-65b-5-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-1-65b-5-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-1-7b-5-shot",
@@ -11357,8 +11357,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-1-7b-5-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-1-7b-5-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-base-70b-5-shot",
@@ -11378,8 +11378,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-base-70b-5-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-base-70b-5-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "llama-3-70b",
@@ -11460,7 +11460,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 31.1,
-      "overallRank": 210,
+      "overallRank": 212,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/llama-4-maverick",
       "markdownUrl": "https://benchlm.ai/md/models/llama-4-maverick.md"
@@ -11481,7 +11481,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 33.9,
-      "overallRank": 197,
+      "overallRank": 199,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/llama-4-scout",
       "markdownUrl": "https://benchlm.ai/md/models/llama-4-scout.md"
@@ -11504,8 +11504,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-llama-2-13b-chat-ragtruth-generator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-llama-2-13b-chat-ragtruth-generator.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "native-ragtruth-llama-2-70b-chat-ragtruth-4-bit",
@@ -11525,8 +11525,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-llama-2-70b-chat-ragtruth-4-bit",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-llama-2-70b-chat-ragtruth-4-bit.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "native-ragtruth-llama-2-7b-chat-ragtruth-generator",
@@ -11546,8 +11546,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-llama-2-7b-chat-ragtruth-generator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-llama-2-7b-chat-ragtruth-generator.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-chat-70b-89-language-english-instructions",
@@ -11567,8 +11567,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-chat-70b-89-language-english-instructions",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-chat-70b-89-language-english-instructions.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-chat-70b-89-language-translated-instructions",
@@ -11588,8 +11588,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-chat-70b-89-language-translated-instructions",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-chat-70b-89-language-translated-instructions.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-chat-70b-91-language-in-language",
@@ -11609,8 +11609,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-chat-70b-91-language-in-language",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-chat-70b-91-language-in-language.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-chat-70b-91-language-translate-test",
@@ -11630,8 +11630,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-chat-70b-91-language-translate-test",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-chat-70b-91-language-translate-test.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-chat-70b-zero-shot",
@@ -11651,8 +11651,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-chat-70b-zero-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-chat-70b-zero-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-llama-2-chat-7b-zero-shot",
@@ -11672,8 +11672,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-llama-2-chat-7b-zero-shot",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-llama-2-chat-7b-zero-shot.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-1-405b-instruct-solver",
@@ -11693,8 +11693,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-1-405b-instruct-solver",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-1-405b-instruct-solver.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-1-nemotron-70b-reward",
@@ -11714,8 +11714,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-1-nemotron-70b-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-1-nemotron-70b-reward.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-70b-reward",
@@ -11735,8 +11735,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-70b-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-70b-reward.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-70b-reward-multilingual",
@@ -11756,8 +11756,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-70b-reward-multilingual",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-70b-reward-multilingual.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-70b-reward-principle",
@@ -11777,8 +11777,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-70b-reward-principle",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-70b-reward-principle.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-super-49b-genrm",
@@ -11798,8 +11798,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-super-49b-genrm-voting-32",
@@ -11819,8 +11819,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm-voting-32",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm-voting-32.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-super-49b-genrm-multilingual",
@@ -11840,8 +11840,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm-multilingual",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm-multilingual.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-llama-3-3-nemotron-super-49b-genrm-multilingual-voting-32",
@@ -11861,8 +11861,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm-multilingual-voting-32",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-llama-3-3-nemotron-super-49b-genrm-multilingual-voting-32.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "llama-omni",
@@ -11903,8 +11903,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-lmvlm-gpt-4-turbo-detector",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-lmvlm-gpt-4-turbo-detector.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "localjev-qwen3-5-4b",
@@ -12008,8 +12008,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-lpa-ranking-w-discriminator-caption",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-lpa-ranking-w-discriminator-caption.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-lpa-ranking-w-discriminator",
@@ -12029,8 +12029,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-lpa-ranking-w-discriminator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-lpa-ranking-w-discriminator.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-lpa-voting-w-o-discriminator",
@@ -12050,8 +12050,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-lpa-voting-w-o-discriminator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-lpa-voting-w-o-discriminator.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-lpa-weighted-voting",
@@ -12071,8 +12071,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-lpa-weighted-voting",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-lpa-weighted-voting.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-financialphrasebank-lps",
@@ -12092,8 +12092,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-financialphrasebank-lps",
-      "markdownUrl": "https://benchlm.ai/md/models/native-financialphrasebank-lps.md"
+      "url": "https://benchlm.ai/benchmarks/financialphrasebank",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/financialphrasebank.md"
     },
     {
       "canonicalModelKey": "lyra-base",
@@ -12573,7 +12573,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 36.5,
-      "overallRank": 183,
+      "overallRank": 185,
       "scorePerOutputDollar": 48.667,
       "url": "https://benchlm.ai/models/mercury-2",
       "markdownUrl": "https://benchlm.ai/md/models/mercury-2.md"
@@ -12594,7 +12594,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 36.8,
-      "overallRank": 181,
+      "overallRank": 183,
       "scorePerOutputDollar": 245.333,
       "url": "https://benchlm.ai/models/mercury-2-5",
       "markdownUrl": "https://benchlm.ai/md/models/mercury-2-5.md"
@@ -12783,7 +12783,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 39,
-      "overallRank": 168,
+      "overallRank": 170,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mimo-v2-flash",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-flash.md"
@@ -12804,7 +12804,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 48.5,
-      "overallRank": 106,
+      "overallRank": 107,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mimo-v2-5",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-5.md"
@@ -12824,8 +12824,8 @@
       "note": "We did not find a current first-party public API pricing page for Xiaomi MiMo-V2.5-Pro. BenchLM treats pricing as unavailable until Xiaomi publishes one.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 54,
-      "overallRank": 87,
+      "displayScore": 54.1,
+      "overallRank": 88,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mimo-v2-5-pro",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-5-pro.md"
@@ -12846,7 +12846,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 62.4,
-      "overallRank": 52,
+      "overallRank": 53,
       "scorePerOutputDollar": 222.857,
       "url": "https://benchlm.ai/models/mimo-v2-6-flash",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-6-flash.md"
@@ -12867,7 +12867,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 62.7,
-      "overallRank": 50,
+      "overallRank": 52,
       "scorePerOutputDollar": 72.069,
       "url": "https://benchlm.ai/models/mimo-v2-6-pro",
       "markdownUrl": "https://benchlm.ai/md/models/mimo-v2-6-pro.md"
@@ -13098,7 +13098,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 40.9,
-      "overallRank": 156,
+      "overallRank": 158,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/minimax-m1-80k",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m1-80k.md"
@@ -13119,7 +13119,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 39.3,
-      "overallRank": 165,
+      "overallRank": 167,
       "scorePerOutputDollar": 32.75,
       "url": "https://benchlm.ai/models/minimax-m2-5",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m2-5.md"
@@ -13140,7 +13140,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.3,
-      "overallRank": 140,
+      "overallRank": 142,
       "scorePerOutputDollar": 36.083,
       "url": "https://benchlm.ai/models/minimax-m2-7",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m2-7.md"
@@ -13161,7 +13161,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 51.9,
-      "overallRank": 94,
+      "overallRank": 96,
       "scorePerOutputDollar": 43.25,
       "url": "https://benchlm.ai/models/minimax-m3",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m3.md"
@@ -13182,7 +13182,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 67.1,
-      "overallRank": 33,
+      "overallRank": 35,
       "scorePerOutputDollar": 111.833,
       "url": "https://benchlm.ai/models/minimax-m3-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m3-1-flash.md"
@@ -13223,9 +13223,9 @@
       "note": "MiniMax's pay-as-you-go pricing page lists MiniMax-M4 at $0.80 input, $3.10 output and $0.05 cached input (prompt caching read) per million tokens, read December 3, 2026. No launch post was published yet.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 70,
-      "overallRank": 26,
-      "scorePerOutputDollar": 22.581,
+      "displayScore": 69.8,
+      "overallRank": 27,
+      "scorePerOutputDollar": 22.516,
       "url": "https://benchlm.ai/models/minimax-m4",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m4.md"
     },
@@ -13413,7 +13413,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 32.1,
-      "overallRank": 207,
+      "overallRank": 209,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mistral-large-2",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-large-2.md"
@@ -13434,7 +13434,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 32.4,
-      "overallRank": 206,
+      "overallRank": 208,
       "scorePerOutputDollar": 21.6,
       "url": "https://benchlm.ai/models/mistral-large-3",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-large-3.md"
@@ -13455,7 +13455,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 55.9,
-      "overallRank": 77,
+      "overallRank": 78,
       "scorePerOutputDollar": 26.619,
       "url": "https://benchlm.ai/models/mistral-large-4",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-large-4.md"
@@ -13476,7 +13476,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 34.7,
-      "overallRank": 193,
+      "overallRank": 195,
       "scorePerOutputDollar": 17.35,
       "url": "https://benchlm.ai/models/mistral-medium-3",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-medium-3.md"
@@ -13496,9 +13496,9 @@
       "note": "Mistral's April 29, 2026 launch post lists Mistral Medium 3.5 API pricing at $1.50 input / $7.50 output per million tokens and describes the 128B dense model as open weights under a modified MIT license.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 43.6,
-      "overallRank": 138,
-      "scorePerOutputDollar": 5.813,
+      "displayScore": 43.3,
+      "overallRank": 141,
+      "scorePerOutputDollar": 5.773,
       "url": "https://benchlm.ai/models/mistral-medium-3-5-128b",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-medium-3-5-128b.md"
     },
@@ -13562,8 +13562,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-mistral-7b-instruct-ragtruth-generator",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-mistral-7b-instruct-ragtruth-generator.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "mxbai-rerank-base-v2",
@@ -13602,7 +13602,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 41.1,
-      "overallRank": 167,
+      "overallRank": 169,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mixtral-8x22b-instruct-v0-1",
       "markdownUrl": "https://benchlm.ai/md/models/mixtral-8x22b-instruct-v0-1.md"
@@ -13646,8 +13646,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-circa-mnli",
-      "markdownUrl": "https://benchlm.ai/md/models/native-circa-mnli.md"
+      "url": "https://benchlm.ai/benchmarks/circa",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/circa.md"
     },
     {
       "canonicalModelKey": "moonshine-tiny",
@@ -13748,9 +13748,9 @@
       "note": "Meta lists muse-ember-1.0 at $0.10 input, $0.004 cached input and $0.50 output per million tokens for prompts up to 200K tokens, and $0.30 input, $0.012 cached input and $1.50 output above 200K, with a 1M-token context window. Available on Meta Model API and Muse Code from November 9, 2026.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 60,
-      "overallRank": 61,
-      "scorePerOutputDollar": 120,
+      "displayScore": 59.9,
+      "overallRank": 62,
+      "scorePerOutputDollar": 119.8,
       "url": "https://benchlm.ai/models/muse-ember",
       "markdownUrl": "https://benchlm.ai/md/models/muse-ember.md"
     },
@@ -13769,9 +13769,9 @@
       "note": "Meta lists muse-ember-1.1 at $0.07 input, $0.002 cached input and $0.35 output per million tokens, the same at every prompt length, with a 1M-token context window and up to 512K output tokens. Meta serves it free through December 15, 2026; BenchLM stores the list price that applies after that. Available on Meta Model API and Muse Code from December 8, 2026.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 66.4,
-      "overallRank": 38,
-      "scorePerOutputDollar": 189.714,
+      "displayScore": 68.2,
+      "overallRank": 32,
+      "scorePerOutputDollar": 194.857,
       "url": "https://benchlm.ai/models/muse-ember-1-1",
       "markdownUrl": "https://benchlm.ai/md/models/muse-ember-1-1.md"
     },
@@ -13791,7 +13791,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 45.2,
-      "overallRank": 123,
+      "overallRank": 125,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/muse-glimmer-30b",
       "markdownUrl": "https://benchlm.ai/md/models/muse-glimmer-30b.md"
@@ -13812,7 +13812,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 59.6,
-      "overallRank": 67,
+      "overallRank": 68,
       "scorePerOutputDollar": 14.024,
       "url": "https://benchlm.ai/models/muse-spark-1-2",
       "markdownUrl": "https://benchlm.ai/md/models/muse-spark-1-2.md"
@@ -13853,8 +13853,8 @@
       "note": "Meta publishes downloadable Muse Model License weights and names hosted API partners (Baseten, Fireworks AI, Groq, Modal, Nebius, OpenRouter, Together AI). Neither the launch post nor the model card publishes a per-token price, and the Hugging Face page lists no deployed inference provider at the time of review. Partner prices are not copied here.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 54.6,
-      "overallRank": 81,
+      "displayScore": 54.7,
+      "overallRank": 83,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/muse-spark-open",
       "markdownUrl": "https://benchlm.ai/md/models/muse-spark-open.md"
@@ -13895,9 +13895,9 @@
       "note": "Meta lists muse-wonder-1.0 at $4 input, $0.20 cached input, and $20 output per million tokens, with a 1M-token context window. Available on Meta Model API and Muse Code.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 71.3,
-      "overallRank": 21,
-      "scorePerOutputDollar": 3.565,
+      "displayScore": 71.4,
+      "overallRank": 22,
+      "scorePerOutputDollar": 3.57,
       "url": "https://benchlm.ai/models/muse-wonder",
       "markdownUrl": "https://benchlm.ai/md/models/muse-wonder.md"
     },
@@ -13916,8 +13916,8 @@
       "note": "Muse Wonder Full is included in Muse Code Power Usage ($50/month) and Maximum Usage ($200/month) plans. Meta publishes no separate API input, cached-input, or output token rate for this model.",
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 77.2,
-      "overallRank": 15,
+      "displayScore": 77.3,
+      "overallRank": 16,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/muse-wonder-full",
       "markdownUrl": "https://benchlm.ai/md/models/muse-wonder-full.md"
@@ -14001,7 +14001,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 32.9,
-      "overallRank": 204,
+      "overallRank": 206,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-nano-omni-30b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-nano-omni-30b-a3b.md"
@@ -14022,7 +14022,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 32.4,
-      "overallRank": 205,
+      "overallRank": 207,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-super-100b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-super-100b.md"
@@ -14043,7 +14043,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 25.8,
-      "overallRank": 219,
+      "overallRank": 221,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-super-120b-a12b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-super-120b-a12b.md"
@@ -14064,7 +14064,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 48.2,
-      "overallRank": 109,
+      "overallRank": 111,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-ultra",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-ultra.md"
@@ -14106,7 +14106,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 43.2,
-      "overallRank": 141,
+      "overallRank": 143,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-5-bolt-74b-a9b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-bolt-74b-a9b.md"
@@ -14190,7 +14190,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 25.9,
-      "overallRank": 218,
+      "overallRank": 220,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-5-lightning-30b-a3b-nvfp4",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-lightning-30b-a3b-nvfp4.md"
@@ -14232,7 +14232,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 46.5,
-      "overallRank": 115,
+      "overallRank": 117,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/nemotron-3-5-super-vl-120b-a12b",
       "markdownUrl": "https://benchlm.ai/md/models/nemotron-3-5-super-vl-120b-a12b.md"
@@ -14549,8 +14549,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-nsm-w-lpa-guided-ml-rl",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-nsm-w-lpa-guided-ml-rl.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-nsm-w-rl-binary-reward",
@@ -14570,8 +14570,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-nsm-w-rl-binary-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-nsm-w-rl-binary-reward.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "o1",
@@ -14589,7 +14589,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.9,
-      "overallRank": 134,
+      "overallRank": 136,
       "scorePerOutputDollar": 0.732,
       "url": "https://benchlm.ai/models/o1",
       "markdownUrl": "https://benchlm.ai/md/models/o1.md"
@@ -14631,7 +14631,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.6,
-      "overallRank": 151,
+      "overallRank": 153,
       "scorePerOutputDollar": 0.727,
       "url": "https://benchlm.ai/models/o1-preview",
       "markdownUrl": "https://benchlm.ai/md/models/o1-preview.md"
@@ -14673,7 +14673,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 55.8,
-      "overallRank": 78,
+      "overallRank": 79,
       "scorePerOutputDollar": 6.975,
       "url": "https://benchlm.ai/models/o3",
       "markdownUrl": "https://benchlm.ai/md/models/o3.md"
@@ -14694,7 +14694,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 43.7,
-      "overallRank": 135,
+      "overallRank": 137,
       "scorePerOutputDollar": 9.932,
       "url": "https://benchlm.ai/models/o3-mini",
       "markdownUrl": "https://benchlm.ai/md/models/o3-mini.md"
@@ -14715,7 +14715,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 50.3,
-      "overallRank": 97,
+      "overallRank": 99,
       "scorePerOutputDollar": 0.629,
       "url": "https://benchlm.ai/models/o3-pro",
       "markdownUrl": "https://benchlm.ai/md/models/o3-pro.md"
@@ -15116,8 +15116,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-oracle-nli-bert-base-binary-subset",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-oracle-nli-bert-base-binary-subset.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-oracle-nli-bert-large-binary-subset",
@@ -15137,8 +15137,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-oracle-nli-bert-large-binary-subset",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-oracle-nli-bert-large-binary-subset.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "orcacyber-nano-1-0",
@@ -15261,7 +15261,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 48.3,
-      "overallRank": 107,
+      "overallRank": 109,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ornith-1-5-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/ornith-1-5-35b-a3b.md"
@@ -15282,7 +15282,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 63,
-      "overallRank": 49,
+      "overallRank": 50,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ornith-1-5-397b",
       "markdownUrl": "https://benchlm.ai/md/models/ornith-1-5-397b.md"
@@ -15303,7 +15303,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 35.5,
-      "overallRank": 189,
+      "overallRank": 191,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ornith-1-5-9b",
       "markdownUrl": "https://benchlm.ai/md/models/ornith-1-5-9b.md"
@@ -15347,8 +15347,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-pandalm-7b-v1",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-pandalm-7b-v1.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "parakeet-ctc-1-1b",
@@ -15617,8 +15617,8 @@
       "note": "Self-hosted cost varies",
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 42.3,
-      "overallRank": 161,
+      "displayScore": 42.2,
+      "overallRank": 163,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/phi-4",
       "markdownUrl": "https://benchlm.ai/md/models/phi-4.md"
@@ -15809,8 +15809,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-prometheus2-7b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-prometheus2-7b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-prometheus2-8x7b",
@@ -15830,8 +15830,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-prometheus2-8x7b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-prometheus2-8x7b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-prometheus2-bgb-8x7b",
@@ -15851,8 +15851,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-prometheus2-bgb-8x7b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-prometheus2-bgb-8x7b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-ragtruth-prompt-gpt-3-5-turbo-detector",
@@ -15872,8 +15872,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-prompt-gpt-3-5-turbo-detector",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-prompt-gpt-3-5-turbo-detector.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "native-ragtruth-prompt-gpt-4-turbo-detector",
@@ -15893,8 +15893,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-prompt-gpt-4-turbo-detector",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-prompt-gpt-4-turbo-detector.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "quasar-438b",
@@ -15977,8 +15977,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-qwen-2-5-nemotron-32b-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-qwen-2-5-nemotron-32b-reward.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-qwen-3-nemotron-32b-reward",
@@ -15998,8 +15998,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-qwen-3-nemotron-32b-reward",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-qwen-3-nemotron-32b-reward.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "qwen-agentworld-35b-a3b",
@@ -16206,7 +16206,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 36,
-      "overallRank": 184,
+      "overallRank": 186,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-235b-2507",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-235b-2507.md"
@@ -16292,8 +16292,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-qwen3-nemotron-32b-genrm-principle",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-qwen3-nemotron-32b-genrm-principle.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "qwen3-omni-30b-a3b-instruct",
@@ -16373,9 +16373,9 @@
       "note": "Alibaba Cloud Model Studio's pricing page lists qwen3.5-397b-a17b at $0.60 input / $3.60 output per million tokens in International deployment mode for prompts up to 256K tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 46.3,
-      "overallRank": 116,
-      "scorePerOutputDollar": 12.861,
+      "displayScore": 46.4,
+      "overallRank": 118,
+      "scorePerOutputDollar": 12.889,
       "url": "https://benchlm.ai/models/qwen3-5-397b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-397b.md"
     },
@@ -16395,7 +16395,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 37.4,
-      "overallRank": 178,
+      "overallRank": 180,
       "scorePerOutputDollar": 93.5,
       "url": "https://benchlm.ai/models/qwen3-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-flash.md"
@@ -16416,7 +16416,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.9,
-      "overallRank": 143,
+      "overallRank": 145,
       "scorePerOutputDollar": 17.875,
       "url": "https://benchlm.ai/models/qwen3-5-plus",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-plus.md"
@@ -16458,7 +16458,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 43.4,
-      "overallRank": 139,
+      "overallRank": 140,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-5-122b-a10b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-122b-a10b.md"
@@ -16479,7 +16479,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 41.4,
-      "overallRank": 152,
+      "overallRank": 154,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-5-27b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-27b.md"
@@ -16500,7 +16500,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 35.8,
-      "overallRank": 186,
+      "overallRank": 188,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-5-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-35b-a3b.md"
@@ -16563,7 +16563,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 100,
+      "overallRank": 101,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-6-plus",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-6-plus.md"
@@ -16584,7 +16584,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 43.2,
-      "overallRank": 142,
+      "overallRank": 144,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-6-27b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-6-27b.md"
@@ -16605,7 +16605,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 41,
-      "overallRank": 154,
+      "overallRank": 156,
       "scorePerOutputDollar": 315.385,
       "url": "https://benchlm.ai/models/qwen3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-7-flash.md"
@@ -16626,7 +16626,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 58.4,
-      "overallRank": 72,
+      "overallRank": 73,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-7-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-7-max.md"
@@ -16689,7 +16689,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 53.6,
-      "overallRank": 89,
+      "overallRank": 91,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-27b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-27b.md"
@@ -16731,7 +16731,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 59.7,
-      "overallRank": 64,
+      "overallRank": 65,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-flash-next",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-flash-next.md"
@@ -16752,7 +16752,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 59,
-      "overallRank": 70,
+      "overallRank": 71,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-omni-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-omni-flash.md"
@@ -16815,7 +16815,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.4,
-      "overallRank": 23,
+      "overallRank": 24,
       "scorePerOutputDollar": 15.644,
       "url": "https://benchlm.ai/models/qwen4-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen4-max.md"
@@ -16836,7 +16836,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 57.7,
-      "overallRank": 74,
+      "overallRank": 75,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen4-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen4-35b-a3b.md"
@@ -16859,8 +16859,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-financialphrasebank-r-lps",
-      "markdownUrl": "https://benchlm.ai/md/models/native-financialphrasebank-r-lps.md"
+      "url": "https://benchlm.ai/benchmarks/financialphrasebank",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/financialphrasebank.md"
     },
     {
       "canonicalModelKey": "raw-phi-4-mini",
@@ -17151,7 +17151,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 54.9,
-      "overallRank": 80,
+      "overallRank": 82,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/sage-a1-5",
       "markdownUrl": "https://benchlm.ai/md/models/sage-a1-5.md"
@@ -17381,9 +17381,9 @@
       "note": "Sarvam prices sarvam-105b in Indian rupees only: ₹10 input, ₹0.25 cached input and ₹25 output per million tokens, the same on every plan, excluding GST (docs.sarvam.ai/api/getting-started/pricing.md, read December 13, 2026). These are introductory rates through December 31, 2026. BenchLM converts them at ₹94 per US dollar, so the USD figures move with the exchange rate; the rupee rates are the source. Reasoning tokens bill as output tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 26.2,
-      "overallRank": 217,
-      "scorePerOutputDollar": 98.496,
+      "displayScore": 26.3,
+      "overallRank": 219,
+      "scorePerOutputDollar": 98.872,
       "url": "https://benchlm.ai/models/sarvam-105b",
       "markdownUrl": "https://benchlm.ai/md/models/sarvam-105b.md"
     },
@@ -17403,7 +17403,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 27,
-      "overallRank": 216,
+      "overallRank": 218,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/sarvam-30b",
       "markdownUrl": "https://benchlm.ai/md/models/sarvam-30b.md"
@@ -17720,8 +17720,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-ragtruth-selfcheckgpt-gpt-3-5-turbo-detector",
-      "markdownUrl": "https://benchlm.ai/md/models/native-ragtruth-selfcheckgpt-gpt-3-5-turbo-detector.md"
+      "url": "https://benchlm.ai/benchmarks/ragtruth",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/ragtruth.md"
     },
     {
       "canonicalModelKey": "decision-index-0-3-semif",
@@ -17930,8 +17930,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-skywork-critic-llama-3-1-70b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-skywork-critic-llama-3-1-70b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-skywork-critic-llama-3-1-8b",
@@ -17951,8 +17951,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-skywork-critic-llama-3-1-8b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-skywork-critic-llama-3-1-8b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-skywork-reward-gemma-2-27b",
@@ -17972,8 +17972,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-skywork-reward-gemma-2-27b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-skywork-reward-gemma-2-27b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-skywork-reward-llama-3-1-8b",
@@ -17993,8 +17993,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-skywork-reward-llama-3-1-8b",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-skywork-reward-llama-3-1-8b.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "slam-omni",
@@ -18075,7 +18075,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.6,
-      "overallRank": 145,
+      "overallRank": 147,
       "scorePerOutputDollar": 71,
       "url": "https://benchlm.ai/models/solar-pro-3",
       "markdownUrl": "https://benchlm.ai/md/models/solar-pro-3.md"
@@ -18182,8 +18182,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-span-nli-bert-base-binary-subset",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-span-nli-bert-base-binary-subset.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-span-nli-bert-large-binary-subset",
@@ -18203,8 +18203,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-span-nli-bert-large-binary-subset",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-span-nli-bert-large-binary-subset.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-span-tf-idf-cosine",
@@ -18224,8 +18224,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-span-tf-idf-cosine",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-span-tf-idf-cosine.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-span-tf-idf-svm",
@@ -18245,8 +18245,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-span-tf-idf-svm",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-span-tf-idf-svm.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "spark-s1-4b-v6",
@@ -18285,7 +18285,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 39.8,
-      "overallRank": 163,
+      "overallRank": 165,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/spark-x2-6-4b",
       "markdownUrl": "https://benchlm.ai/md/models/spark-x2-6-4b.md"
@@ -18329,8 +18329,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-squad-bert-base",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-squad-bert-base.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-squad-bert-large",
@@ -18350,8 +18350,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-squad-bert-large",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-squad-bert-large.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "standardone-8b",
@@ -18390,7 +18390,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.6,
-      "overallRank": 128,
+      "overallRank": 130,
       "scorePerOutputDollar": 148.667,
       "url": "https://benchlm.ai/models/step-3-5-flash",
       "markdownUrl": "https://benchlm.ai/md/models/step-3-5-flash.md"
@@ -18411,7 +18411,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.9,
-      "overallRank": 126,
+      "overallRank": 128,
       "scorePerOutputDollar": 39.043,
       "url": "https://benchlm.ai/models/step-3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/step-3-7-flash.md"
@@ -18432,7 +18432,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 72.4,
-      "overallRank": 20,
+      "overallRank": 21,
       "scorePerOutputDollar": 26.815,
       "url": "https://benchlm.ai/models/step-5",
       "markdownUrl": "https://benchlm.ai/md/models/step-5.md"
@@ -18452,9 +18452,9 @@
       "note": "StepFun lists `step-5-preview` at $1.00 per million cache-miss input tokens, $0.10 per million cache-hit input tokens, and $2.70 per million output tokens. Output tokens include both the reasoning process and final answer. StepFun now publishes self-hostable FP8 and BF16 weights under StepFun Model License 1.0. These prices describe the hosted API; running the weights requires hardware.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 62.7,
+      "displayScore": 62.8,
       "overallRank": 51,
-      "scorePerOutputDollar": 23.222,
+      "scorePerOutputDollar": 23.259,
       "url": "https://benchlm.ai/models/step-5-preview",
       "markdownUrl": "https://benchlm.ai/md/models/step-5-preview.md"
     },
@@ -18623,8 +18623,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-financialphrasebank-svm-mpqa",
-      "markdownUrl": "https://benchlm.ai/md/models/native-financialphrasebank-svm-mpqa.md"
+      "url": "https://benchlm.ai/benchmarks/financialphrasebank",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/financialphrasebank.md"
     },
     {
       "canonicalModelKey": "swanone",
@@ -18707,8 +18707,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-symbol-bert-base",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-symbol-bert-base.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "native-contractnli-symbol-bert-large",
@@ -18728,8 +18728,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-contractnli-symbol-bert-large",
-      "markdownUrl": "https://benchlm.ai/md/models/native-contractnli-symbol-bert-large.md"
+      "url": "https://benchlm.ai/benchmarks/contractnli",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/contractnli.md"
     },
     {
       "canonicalModelKey": "system-one-sg",
@@ -18812,8 +18812,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-table-bert-maintainer",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-table-bert-maintainer.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-table-bert-horizontal-f-t-concatenate",
@@ -18833,8 +18833,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-table-bert-horizontal-f-t-concatenate",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-table-bert-horizontal-f-t-concatenate.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-table-bert-horizontal-f-t-template",
@@ -18854,8 +18854,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-table-bert-horizontal-f-t-template",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-table-bert-horizontal-f-t-template.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-table-bert-horizontal-t-f-template",
@@ -18875,8 +18875,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-table-bert-horizontal-t-f-template",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-table-bert-horizontal-t-f-template.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-table-bert-vertical-f-t-template",
@@ -18896,8 +18896,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-table-bert-vertical-f-t-template",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-table-bert-vertical-f-t-template.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "native-tabfact-table-bert-vertical-t-f-template",
@@ -18917,8 +18917,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-tabfact-table-bert-vertical-t-f-template",
-      "markdownUrl": "https://benchlm.ai/md/models/native-tabfact-table-bert-vertical-t-f-template.md"
+      "url": "https://benchlm.ai/benchmarks/tabfact",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/tabfact.md"
     },
     {
       "canonicalModelKey": "ternary-bonsai-1-7b",
@@ -18957,7 +18957,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 45.7,
-      "overallRank": 119,
+      "overallRank": 121,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ternary-bonsai-2-27b",
       "markdownUrl": "https://benchlm.ai/md/models/ternary-bonsai-2-27b.md"
@@ -19167,7 +19167,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 36.9,
-      "overallRank": 180,
+      "overallRank": 182,
       "scorePerOutputDollar": 41,
       "url": "https://benchlm.ai/models/trinity-large-thinking",
       "markdownUrl": "https://benchlm.ai/md/models/trinity-large-thinking.md"
@@ -19421,8 +19421,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-vanilla-gpt-4o-2024-05-13",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-vanilla-gpt-4o-2024-05-13.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "native-judgebench-vanilla-mistral-7b-v0-1-instruct",
@@ -19442,8 +19442,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-vanilla-mistral-7b-v0-1-instruct",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-vanilla-mistral-7b-v0-1-instruct.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "decision-index-0-3-verdict",
@@ -19505,8 +19505,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-judgebench-vertexai-evaluation-gemini-1-5-pro-001",
-      "markdownUrl": "https://benchlm.ai/md/models/native-judgebench-vertexai-evaluation-gemini-1-5-pro-001.md"
+      "url": "https://benchlm.ai/benchmarks/judgebench",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/judgebench.md"
     },
     {
       "canonicalModelKey": "vibevoice-asr-streaming-1-5b",
@@ -19904,8 +19904,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-financialphrasebank-w-loughran",
-      "markdownUrl": "https://benchlm.ai/md/models/native-financialphrasebank-w-loughran.md"
+      "url": "https://benchlm.ai/benchmarks/financialphrasebank",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/financialphrasebank.md"
     },
     {
       "canonicalModelKey": "native-financialphrasebank-w-mpqa",
@@ -19925,8 +19925,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-financialphrasebank-w-mpqa",
-      "markdownUrl": "https://benchlm.ai/md/models/native-financialphrasebank-w-mpqa.md"
+      "url": "https://benchlm.ai/benchmarks/financialphrasebank",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/financialphrasebank.md"
     },
     {
       "canonicalModelKey": "whisper-large-v3-turbo",
@@ -20030,8 +20030,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-xlm-r-large-550m-english-fine-tuning",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-xlm-r-large-550m-english-fine-tuning.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-xlm-r-large-550m-translate-train-all",
@@ -20051,8 +20051,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-xlm-r-large-550m-translate-train-all",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-xlm-r-large-550m-translate-train-all.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-xlm-v-large-1-2b-english-fine-tuning",
@@ -20072,8 +20072,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-xlm-v-large-1-2b-english-fine-tuning",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-xlm-v-large-1-2b-english-fine-tuning.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "native-belebele-xlm-v-large-1-2b-translate-train-all",
@@ -20093,8 +20093,8 @@
       "displayScore": null,
       "overallRank": null,
       "scorePerOutputDollar": null,
-      "url": "https://benchlm.ai/models/native-belebele-xlm-v-large-1-2b-translate-train-all",
-      "markdownUrl": "https://benchlm.ai/md/models/native-belebele-xlm-v-large-1-2b-translate-train-all.md"
+      "url": "https://benchlm.ai/benchmarks/belebele",
+      "markdownUrl": "https://benchlm.ai/md/benchmarks/belebele.md"
     },
     {
       "canonicalModelKey": "decision-index-0-3-xor-1-2",
@@ -20196,7 +20196,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 24.8,
-      "overallRank": 220,
+      "overallRank": 222,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/zaya1-8b",
       "markdownUrl": "https://benchlm.ai/md/models/zaya1-8b.md"
@@ -20286,5 +20286,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:465f1d063ff103c992eb6ee80ed69e167fade85106fcc39d014d82de0b021080"
+  "dataVersion": "sha256:f2911089d3486634ac1e93fe271864c1dc528a17bd833fdce26790b4824f9e76"
 }
