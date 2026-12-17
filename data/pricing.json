@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-16T08:58:46.554Z",
+  "generatedAt": "2026-12-16T17:12:10.220Z",
   "sourceLastUpdated": "December 14, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -918,7 +918,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 42.5,
-      "overallRank": 149,
+      "overallRank": 148,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/reflection-beam",
       "markdownUrl": "https://benchlm.ai/md/models/reflection-beam.md"
@@ -4908,7 +4908,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 42.5,
-      "overallRank": 148,
+      "overallRank": 149,
       "scorePerOutputDollar": 28.333,
       "url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-1-flash-lite.md"
@@ -13748,9 +13748,9 @@
       "note": "Meta lists muse-ember-1.0 at $0.10 input, $0.004 cached input and $0.50 output per million tokens for prompts up to 200K tokens, and $0.30 input, $0.012 cached input and $1.50 output above 200K, with a 1M-token context window. Available on Meta Model API and Muse Code from November 9, 2026.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 59.9,
+      "displayScore": 60,
       "overallRank": 62,
-      "scorePerOutputDollar": 119.8,
+      "scorePerOutputDollar": 120,
       "url": "https://benchlm.ai/models/muse-ember",
       "markdownUrl": "https://benchlm.ai/md/models/muse-ember.md"
     },
@@ -13769,9 +13769,9 @@
       "note": "Meta lists muse-ember-1.1 at $0.07 input, $0.002 cached input and $0.35 output per million tokens, the same at every prompt length, with a 1M-token context window and up to 512K output tokens. Meta serves it free through December 15, 2026; BenchLM stores the list price that applies after that. Available on Meta Model API and Muse Code from December 8, 2026.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 68.2,
+      "displayScore": 68.3,
       "overallRank": 32,
-      "scorePerOutputDollar": 194.857,
+      "scorePerOutputDollar": 195.143,
       "url": "https://benchlm.ai/models/muse-ember-1-1",
       "markdownUrl": "https://benchlm.ai/md/models/muse-ember-1-1.md"
     },
@@ -16373,9 +16373,9 @@
       "note": "Alibaba Cloud Model Studio's pricing page lists qwen3.5-397b-a17b at $0.60 input / $3.60 output per million tokens in International deployment mode for prompts up to 256K tokens.",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 46.4,
+      "displayScore": 46.3,
       "overallRank": 118,
-      "scorePerOutputDollar": 12.889,
+      "scorePerOutputDollar": 12.861,
       "url": "https://benchlm.ai/models/qwen3-5-397b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-397b.md"
     },
@@ -20286,5 +20286,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:f2911089d3486634ac1e93fe271864c1dc528a17bd833fdce26790b4824f9e76"
+  "dataVersion": "sha256:74f5ddec8d5075175591655e11fd7ef8174e88502457455f1b179e65e369b907"
 }

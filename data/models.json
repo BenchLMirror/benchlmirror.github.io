@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-16T08:58:46.554Z",
+  "generatedAt": "2026-12-16T17:12:10.220Z",
   "sourceLastUpdated": "December 16, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
@@ -84,384 +84,384 @@
         "valsRoboBench": {
           "name": "Robo-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/robo_bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "emb": {
           "name": "EMB v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "embV11": {
           "name": "EMB v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "cyber": {
           "name": "CyberBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cyber",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMentalHealth": {
           "name": "Mental Health Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/mental-health",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsSweBenchMultimodal": {
           "name": "SWE-bench Multimodal (Vals)",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench-multimodal",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsIndex": {
           "name": "Vals Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsClaimBench": {
           "name": "ClaimBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/claimbench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsRollerCoasterTycoonBench": {
           "name": "RollerCoasterTycoonBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/rctbench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsFinanceIndex": {
           "name": "Vals Finance Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsLegalIndex": {
           "name": "Vals Legal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsInferenceProviderIndex": {
           "name": "Vals Inference Provider Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/inference_provider",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsRouterIndex": {
           "name": "Vals Router Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_router_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsScienceIndex": {
           "name": "Vals Science Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/science_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsRsiIndex": {
           "name": "Vals RSI Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/rsi_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsWebSearchIndex": {
           "name": "Web Search Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/web_search",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTimeHorizonKsp": {
           "name": "Time Horizon Index: KSP",
           "sourceUrl": "https://www.vals.ai/benchmarks/time_horizon_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsCuaBench": {
           "name": "CUA-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "voiceCodeBench": {
           "name": "VoiceCodeBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/voice-code-bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsBioMysteryBench": {
           "name": "BioMysteryBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/biomysterybench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "financeAgentV2": {
           "name": "Finance Agent v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "financeAgentV21": {
           "name": "Finance Agent v2.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsFinanceAgentV1": {
           "name": "Finance Agent v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_agent",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "vibeCodeBench": {
           "name": "Vibe Code Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "vibeCodeBenchV111": {
           "name": "Vibe Code Bench v1.1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "vibeCodeBenchV1": {
           "name": "Vibe Code Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "vibeCodeBench1To100": {
           "name": "Vibe Code Bench 1-100 v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "vibeCodeBench1To100V11": {
           "name": "Vibe Code Bench 1-100 v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsHarnessBenchmark": {
           "name": "Vals Harness Benchmark",
           "sourceUrl": "https://www.vals.ai/benchmarks/harness-benchmark",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsCuaBenchWork": {
           "name": "CUA-bench Work",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_work",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMedScribe": {
           "name": "MedScribe",
           "sourceUrl": "https://www.vals.ai/benchmarks/medscribe",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "taxEvalV2": {
           "name": "TaxEval v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_eval_v2",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTaxAgentBench": {
           "name": "Tax Agent Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "hlab": {
           "name": "Harvey's Legal Agent Benchmark v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "hlabV1": {
           "name": "Harvey's Legal Agent Benchmark v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab-v1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsSweBench": {
           "name": "Vals SWE-bench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsLiveCodeBench": {
           "name": "Vals LiveCodeBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTerminalBench21": {
           "name": "Vals Terminal-Bench 2.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTerminalBench4": {
           "name": "Vals Terminal-Bench 4.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTerminalBench41": {
           "name": "Vals Terminal-Bench 4.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTerminalBenchScience": {
           "name": "Vals Terminal-Bench Science mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsGpqaDiamond": {
           "name": "Vals GPQA Diamond mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/gpqa",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsCorpFinV2": {
           "name": "CorpFin v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/corp_fin_v2",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMultimodalIndex": {
           "name": "Vals Multimodal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_multimodal_index",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "codeMigration": {
           "name": "Code Migration v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "codeMigrationV11": {
           "name": "Code Migration v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsReverseEngBench": {
           "name": "SRE Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/srebench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "legalResearchBenchV2": {
           "name": "Legal Research Bench v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_research",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "legalResearchBench": {
           "name": "Legal Research Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_research_v1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsLegalBench": {
           "name": "LegalBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsCaseLawV2": {
           "name": "CaseLaw v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/case_law_v2",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsImmigrationBench": {
           "name": "Immigration Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/immigration",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMortgageTax": {
           "name": "MortgageTax",
           "sourceUrl": "https://www.vals.ai/benchmarks/mortgage_tax",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMedCode": {
           "name": "MedCode",
           "sourceUrl": "https://www.vals.ai/benchmarks/medcode",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMedQa": {
           "name": "MedQA",
           "sourceUrl": "https://www.vals.ai/benchmarks/medqa",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsProofBench": {
           "name": "ProofBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsAutoformHard": {
           "name": "Autoform-Hard",
           "sourceUrl": "https://www.vals.ai/benchmarks/autoform_hard",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "mysteryMechanism": {
           "name": "MysteryMechanism",
           "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsAime": {
           "name": "AIME",
           "sourceUrl": "https://www.vals.ai/benchmarks/aime",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMath500": {
           "name": "MATH 500",
           "sourceUrl": "https://www.vals.ai/benchmarks/math500",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMgsm": {
           "name": "MGSM",
           "sourceUrl": "https://www.vals.ai/benchmarks/mgsm",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMmluPro": {
           "name": "Vals MMLU-Pro mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsMmmu": {
           "name": "MMMU",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmmu",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "sage": {
           "name": "SAGE",
           "sourceUrl": "https://www.vals.ai/benchmarks/sage",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsIoi": {
           "name": "IOI",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsIoiV1": {
           "name": "IOI v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi-v1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsProgramBench": {
           "name": "Vals ProgramBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/programbench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "skillsBench": {
           "name": "SkillsBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/skillsbench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTerminalBench2": {
           "name": "Vals Terminal-Bench 2.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsTerminalBench1": {
           "name": "Vals Terminal-Bench 1.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "pokerAgent": {
           "name": "Agent Poker Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/poker_agent",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "publicBenefitsBench": {
           "name": "Public Benefits Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "publicBenefitsBenchV1": {
           "name": "Public Benefits Bench v1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench-v1",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsAccessToJustice": {
           "name": "Access to Justice",
           "sourceUrl": "https://www.vals.ai/benchmarks/a2j",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         },
         "valsFinancialCoachingBench": {
           "name": "Financial Coaching Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/financial-coaching-bench",
-          "capturedAt": "2026-12-16T05:56:22.505Z"
+          "capturedAt": "2026-12-16T16:45:41.228Z"
         }
       }
     }
   },
   "counts": {
-    "totalModels": 1201,
-    "canonicalModels": 993,
+    "totalModels": 1203,
+    "canonicalModels": 995,
     "rankingEligibleModels": 224
   },
   "items": [
@@ -540,7 +540,7 @@
           "agentic": 17,
           "coding": 21,
           "reasoning": 15,
-          "multimodalGrounded": 17,
+          "multimodalGrounded": 18,
           "knowledge": 20,
           "multilingual": 7,
           "instructionFollowing": 12,
@@ -692,7 +692,7 @@
         "external": {
           "jokeArena": 1495,
           "gameArenaGo": 1529,
-          "asciiArena": 1474,
+          "asciiArena": 1468,
           "pelicanArena": 1546,
           "frontierPhysics": 9.5,
           "nytConnections": 94.3,
@@ -995,14 +995,14 @@
           "humanitysFirstExam": 84,
           "agenticRlBench": 14,
           "gameArenaGo": 1713,
-          "asciiArena": 1685,
-          "landmarkArena": 1722,
+          "asciiArena": 1680,
+          "landmarkArena": 1732,
           "pelicanArena": 1742,
           "frontierPhysics": 23.2,
           "nytConnections": 98.4,
           "jokeArena": 1548,
           "chartArena": 1570,
-          "landingPageArena": 1648,
+          "landingPageArena": 1655,
           "code2Video": 1565,
           "failureSensorIq": 69.6,
           "dayjobHealthcare": 11.2,
@@ -1161,7 +1161,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 77.61,
+          "gertLabs": 77.69,
           "terminalBench41": 57.6,
           "terminalBench4": 55.8,
           "terminalBenchScience": 52.6,
@@ -1268,14 +1268,14 @@
           "scale-ai4sci": 3.7,
           "qualsBench": 1509,
           "gameArenaGo": 1570,
-          "asciiArena": 1442,
-          "landmarkArena": 1603,
+          "asciiArena": 1436,
+          "landmarkArena": 1602,
           "pelicanArena": 1652,
           "frontierPhysics": 11.3,
           "nytConnections": 90,
           "jokeArena": 1545,
           "chartArena": 1514,
-          "landingPageArena": 1551,
+          "landingPageArena": 1553,
           "code2Video": 1536,
           "stealthMark": 62,
           "babaIsBench": 100,
@@ -1679,7 +1679,7 @@
           "agentic": 44,
           "coding": 35,
           "reasoning": 36,
-          "multimodalGrounded": 32,
+          "multimodalGrounded": 31,
           "knowledge": 41,
           "instructionFollowing": 33,
           "math": 32
@@ -1791,12 +1791,12 @@
         },
         "external": {
           "factsMultimodal": 51.5,
-          "asciiArena": 1243,
-          "landmarkArena": 1461,
+          "asciiArena": 1237,
+          "landmarkArena": 1463,
           "pelicanArena": 1581,
           "nytConnections": 88.3,
           "jokeArena": 1452,
-          "landingPageArena": 1575,
+          "landingPageArena": 1572,
           "code2Video": 1533,
           "stealthMark": 56,
           "babaIsBench": 58,
@@ -1984,7 +1984,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 68.72,
+          "gertLabs": 68.73,
           "terminalBench41": 63.9,
           "terminalBench4": 70.6,
           "gdpvalAa": 1844,
@@ -2098,7 +2098,7 @@
           "humanitysFirstExam": 65.6,
           "frontierPhysics": 27.4,
           "gameArenaGo": 1410,
-          "asciiArena": 1504,
+          "asciiArena": 1499,
           "pelicanArena": 1713,
           "nytConnections": 80.5,
           "jokeArena": 1542,
@@ -2539,7 +2539,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 62.56,
+          "gertLabs": 62.57,
           "terminalBench41": 23,
           "finch": 77.3,
           "b3AgentSecurity": 88,
@@ -2638,14 +2638,14 @@
         },
         "math": {},
         "external": {
-          "landmarkArena": 1337,
+          "landmarkArena": 1335,
           "qualsBench": 1321,
           "jokeArena": 1537,
-          "asciiArena": 1269,
+          "asciiArena": 1264,
           "pelicanArena": 1486,
           "frontierPhysics": 2.4,
           "nytConnections": 93.6,
-          "landingPageArena": 1598,
+          "landingPageArena": 1604,
           "code2Video": 1481,
           "stealthMark": 47.7,
           "babaIsBench": 96,
@@ -2815,7 +2815,7 @@
           "agentic": 46,
           "coding": 30,
           "reasoning": 44,
-          "multimodalGrounded": 34,
+          "multimodalGrounded": 33,
           "knowledge": 44,
           "multilingual": 17,
           "instructionFollowing": 35,
@@ -3035,7 +3035,7 @@
           "hleWithTools": 53.5,
           "tau2Bench": 94.7,
           "gdpvalAaNormalized": 31.4,
-          "gertLabs": 44.26,
+          "gertLabs": 44.25,
           "researchClawBench": 18.7,
           "valsTerminalBench21": 61,
           "aaAgenticIndex": 23.9,
@@ -3623,11 +3623,11 @@
         },
         "external": {
           "gameArenaGo": 1104,
-          "landmarkArena": 1134,
+          "landmarkArena": 1128,
           "pelicanArena": 1274,
           "jokeArena": 1497,
           "nytConnections": 75.1,
-          "landingPageArena": 1425,
+          "landingPageArena": 1419,
           "dayjobHealthcare": 0,
           "dayjob": 1.7,
           "babaIsBench": 67,
@@ -3962,7 +3962,7 @@
           "agentic": 39,
           "coding": 31,
           "reasoning": 37,
-          "multimodalGrounded": 31,
+          "multimodalGrounded": 32,
           "knowledge": 38,
           "multilingual": 16,
           "instructionFollowing": 32,
@@ -3988,7 +3988,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.11,
+          "gertLabs": 57.07,
           "terminalBench41": 21.5,
           "frontierBench": 20.81,
           "terminalBench21": 87.4,
@@ -4066,12 +4066,12 @@
         },
         "external": {
           "gameArenaGo": 512,
-          "asciiArena": 1259,
+          "asciiArena": 1254,
           "pelicanArena": 1351,
           "factsMultimodal": 39.9,
           "frontierPhysics": 3.6,
           "nytConnections": 78.4,
-          "jokeArena": 1481,
+          "jokeArena": 1477,
           "dayjobHealthcare": 2,
           "dayjob": 2.8,
           "stealthMark": 46.5,
@@ -4456,7 +4456,7 @@
           "agentic": 83,
           "coding": 88,
           "reasoning": 62,
-          "multimodalGrounded": 73,
+          "multimodalGrounded": 71,
           "knowledge": 53,
           "multilingual": 37,
           "instructionFollowing": 73,
@@ -5200,7 +5200,7 @@
           "gameArenaGo": 993,
           "benchflowSkillsBench": 67.3,
           "nytConnections": 96.2,
-          "jokeArena": 1479,
+          "jokeArena": 1480,
           "code2Video": 1571,
           "dayjobHealthcare": 0,
           "dayjob": 1.4,
@@ -5473,7 +5473,7 @@
         "external": {
           "jokeArena": 1552,
           "gameArenaGo": 1142,
-          "asciiArena": 1552,
+          "asciiArena": 1547,
           "benchflowSkillsBench": 60.8,
           "nytConnections": 97.4,
           "code2Video": 1454,
@@ -5655,7 +5655,7 @@
           "agentic": 91,
           "coding": 82,
           "reasoning": 73,
-          "multimodalGrounded": 56,
+          "multimodalGrounded": 55,
           "knowledge": 77,
           "multilingual": 30,
           "instructionFollowing": 78,
@@ -6314,7 +6314,7 @@
           "agentic": 56,
           "coding": 69,
           "reasoning": 32,
-          "multimodalGrounded": 55,
+          "multimodalGrounded": 56,
           "knowledge": 47,
           "multilingual": 31,
           "instructionFollowing": 48,
@@ -6874,7 +6874,7 @@
           "agentic": 85,
           "coding": 59,
           "reasoning": 69,
-          "multimodalGrounded": 69,
+          "multimodalGrounded": 68,
           "knowledge": 19,
           "multilingual": 21,
           "instructionFollowing": 51,
@@ -7113,7 +7113,7 @@
           "agentic": 88,
           "coding": 76,
           "reasoning": 79,
-          "multimodalGrounded": 84,
+          "multimodalGrounded": 83,
           "knowledge": 71,
           "multilingual": 32,
           "instructionFollowing": 62,
@@ -7715,7 +7715,7 @@
         },
         "external": {
           "gameArenaGo": 512,
-          "jokeArena": 1484,
+          "jokeArena": 1483,
           "benchflowSkillsBench": 61.2,
           "clocktowerBench": 1241,
           "chessPuzzles": 41,
@@ -7828,7 +7828,7 @@
       "evidenceStatus": "supported",
       "scoreInterval90": {
         "lower": 56.93,
-        "upper": 65.09
+        "upper": 65.11
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -7983,7 +7983,7 @@
         },
         "external": {
           "gameArenaGo": 447,
-          "asciiArena": 1229,
+          "asciiArena": 1223,
           "pelicanArena": 1407,
           "factsMultimodal": 37.4,
           "frontierPhysics": 3.6,
@@ -8163,7 +8163,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 29.74,
+          "gertLabs": 29.73,
           "terminalBench41": 7.6,
           "terminalBench21": 66,
           "browseComp": 83.52,
@@ -8591,7 +8591,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.81,
+          "gertLabs": 48.82,
           "frontierBench": 4.59,
           "terminalBench21": 81,
           "mcpAtlas": 76.8,
@@ -8882,7 +8882,7 @@
           "charxiv": 81.5,
           "vStar": 96.9,
           "aaMmmuPro": 78,
-          "designArenaWebsite": 1283
+          "designArenaWebsite": 1284
         },
         "knowledge": {
           "gpqa": 90.4,
@@ -9692,7 +9692,7 @@
           "agentic": 31,
           "coding": 37,
           "reasoning": 40,
-          "multimodalGrounded": 38,
+          "multimodalGrounded": 37,
           "knowledge": 85,
           "multilingual": 35,
           "instructionFollowing": 38,
@@ -9764,7 +9764,7 @@
           "perceptionBenchTools": 78.6,
           "parseBenchLlamaIndex": 56.06,
           "chartography": 46.4,
-          "designArenaWebsite": 1304
+          "designArenaWebsite": 1303
         },
         "knowledge": {
           "hleNoTools": 45.9,
@@ -9788,7 +9788,7 @@
           "flutterBench": 28.6,
           "humanitysFirstExam": 42.5,
           "gameArenaGo": 1069,
-          "asciiArena": 1326,
+          "asciiArena": 1321,
           "pelicanArena": 1332,
           "frontierPhysics": 4.2,
           "nytConnections": 65.7,
@@ -10119,7 +10119,7 @@
           "agentic": 95,
           "coding": 87,
           "reasoning": 87,
-          "multimodalGrounded": 72,
+          "multimodalGrounded": 73,
           "knowledge": 95,
           "instructionFollowing": 89,
           "math": 73
@@ -11577,7 +11577,7 @@
       "reasoningType": "Non-Reasoning",
       "contextWindow": "128K",
       "contextWindowTokens": 128000,
-      "displayScore": 46.4,
+      "displayScore": 46.3,
       "provisionalDisplayScore": 60,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -11997,7 +11997,7 @@
           "agentic": 154,
           "coding": 154,
           "reasoning": 88,
-          "multimodalGrounded": 91,
+          "multimodalGrounded": 92,
           "knowledge": 115,
           "multilingual": 61
         },
@@ -12239,7 +12239,7 @@
         },
         "korean": {},
         "external": {
-          "jokeArena": 1528,
+          "jokeArena": 1527,
           "gameArenaGo": 561,
           "benchflowSkillsBench": 51.7,
           "nytConnections": 83.6,
@@ -12646,7 +12646,7 @@
           "agentic": 81,
           "coding": 77,
           "reasoning": 82,
-          "multimodalGrounded": 70,
+          "multimodalGrounded": 69,
           "knowledge": 56,
           "multilingual": 26,
           "instructionFollowing": 63,
@@ -13036,8 +13036,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 34,
-        "upper": 48.8,
+        "lower": 33.99,
+        "upper": 48.79,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -13480,8 +13480,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 37.91,
-        "upper": 52.27,
+        "lower": 37.9,
+        "upper": 52.28,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -13540,7 +13540,7 @@
           "agentic": 121,
           "coding": 120,
           "reasoning": 118,
-          "multimodalGrounded": 68,
+          "multimodalGrounded": 72,
           "knowledge": 120,
           "multilingual": 56,
           "instructionFollowing": 102,
@@ -13743,7 +13743,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 27.24,
+          "gertLabs": 27.25,
           "terminalBench21": 56.4,
           "pinchBench": 90,
           "browseComp": 44.4,
@@ -13775,7 +13775,7 @@
           "longBenchV2": 61.9
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1180
+          "designArenaWebsite": 1181
         },
         "knowledge": {
           "gpqa": 87,
@@ -14136,7 +14136,7 @@
           "apexAgentsAa": 3.1,
           "tau2Bench": 65.8,
           "gdpvalAaNormalized": 5.4,
-          "gertLabs": 21.02,
+          "gertLabs": 21.03,
           "aaAgenticIndex": 6.21,
           "gdpvalAa": 745
         },
@@ -15808,7 +15808,7 @@
           "lcr": 49.3
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 874
+          "designArenaWebsite": 875
         },
         "knowledge": {
           "artificialAnalysis": 8.44,
@@ -16452,7 +16452,7 @@
           "frontierPhysics": 33.3,
           "gameArenaGo": 1637,
           "nytConnections": 97.3,
-          "spireClimb": 15.3,
+          "spireClimb": 17,
           "chessPuzzles": 79,
           "mysteryGamePuzzles": 90,
           "furnitureAssembly": 90,
@@ -16668,7 +16668,7 @@
           "agentic": 24,
           "coding": 24,
           "reasoning": 29,
-          "multimodalGrounded": 18,
+          "multimodalGrounded": 17,
           "knowledge": 27,
           "instructionFollowing": 24
         },
@@ -16783,8 +16783,8 @@
         "math": {},
         "external": {
           "chartArena": 1500,
-          "fpsArena": 1377,
-          "pelicanArena": 1598,
+          "fpsArena": 1368,
+          "pelicanArena": 1599,
           "frontierPhysics": 6.5,
           "nytConnections": 93.4,
           "stealthMark": 55.7,
@@ -16965,7 +16965,7 @@
           "scale-ai4sci": 24.3,
           "chartArena": 1472,
           "factsMultimodal": 54.9,
-          "fpsArena": 1647,
+          "fpsArena": 1639,
           "qualsBench": 1530,
           "gameArenaGo": 1730,
           "humanitysFirstExam": 90.7,
@@ -17235,14 +17235,14 @@
           "coworkerBench": 47,
           "kaggleBenchCad21": 59.4,
           "scale-ai4sci": 7.3,
-          "fpsArena": 1568,
+          "fpsArena": 1558,
           "qualsBench": 1463,
           "shellBench": 51.3,
           "humanitysFirstExam": 70,
           "agenticRlBench": 14,
           "gameArenaGo": 1418,
-          "asciiArena": 1614,
-          "landmarkArena": 1774,
+          "asciiArena": 1609,
+          "landmarkArena": 1763,
           "pelicanArena": 1712,
           "frontierPhysics": 27.4,
           "cookieBench": 91.5,
@@ -17250,7 +17250,7 @@
           "nytConnections": 88.5,
           "jokeArena": 1509,
           "chartArena": 1585,
-          "landingPageArena": 1565,
+          "landingPageArena": 1561,
           "code2Video": 1585,
           "dayjobHealthcare": 25.2,
           "dayjob": 24.5,
@@ -17465,8 +17465,8 @@
           "humanitysFirstExam": 81.7,
           "agenticRlBench": 22.8,
           "gameArenaGo": 1465,
-          "asciiArena": 1643,
-          "landmarkArena": 1671,
+          "asciiArena": 1636,
+          "landmarkArena": 1674,
           "pelicanArena": 1736,
           "frontierPhysics": 19.6,
           "cookieBench": 89.7,
@@ -17474,7 +17474,7 @@
           "nytConnections": 97.8,
           "jokeArena": 1529,
           "chartArena": 1588,
-          "landingPageArena": 1703,
+          "landingPageArena": 1702,
           "dayjobHealthcare": 10.8,
           "dayjob": 15.5,
           "factsMultimodal": 52.6,
@@ -17740,7 +17740,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 82.42,
+          "gertLabs": 82.32,
           "terminalBench41": 64.6,
           "automationBench": 53.9,
           "aaTerminalBench4": 65.2,
@@ -17797,7 +17797,7 @@
           "coworkerBench": 55.3,
           "kaggleBenchCad21": 64.5,
           "scale-ai4sci": 11.7,
-          "fpsArena": 1468,
+          "fpsArena": 1460,
           "qualsBench": 1596,
           "jokeArena": 1431,
           "shellBench": 58.3,
@@ -17805,12 +17805,12 @@
           "agenticRlBench": 19.3,
           "frontierPhysics": 19,
           "gameArenaGo": 1828,
-          "asciiArena": 2051,
-          "landmarkArena": 1521,
+          "asciiArena": 2048,
+          "landmarkArena": 1519,
           "pelicanArena": 1654,
           "nytConnections": 99.3,
           "chartArena": 1485,
-          "landingPageArena": 1473,
+          "landingPageArena": 1469,
           "dayjobHealthcare": 15.6,
           "dayjob": 19.7,
           "factsMultimodal": 60.2,
@@ -17988,7 +17988,7 @@
           "kaggleBenchCad21": 73.3,
           "chartArena": 1614,
           "factsMultimodal": 55.3,
-          "fpsArena": 1499,
+          "fpsArena": 1492,
           "qualsBench": 1457,
           "gameArenaGo": 1486,
           "humanitysFirstExam": 87.5,
@@ -18156,15 +18156,15 @@
           "factsMultimodal": 65,
           "medTerm90": 94.4,
           "qualsBench": 1716,
-          "landmarkArena": 1675,
+          "landmarkArena": 1687,
           "gameArenaGo": 1874,
-          "landingPageArena": 1494,
+          "landingPageArena": 1496,
           "dayjobHealthcare": 21.6,
           "dayjob": 25.2,
           "humanitysFirstExam": 85.6,
-          "asciiArena": 1919,
+          "asciiArena": 1916,
           "agenticRlBench": 10.5,
-          "pelicanArena": 1653,
+          "pelicanArena": 1654,
           "frontierPhysics": 23.2,
           "chessPuzzles": 83,
           "mysteryGamePuzzles": 85,
@@ -18534,14 +18534,14 @@
           "humanitysFirstExam": 76.6,
           "agenticRlBench": 7,
           "gameArenaGo": 1664,
-          "asciiArena": 1939,
-          "landmarkArena": 1601,
+          "asciiArena": 1935,
+          "landmarkArena": 1602,
           "pelicanArena": 1660,
           "frontierPhysics": 8.3,
           "nytConnections": 98.6,
           "jokeArena": 1458,
           "chartArena": 1517,
-          "landingPageArena": 1406,
+          "landingPageArena": 1407,
           "code2Video": 1539,
           "dayjobHealthcare": 11.6,
           "dayjob": 15.7,
@@ -18769,7 +18769,7 @@
         "categoryRanks": {
           "agentic": 30,
           "reasoning": 17,
-          "multimodalGrounded": 33,
+          "multimodalGrounded": 34,
           "knowledge": 26,
           "instructionFollowing": 25,
           "math": 19
@@ -18894,7 +18894,7 @@
           "agentic": 36,
           "coding": 42,
           "reasoning": 24,
-          "multimodalGrounded": 29,
+          "multimodalGrounded": 26,
           "knowledge": 17,
           "multilingual": 13,
           "instructionFollowing": 21,
@@ -18997,7 +18997,7 @@
         "external": {
           "humanitysFirstExam": 56.1,
           "gameArenaGo": 1162,
-          "asciiArena": 1640,
+          "asciiArena": 1636,
           "landmarkArena": 1348,
           "pelicanArena": 1543,
           "frontierPhysics": 0,
@@ -19738,7 +19738,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 78.77,
+          "gertLabs": 78.75,
           "terminalBench41": 50.3,
           "agentsLastExam": 56.4,
           "automationBench": 33.2,
@@ -19797,7 +19797,7 @@
         },
         "external": {
           "gameArenaGo": 896,
-          "asciiArena": 1460,
+          "asciiArena": 1455,
           "pelicanArena": 1634,
           "factsMultimodal": 43.9,
           "frontierPhysics": 14.3,
@@ -20364,7 +20364,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 54,
         "categoryRanks": {
-          "agentic": 57,
+          "agentic": 58,
           "coding": 67,
           "reasoning": 49,
           "multimodalGrounded": 41,
@@ -20393,7 +20393,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 59.3,
+          "gertLabs": 59.28,
           "osWorldVerified": 83,
           "gdpvalAa": 1423,
           "gdpvalAaNormalized": 39.2,
@@ -20597,7 +20597,7 @@
           "agentic": 93,
           "coding": 74,
           "reasoning": 81,
-          "multimodalGrounded": 45,
+          "multimodalGrounded": 46,
           "knowledge": 75,
           "instructionFollowing": 66,
           "math": 68
@@ -20622,7 +20622,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 34.53,
+          "gertLabs": 34.49,
           "terminalBench21": 73,
           "coworkBench": 70.7,
           "jobBench": 33.4,
@@ -21027,7 +21027,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 25.98,
+          "gertLabs": 25.89,
           "gdpvalAaNormalized": 28.2,
           "aaAgenticIndex": 25.64,
           "gdpvalAa": 1136
@@ -21069,8 +21069,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 30.6,
-        "upper": 55.22,
+        "lower": 30.59,
+        "upper": 55.21,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -21258,8 +21258,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 66.58,
-        "upper": 74.7
+        "lower": 66.57,
+        "upper": 74.69
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -21343,7 +21343,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 62.33,
+          "gertLabs": 62.26,
           "terminalBench41": 38.5,
           "terminalBench21": 90.6,
           "terminalBench3": 30,
@@ -21422,12 +21422,12 @@
         "external": {
           "coworkerBench": 17.7,
           "shellBench": 33.3,
-          "landmarkArena": 1415,
+          "landmarkArena": 1411,
           "frontierPhysics": 3.6,
           "cookieBench": 87.9,
           "blenderWorldText": 79.2,
           "nytConnections": 92.8,
-          "landingPageArena": 1485,
+          "landingPageArena": 1486,
           "stealthMark": 53.9,
           "maxxBench": 59,
           "secBenchPro": 62.8,
@@ -21466,8 +21466,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 55.05,
-        "upper": 70.33,
+        "lower": 55.04,
+        "upper": 70.32,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -21551,7 +21551,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.62,
+          "gertLabs": 57.63,
           "terminalBench41": 27,
           "gdpvalAa": 1673,
           "toolathlonVerified": 76.9,
@@ -21915,7 +21915,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 41.19,
+          "gertLabs": 41.02,
           "locaBench256k": 60.3,
           "sweRefactorBench": 23,
           "automationBench": 62.2,
@@ -22106,15 +22106,15 @@
           "flutterBench": 50,
           "kaggleBenchCad21": 15.4,
           "chartArena": 1612,
-          "fpsArena": 1441,
+          "fpsArena": 1435,
           "medTerm90": 93.1,
           "qualsBench": 1611,
-          "landmarkArena": 1570,
+          "landmarkArena": 1578,
           "gameArenaGo": 1456,
           "humanitysFirstExam": 70.5,
-          "asciiArena": 1759,
+          "asciiArena": 1754,
           "pelicanArena": 1660,
-          "landingPageArena": 1440,
+          "landingPageArena": 1439,
           "dayjobHealthcare": 5.6,
           "dayjob": 14,
           "factsMultimodal": 63.1,
@@ -22203,7 +22203,7 @@
           "agentic": 77,
           "coding": 90,
           "reasoning": 75,
-          "multimodalGrounded": 83,
+          "multimodalGrounded": 84,
           "knowledge": 67
         },
         "categoryRankingEligible": {
@@ -22249,7 +22249,7 @@
           "babyVision": 80.2,
           "simpleVqa": 73.6,
           "aaMmmuPro": 80.9,
-          "designArenaWebsite": 1359
+          "designArenaWebsite": 1358
         },
         "knowledge": {
           "aaHle": 43.9,
@@ -22953,7 +22953,7 @@
         },
         "reasoning": {},
         "multimodalGrounded": {
-          "designArenaWebsite": 1098
+          "designArenaWebsite": 1099
         },
         "knowledge": {
           "gpqa": 77.5,
@@ -23340,10 +23340,10 @@
           "frontierMathV2Tier4": 31.707
         },
         "external": {
-          "jokeArena": 1547,
+          "jokeArena": 1548,
           "gameArenaGo": 1016,
-          "landmarkArena": 1313,
-          "pelicanArena": 1420,
+          "landmarkArena": 1310,
+          "pelicanArena": 1419,
           "factsMultimodal": 39.3,
           "frontierPhysics": 2.4,
           "nytConnections": 80,
@@ -23542,7 +23542,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 72.5,
-          "designArenaWebsite": 1206
+          "designArenaWebsite": 1207
         },
         "knowledge": {
           "artificialAnalysis": 23.7,
@@ -24042,14 +24042,14 @@
         },
         "external": {
           "qualsBench": 1337,
-          "landmarkArena": 1460,
-          "pelicanArena": 1549,
+          "landmarkArena": 1456,
+          "pelicanArena": 1548,
           "frontierPhysics": 4.2,
           "cookieBench": 80.4,
           "blenderWorldText": 69.7,
           "nytConnections": 74.2,
           "jokeArena": 1550,
-          "landingPageArena": 1479,
+          "landingPageArena": 1477,
           "code2Video": 1496,
           "stealthMark": 48.3,
           "babaIsBench": 96,
@@ -24585,7 +24585,7 @@
           "agentic": 34,
           "coding": 28,
           "reasoning": 30,
-          "multimodalGrounded": 28,
+          "multimodalGrounded": 29,
           "knowledge": 34,
           "multilingual": 15
         },
@@ -25392,8 +25392,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 53.5,
-        "upper": 62.02
+        "lower": 53.51,
+        "upper": 62.03
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -25456,7 +25456,7 @@
           "agentic": 61,
           "coding": 55,
           "reasoning": 84,
-          "multimodalGrounded": 37,
+          "multimodalGrounded": 38,
           "knowledge": 61,
           "instructionFollowing": 72,
           "math": 56
@@ -25481,7 +25481,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.58,
+          "gertLabs": 48.64,
           "terminalBench41": 37,
           "terminalBench21": 84.3,
           "toolathlonVerified": 78.4,
@@ -25841,8 +25841,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 52.03,
-        "upper": 72.75,
+        "lower": 52.02,
+        "upper": 72.74,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -25924,7 +25924,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 50.7,
+          "gertLabs": 50.45,
           "terminalBench41": 16.1,
           "toolathlonVerified": 73.6,
           "automationBench": 52.3,
@@ -26057,7 +26057,7 @@
           "agentic": 27,
           "coding": 27,
           "reasoning": 23,
-          "multimodalGrounded": 26,
+          "multimodalGrounded": 27,
           "knowledge": 24,
           "instructionFollowing": 18
         },
@@ -26115,7 +26115,7 @@
           "aaMlcr": 22.2
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1426
+          "designArenaWebsite": 1427
         },
         "knowledge": {
           "healthBenchProfessional": 60.5,
@@ -27090,7 +27090,7 @@
           "agentic": 73,
           "coding": 58,
           "reasoning": 54,
-          "multimodalGrounded": 46,
+          "multimodalGrounded": 45,
           "knowledge": 39,
           "multilingual": 24,
           "instructionFollowing": 40,
@@ -27648,7 +27648,7 @@
           "agentic": 82,
           "coding": 78,
           "reasoning": 83,
-          "multimodalGrounded": 71,
+          "multimodalGrounded": 70,
           "knowledge": 57,
           "multilingual": 27,
           "instructionFollowing": 64,
@@ -28532,8 +28532,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 57.16,
-        "upper": 65.46
+        "lower": 57.17,
+        "upper": 65.47
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -28617,7 +28617,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 58.23,
+          "gertLabs": 58.25,
           "terminalBench41": 15.2,
           "aaAutomationBenchStrict": 20.2,
           "agentsLastExamLinux": 57.1,
@@ -28690,10 +28690,10 @@
           "flutterBench": 35.7,
           "shellBench": 20.2,
           "gameArenaGo": 474,
-          "asciiArena": 1238,
+          "asciiArena": 1231,
           "pelicanArena": 1505,
           "nytConnections": 68.7,
-          "jokeArena": 1466,
+          "jokeArena": 1470,
           "chartArena": 1414,
           "code2Video": 1469,
           "dayjobHealthcare": 1.2,
@@ -28756,7 +28756,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 149,
+      "overallRank": 148,
       "url": "https://benchlm.ai/models/reflection-beam",
       "markdownUrl": "https://benchlm.ai/md/models/reflection-beam.md",
       "id": 796,
@@ -28805,7 +28805,7 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 149,
+        "overallRank": 148,
         "categoryRanks": {
           "agentic": 98,
           "coding": 176,
@@ -30022,8 +30022,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 50.88,
-        "upper": 64.5,
+        "lower": 50.89,
+        "upper": 64.49,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -30084,7 +30084,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 75,
         "categoryRanks": {
-          "agentic": 58,
+          "agentic": 57,
           "coding": 53,
           "reasoning": 72,
           "knowledge": 86,
@@ -31339,7 +31339,7 @@
           "agentic": 42,
           "coding": 36,
           "reasoning": 43,
-          "multimodalGrounded": 27,
+          "multimodalGrounded": 28,
           "math": 33
         },
         "categoryRankingEligible": {
@@ -31377,7 +31377,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 79.4,
-          "designArenaWebsite": 1317
+          "designArenaWebsite": 1316
         },
         "knowledge": {
           "artificialAnalysis": 41.68,
@@ -31501,7 +31501,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 23.57,
+          "gertLabs": 23.58,
           "terminalBench21": 54,
           "osWorldVerified": 74,
           "gdpvalAa": 1139,
@@ -31546,8 +31546,8 @@
         },
         "external": {
           "medTerm90": 67.3,
-          "asciiArena": 1241,
-          "pelicanArena": 1221,
+          "asciiArena": 1236,
+          "pelicanArena": 1220,
           "nytConnections": 60.4,
           "chartArena": 1529,
           "dayjobHealthcare": 0,
@@ -33403,8 +33403,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 32.57,
-        "upper": 52.45,
+        "lower": 32.56,
+        "upper": 52.44,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -33412,7 +33412,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 148,
+      "overallRank": 149,
       "url": "https://benchlm.ai/models/gemini-3-1-flash-lite",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-1-flash-lite.md",
       "id": 113,
@@ -33458,7 +33458,7 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 148,
+        "overallRank": 149,
         "categoryRanks": {
           "agentic": 144,
           "coding": 138,
@@ -33488,7 +33488,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 25.67,
+          "gertLabs": 25.65,
           "valsTerminalBench21": 34.1
         },
         "coding": {
@@ -33812,7 +33812,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 71.52,
+          "gertLabs": 71.4,
           "terminalBench41": 38.8,
           "aaBriefcaseElo": 1657,
           "terminalBench4": 38,
@@ -33876,13 +33876,13 @@
         "external": {
           "coworkerBench": 26,
           "gameArenaGo": 999,
-          "landmarkArena": 1396,
+          "landmarkArena": 1392,
           "pelicanArena": 1332,
           "frontierPhysics": 4.2,
           "nytConnections": 76.8,
           "jokeArena": 1495,
           "chartArena": 1531,
-          "landingPageArena": 1415,
+          "landingPageArena": 1417,
           "factsMultimodal": 40.9,
           "stealthMark": 44.5,
           "chessPuzzles": 41,
@@ -34092,7 +34092,7 @@
           "agentic": 118,
           "coding": 119,
           "reasoning": 122,
-          "multimodalGrounded": 90
+          "multimodalGrounded": 91
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -34911,7 +34911,7 @@
           "clawEval": 40.2,
           "vitaBench": 18.5,
           "tau2Bench": 78.9,
-          "gertLabs": 21.17
+          "gertLabs": 21.18
         },
         "coding": {
           "sweRebench": 60.9,
@@ -35888,7 +35888,7 @@
           "vStar": 85.6,
           "mathVision": 78.16,
           "charxiv": 80.82,
-          "designArenaWebsite": 1204
+          "designArenaWebsite": 1205
         },
         "knowledge": {
           "gpqaDiamond": 89.52,
@@ -35927,8 +35927,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 17.68,
-        "upper": 44.6,
+        "lower": 17.69,
+        "upper": 44.61,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -36050,7 +36050,7 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 68.2,
+      "displayScore": 68.3,
       "provisionalDisplayScore": 58,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -36287,7 +36287,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "officeQaProV2": 67.9,
-          "designArenaWebsite": 1280
+          "designArenaWebsite": 1279
         },
         "knowledge": {
           "hleNoTools": 46.4,
@@ -37109,8 +37109,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 13.34,
-        "upper": 61.68,
+        "lower": 13.33,
+        "upper": 61.69,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -41288,8 +41288,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 23.43,
-        "upper": 50.29,
+        "lower": 23.42,
+        "upper": 50.28,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -42759,7 +42759,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "parseBenchLlamaIndex": 49.34,
-          "designArenaWebsite": 1163
+          "designArenaWebsite": 1164
         },
         "knowledge": {
           "valsGpqaDiamond": 72.2,
@@ -43243,13 +43243,13 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 59.9,
+      "displayScore": 60,
       "provisionalDisplayScore": 50,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 45.19,
-        "upper": 74.67,
+        "lower": 45.22,
+        "upper": 74.7,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -43334,7 +43334,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.31,
+          "gertLabs": 57.53,
           "terminalBench41": 30.6,
           "terminalBench4": 40.9,
           "aaGdpPdf": 22.8,
@@ -43690,7 +43690,7 @@
           "aaMlcr": 18.3
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1240
+          "designArenaWebsite": 1241
         },
         "knowledge": {
           "artificialAnalysis": 24.45,
@@ -43934,7 +43934,7 @@
           "erqa": 54.1,
           "simpleVqa": 57.4,
           "medXpertQaMm": 65.8,
-          "designArenaWebsite": 1269
+          "designArenaWebsite": 1270
         },
         "knowledge": {
           "gpqaDiamond": 88.5,
@@ -44317,7 +44317,7 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 19.59,
+        "lower": 19.57,
         "upper": 45.13,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
@@ -45312,8 +45312,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 19.95,
-        "upper": 46.03,
+        "lower": 19.94,
+        "upper": 46.02,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -50294,8 +50294,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 20.41,
-        "upper": 43.71,
+        "lower": 20.4,
+        "upper": 43.7,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -51457,8 +51457,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 8.02,
-        "upper": 36.68,
+        "lower": 8.03,
+        "upper": 36.69,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -51555,7 +51555,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 40.1,
-          "designArenaWebsite": 1008
+          "designArenaWebsite": 1009
         },
         "knowledge": {
           "mmlu": 80.1,
@@ -52847,7 +52847,7 @@
           "agentic": 169,
           "coding": 122,
           "reasoning": 101,
-          "multimodalGrounded": 92,
+          "multimodalGrounded": 90,
           "knowledge": 124
         },
         "categoryRankingEligible": {
@@ -57911,7 +57911,7 @@
           "extractBenchPro": 3,
           "mmmuPro": 75.8,
           "zeroBenchPython": 45.8,
-          "designArenaWebsite": 1274
+          "designArenaWebsite": 1273
         },
         "knowledge": {
           "hle": 55.2
@@ -69379,8 +69379,12 @@
         "coding": {
           "bug-hunt-bench": 49
         },
-        "reasoning": {},
-        "multimodalGrounded": {},
+        "reasoning": {
+          "aaMlcr": 32.2
+        },
+        "multimodalGrounded": {
+          "designArenaWebsite": 1377
+        },
         "knowledge": {
           "artificialAnalysis": 40.64,
           "aaOmniscienceIndex": -0.5,
@@ -71510,7 +71514,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "parseBenchLlamaIndex": 51.21,
-          "designArenaWebsite": 1163
+          "designArenaWebsite": 1164
         },
         "knowledge": {},
         "multilingual": {},
@@ -73644,6 +73648,196 @@
         "multilingual": {},
         "instructionFollowing": {},
         "math": {}
+      }
+    },
+    {
+      "slug": "gemini-titanium",
+      "canonicalModelKey": "gemini-titanium",
+      "model": "Gemini Titanium",
+      "creator": "Google",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gemini-titanium",
+      "markdownUrl": "https://benchlm.ai/md/models/gemini-titanium.md",
+      "id": 1463,
+      "releaseDate": "2026-12-16",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gemini-titanium",
+        "familyName": "Gemini Titanium",
+        "variantType": "cyber",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gemini-titanium",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {}
+      }
+    },
+    {
+      "slug": "gemini-decision-2",
+      "canonicalModelKey": "gemini-decision-2",
+      "model": "Gemini Decision 2",
+      "creator": "Google",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": "262K",
+      "contextWindowTokens": 262000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gemini-decision-2",
+      "markdownUrl": "https://benchlm.ai/md/models/gemini-decision-2.md",
+      "id": 1462,
+      "releaseDate": "2026-12-15",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gemini-decision-2",
+        "familyName": "Gemini Decision 2",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gemini-decision-2",
+        "relatedModelKeys": [
+          "gemini-decision-1"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {}
       }
     },
     {
@@ -155874,5 +156068,5 @@
       }
     }
   ],
-  "dataVersion": "sha256:437375b318de58a017a0c8820551bc960e1b6eeb55e414a4ea3fbea3132e371a"
+  "dataVersion": "sha256:53a267d10d11db76db92b31c10020e9dc618a6bef665ad56d051390699ec3a56"
 }
