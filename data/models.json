@@ -8,8 +8,8 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-20T18:15:32.247Z",
-  "sourceLastUpdated": "December 20, 2026",
+  "generatedAt": "2026-12-21T22:32:40.301Z",
+  "sourceLastUpdated": "December 21, 2026",
   "sourceFiles": [
     "src/data/benchmarks.json",
     "src/data/provenance.js",
@@ -84,389 +84,389 @@
         "valsRoboBench": {
           "name": "Robo-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/robo_bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "emb": {
           "name": "EMB v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "embV11": {
           "name": "EMB v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "cyber": {
           "name": "CyberBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cyber",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMentalHealth": {
           "name": "Mental Health Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/mental-health",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsSweBenchMultimodal": {
           "name": "SWE-bench Multimodal (Vals)",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench-multimodal",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsIndex": {
           "name": "Vals Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsClaimBench": {
           "name": "ClaimBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/claimbench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsRollerCoasterTycoonBench": {
           "name": "RollerCoasterTycoonBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/rctbench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsFinanceIndex": {
           "name": "Vals Finance Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsLegalIndex": {
           "name": "Vals Legal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsInferenceProviderIndex": {
           "name": "Vals Inference Provider Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/inference_provider",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsRouterIndex": {
           "name": "Vals Router Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_router_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsScienceIndex": {
           "name": "Vals Science Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/science_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsRsiIndex": {
           "name": "Vals RSI Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/rsi_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsWebSearchIndex": {
           "name": "Web Search Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/web_search",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTimeHorizonKsp": {
           "name": "Time Horizon Index: KSP",
           "sourceUrl": "https://www.vals.ai/benchmarks/time_horizon_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsCuaBench": {
           "name": "CUA-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "voiceCodeBench": {
           "name": "VoiceCodeBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/voice-code-bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsBioMysteryBench": {
           "name": "BioMysteryBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/biomysterybench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "financeAgentV2": {
           "name": "Finance Agent v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "financeAgentV21": {
           "name": "Finance Agent v2.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsFinanceAgentV1": {
           "name": "Finance Agent v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_agent",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "vibeCodeBench": {
           "name": "Vibe Code Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "vibeCodeBenchV111": {
           "name": "Vibe Code Bench v1.1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "vibeCodeBenchV1": {
           "name": "Vibe Code Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "vibeCodeBench1To100": {
           "name": "Vibe Code Bench 1-100 v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "vibeCodeBench1To100V11": {
           "name": "Vibe Code Bench 1-100 v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsHarnessBenchmark": {
           "name": "Vals Harness Benchmark",
           "sourceUrl": "https://www.vals.ai/benchmarks/harness-benchmark",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMultilingualHealthcareTts": {
           "name": "Multilingual Healthcare TTS",
           "sourceUrl": "https://www.vals.ai/benchmarks/multilingual-healthcare-tts",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsCuaBenchWork": {
           "name": "CUA-bench Work",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_work",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMedScribe": {
           "name": "MedScribe",
           "sourceUrl": "https://www.vals.ai/benchmarks/medscribe",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "taxEvalV2": {
           "name": "TaxEval v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_eval_v2",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTaxAgentBench": {
           "name": "Tax Agent Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "hlab": {
           "name": "Harvey's Legal Agent Benchmark v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "hlabV1": {
           "name": "Harvey's Legal Agent Benchmark v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab-v1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsSweBench": {
           "name": "Vals SWE-bench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsLiveCodeBench": {
           "name": "Vals LiveCodeBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTerminalBench21": {
           "name": "Vals Terminal-Bench 2.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTerminalBench4": {
           "name": "Vals Terminal-Bench 4.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTerminalBench41": {
           "name": "Vals Terminal-Bench 4.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTerminalBenchScience": {
           "name": "Vals Terminal-Bench Science mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsGpqaDiamond": {
           "name": "Vals GPQA Diamond mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/gpqa",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsCorpFinV2": {
           "name": "CorpFin v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/corp_fin_v2",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMultimodalIndex": {
           "name": "Vals Multimodal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_multimodal_index",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "codeMigration": {
           "name": "Code Migration v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "codeMigrationV11": {
           "name": "Code Migration v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsReverseEngBench": {
           "name": "SRE Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/srebench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "legalResearchBenchV2": {
           "name": "Legal Research Bench v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_research",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "legalResearchBench": {
           "name": "Legal Research Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_research_v1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsLegalBench": {
           "name": "LegalBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsCaseLawV2": {
           "name": "CaseLaw v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/case_law_v2",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsImmigrationBench": {
           "name": "Immigration Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/immigration",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMortgageTax": {
           "name": "MortgageTax",
           "sourceUrl": "https://www.vals.ai/benchmarks/mortgage_tax",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMedCode": {
           "name": "MedCode",
           "sourceUrl": "https://www.vals.ai/benchmarks/medcode",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMedQa": {
           "name": "MedQA",
           "sourceUrl": "https://www.vals.ai/benchmarks/medqa",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsProofBench": {
           "name": "ProofBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsAutoformHard": {
           "name": "Autoform-Hard",
           "sourceUrl": "https://www.vals.ai/benchmarks/autoform_hard",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "mysteryMechanism": {
           "name": "MysteryMechanism",
           "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsAime": {
           "name": "AIME",
           "sourceUrl": "https://www.vals.ai/benchmarks/aime",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMath500": {
           "name": "MATH 500",
           "sourceUrl": "https://www.vals.ai/benchmarks/math500",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMgsm": {
           "name": "MGSM",
           "sourceUrl": "https://www.vals.ai/benchmarks/mgsm",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMmluPro": {
           "name": "Vals MMLU-Pro mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsMmmu": {
           "name": "MMMU",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmmu",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "sage": {
           "name": "SAGE",
           "sourceUrl": "https://www.vals.ai/benchmarks/sage",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsIoi": {
           "name": "IOI",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsIoiV1": {
           "name": "IOI v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi-v1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsProgramBench": {
           "name": "Vals ProgramBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/programbench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "skillsBench": {
           "name": "SkillsBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/skillsbench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTerminalBench2": {
           "name": "Vals Terminal-Bench 2.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsTerminalBench1": {
           "name": "Vals Terminal-Bench 1.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "pokerAgent": {
           "name": "Agent Poker Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/poker_agent",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "publicBenefitsBench": {
           "name": "Public Benefits Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "publicBenefitsBenchV1": {
           "name": "Public Benefits Bench v1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench-v1",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsAccessToJustice": {
           "name": "Access to Justice",
           "sourceUrl": "https://www.vals.ai/benchmarks/a2j",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         },
         "valsFinancialCoachingBench": {
           "name": "Financial Coaching Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/financial-coaching-bench",
-          "capturedAt": "2026-12-20T05:54:08.443Z"
+          "capturedAt": "2026-12-21T05:53:47.760Z"
         }
       }
     }
   },
   "counts": {
-    "totalModels": 1218,
-    "canonicalModels": 1006,
+    "totalModels": 1227,
+    "canonicalModels": 1011,
     "rankingEligibleModels": 225
   },
   "items": [
@@ -544,8 +544,8 @@
         "categoryRanks": {
           "agentic": 19,
           "coding": 22,
-          "reasoning": 15,
-          "multimodalGrounded": 18,
+          "reasoning": 16,
+          "multimodalGrounded": 19,
           "knowledge": 21,
           "multilingual": 7,
           "instructionFollowing": 12,
@@ -648,7 +648,7 @@
           "officeQa": 78.1,
           "officeQaPro": 66.9,
           "aaMmmuPro": 84.7,
-          "designArenaWebsite": 1355
+          "designArenaWebsite": 1354
         },
         "knowledge": {
           "hle": 64.7,
@@ -698,7 +698,7 @@
           "jokeArena": 1501,
           "gameArenaGo": 1529,
           "asciiArena": 1454,
-          "pelicanArena": 1555,
+          "pelicanArena": 1556,
           "frontierPhysics": 9.5,
           "nytConnections": 94.3,
           "code2Video": 1543,
@@ -810,7 +810,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 7,
+      "overallRank": 8,
       "url": "https://benchlm.ai/models/gpt-6-astra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-astra.md",
       "id": 423,
@@ -860,10 +860,10 @@
       "ranking": {
         "rankingEligible": true,
         "verifiedRankingEligible": true,
-        "overallRank": 7,
+        "overallRank": 8,
         "categoryRanks": {
           "agentic": 8,
-          "coding": 9,
+          "coding": 10,
           "reasoning": 7,
           "multimodalGrounded": 8,
           "knowledge": 8,
@@ -1000,13 +1000,13 @@
           "agenticRlBench": 14,
           "gameArenaGo": 1713,
           "asciiArena": 1667,
-          "landmarkArena": 1731,
+          "landmarkArena": 1725,
           "pelicanArena": 1775,
           "frontierPhysics": 23.2,
           "nytConnections": 98.4,
           "jokeArena": 1549,
-          "chartArena": 1562,
-          "landingPageArena": 1654,
+          "chartArena": 1563,
+          "landingPageArena": 1656,
           "code2Video": 1565,
           "failureSensorIq": 69.6,
           "dayjobHealthcare": 11.2,
@@ -1137,8 +1137,8 @@
         "overallRank": 16,
         "categoryRanks": {
           "agentic": 16,
-          "coding": 12,
-          "reasoning": 14,
+          "coding": 13,
+          "reasoning": 15,
           "multimodalGrounded": 11,
           "knowledge": 12,
           "multilingual": 8,
@@ -1165,7 +1165,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 77.7,
+          "gertLabs": 77.76,
           "terminalBench41": 57.6,
           "terminalBench4": 55.8,
           "terminalBenchScience": 52.6,
@@ -1225,7 +1225,7 @@
         },
         "multimodalGrounded": {
           "parseBenchLlamaIndex": 77.81,
-          "designArenaWebsite": 1357,
+          "designArenaWebsite": 1356,
           "chartography": 42.6,
           "chartographyWithTools": 86.2,
           "benchCadVision2Code": 0.437,
@@ -1270,13 +1270,13 @@
           "qualsBench": 1509,
           "gameArenaGo": 1570,
           "asciiArena": 1408,
-          "landmarkArena": 1599,
+          "landmarkArena": 1598,
           "pelicanArena": 1668,
           "frontierPhysics": 11.3,
           "nytConnections": 90,
           "jokeArena": 1544,
-          "chartArena": 1514,
-          "landingPageArena": 1555,
+          "chartArena": 1516,
+          "landingPageArena": 1548,
           "code2Video": 1536,
           "stealthMark": 62,
           "babaIsBench": 100,
@@ -1430,7 +1430,7 @@
         "categoryRanks": {
           "agentic": 25,
           "coding": 20,
-          "reasoning": 21,
+          "reasoning": 22,
           "multimodalGrounded": 21,
           "knowledge": 13,
           "instructionFollowing": 15,
@@ -1679,8 +1679,8 @@
         "categoryRanks": {
           "agentic": 46,
           "coding": 37,
-          "reasoning": 37,
-          "multimodalGrounded": 33,
+          "reasoning": 38,
+          "multimodalGrounded": 32,
           "knowledge": 42,
           "instructionFollowing": 33,
           "math": 31
@@ -1793,11 +1793,11 @@
         "external": {
           "factsMultimodal": 51.5,
           "asciiArena": 1207,
-          "landmarkArena": 1455,
+          "landmarkArena": 1456,
           "pelicanArena": 1583,
           "nytConnections": 88.3,
           "jokeArena": 1452,
-          "landingPageArena": 1575,
+          "landingPageArena": 1573,
           "code2Video": 1533,
           "stealthMark": 56,
           "babaIsBench": 58,
@@ -1958,7 +1958,7 @@
         "categoryRanks": {
           "agentic": 15,
           "coding": 7,
-          "reasoning": 13,
+          "reasoning": 14,
           "multimodalGrounded": 16,
           "knowledge": 36,
           "multilingual": 6,
@@ -1985,7 +1985,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 68.76,
+          "gertLabs": 68.72,
           "terminalBench41": 63.9,
           "terminalBench4": 70.6,
           "gdpvalAa": 1844,
@@ -2103,7 +2103,7 @@
           "pelicanArena": 1811,
           "nytConnections": 80.5,
           "jokeArena": 1543,
-          "chartArena": 1454,
+          "chartArena": 1459,
           "failureSensorIq": 67.4,
           "dayjobHealthcare": 16,
           "dayjob": 21.7,
@@ -2214,7 +2214,7 @@
         "categoryRanks": {
           "agentic": 21,
           "coding": 24,
-          "reasoning": 18,
+          "reasoning": 19,
           "multimodalGrounded": 17,
           "knowledge": 17,
           "multilingual": 10,
@@ -2514,7 +2514,7 @@
         "categoryRanks": {
           "agentic": 44,
           "coding": 47,
-          "reasoning": 46,
+          "reasoning": 47,
           "multimodalGrounded": 37,
           "knowledge": 29,
           "instructionFollowing": 27,
@@ -2540,7 +2540,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 62.66,
+          "gertLabs": 62.58,
           "terminalBench41": 23,
           "finch": 77.3,
           "b3AgentSecurity": 88,
@@ -2639,14 +2639,14 @@
         },
         "math": {},
         "external": {
-          "landmarkArena": 1332,
+          "landmarkArena": 1333,
           "qualsBench": 1321,
           "jokeArena": 1535,
           "asciiArena": 1246,
           "pelicanArena": 1467,
           "frontierPhysics": 2.4,
           "nytConnections": 93.6,
-          "landingPageArena": 1603,
+          "landingPageArena": 1606,
           "code2Video": 1481,
           "stealthMark": 47.7,
           "babaIsBench": 96,
@@ -2815,8 +2815,8 @@
         "categoryRanks": {
           "agentic": 47,
           "coding": 31,
-          "reasoning": 45,
-          "multimodalGrounded": 32,
+          "reasoning": 46,
+          "multimodalGrounded": 34,
           "knowledge": 46,
           "multilingual": 17,
           "instructionFollowing": 35,
@@ -2842,7 +2842,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.7,
+          "gertLabs": 48.69,
           "terminalBench21": 85.1,
           "browseComp": 90.2,
           "deepSearchQa": 90.9,
@@ -2999,7 +2999,7 @@
         "categoryRanks": {
           "agentic": 83,
           "coding": 70,
-          "reasoning": 58,
+          "reasoning": 59,
           "multimodalGrounded": 60,
           "knowledge": 53,
           "multilingual": 18,
@@ -3036,7 +3036,7 @@
           "hleWithTools": 53.5,
           "tau2Bench": 94.7,
           "gdpvalAaNormalized": 31.4,
-          "gertLabs": 44.14,
+          "gertLabs": 44.13,
           "researchClawBench": 18.7,
           "valsTerminalBench21": 61,
           "aaAgenticIndex": 23.9,
@@ -3065,7 +3065,7 @@
           "lcr": 79
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1317
+          "designArenaWebsite": 1316
         },
         "knowledge": {
           "gpqa": 92.4,
@@ -3200,8 +3200,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 62.42,
-        "upper": 70.44
+        "lower": 62.41,
+        "upper": 70.43
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -3258,7 +3258,7 @@
         "categoryRanks": {
           "agentic": 43,
           "coding": 33,
-          "reasoning": 29,
+          "reasoning": 30,
           "multimodalGrounded": 53,
           "knowledge": 43,
           "multilingual": 11,
@@ -3295,7 +3295,7 @@
           "gdpvalAa": 1593,
           "mcpAtlas": 82.2,
           "toolathlon": 59.9,
-          "gertLabs": 54.77,
+          "gertLabs": 54.76,
           "tau2Bench": 94.4,
           "gdpvalAaNormalized": 47.7,
           "researchClawBench": 21.1,
@@ -3530,7 +3530,7 @@
         "categoryRanks": {
           "agentic": 63,
           "coding": 53,
-          "reasoning": 44,
+          "reasoning": 45,
           "multimodalGrounded": 54,
           "knowledge": 70,
           "multilingual": 28,
@@ -3557,7 +3557,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 46.87,
+          "gertLabs": 46.86,
           "terminalBench41": 12.1,
           "frontierBench": 14.59,
           "terminalBench21": 80.4,
@@ -3600,7 +3600,7 @@
           "charxiv": 88.3,
           "charxivNoTools": 77,
           "aaMmmuPro": 77.3,
-          "designArenaWebsite": 1316
+          "designArenaWebsite": 1315
         },
         "knowledge": {
           "hle": 57.4,
@@ -3786,7 +3786,7 @@
         "categoryRanks": {
           "agentic": 107,
           "coding": 119,
-          "reasoning": 90,
+          "reasoning": 91,
           "knowledge": 89,
           "instructionFollowing": 76,
           "math": 75
@@ -3904,8 +3904,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 62.3,
-        "upper": 70.62
+        "lower": 62.29,
+        "upper": 70.61
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -3962,8 +3962,8 @@
         "categoryRanks": {
           "agentic": 40,
           "coding": 32,
-          "reasoning": 39,
-          "multimodalGrounded": 31,
+          "reasoning": 40,
+          "multimodalGrounded": 29,
           "knowledge": 39,
           "multilingual": 16,
           "instructionFollowing": 32,
@@ -3989,7 +3989,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 56.99,
+          "gertLabs": 56.84,
           "terminalBench41": 21.5,
           "frontierBench": 20.81,
           "terminalBench21": 87.4,
@@ -4233,7 +4233,7 @@
         "categoryRanks": {
           "agentic": 100,
           "coding": 92,
-          "reasoning": 79,
+          "reasoning": 80,
           "multimodalGrounded": 78,
           "knowledge": 80,
           "instructionFollowing": 75
@@ -4456,8 +4456,8 @@
         "categoryRanks": {
           "agentic": 86,
           "coding": 89,
-          "reasoning": 63,
-          "multimodalGrounded": 70,
+          "reasoning": 64,
+          "multimodalGrounded": 71,
           "knowledge": 54,
           "multilingual": 37,
           "instructionFollowing": 73,
@@ -4676,7 +4676,7 @@
         "categoryRanks": {
           "agentic": 33,
           "coding": 46,
-          "reasoning": 19,
+          "reasoning": 20,
           "multimodalGrounded": 26,
           "knowledge": 24,
           "instructionFollowing": 20,
@@ -5151,7 +5151,7 @@
         "categoryRanks": {
           "agentic": 61,
           "coding": 68,
-          "reasoning": 60,
+          "reasoning": 61,
           "multimodalGrounded": 58,
           "knowledge": 64,
           "instructionFollowing": 44,
@@ -5177,7 +5177,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 54.77,
+          "gertLabs": 54.75,
           "terminalBench21": 80,
           "mcpAtlas": 88.1,
           "toolathlon": 75.6,
@@ -5378,7 +5378,7 @@
         "categoryRanks": {
           "agentic": 76,
           "coding": 72,
-          "reasoning": 41,
+          "reasoning": 42,
           "multimodalGrounded": 49,
           "knowledge": 23,
           "instructionFollowing": 49,
@@ -5655,7 +5655,7 @@
         "categoryRanks": {
           "agentic": 97,
           "coding": 83,
-          "reasoning": 74,
+          "reasoning": 75,
           "multimodalGrounded": 57,
           "knowledge": 78,
           "multilingual": 30,
@@ -5682,7 +5682,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 35.26,
+          "gertLabs": 35.23,
           "terminalBench2": 70.3,
           "qwenClawBench": 61.8,
           "qwenWebBench": 1536,
@@ -5865,7 +5865,7 @@
         "categoryRanks": {
           "agentic": 92,
           "coding": 85,
-          "reasoning": 57,
+          "reasoning": 58,
           "multimodalGrounded": 75,
           "knowledge": 55,
           "multilingual": 48,
@@ -6046,7 +6046,7 @@
         "categoryRanks": {
           "agentic": 54,
           "coding": 59,
-          "reasoning": 32,
+          "reasoning": 33,
           "multimodalGrounded": 55,
           "knowledge": 49,
           "instructionFollowing": 34,
@@ -6314,7 +6314,7 @@
         "categoryRanks": {
           "agentic": 64,
           "coding": 69,
-          "reasoning": 33,
+          "reasoning": 34,
           "multimodalGrounded": 56,
           "knowledge": 48,
           "multilingual": 31,
@@ -6586,7 +6586,7 @@
         "categoryRanks": {
           "agentic": 75,
           "coding": 73,
-          "reasoning": 53,
+          "reasoning": 54,
           "multimodalGrounded": 43,
           "knowledge": 32,
           "multilingual": 25,
@@ -6622,7 +6622,7 @@
           "tau2Bench": 95.3,
           "gdpvalAaNormalized": 42.2,
           "apexAgentsAa": 47.1,
-          "gertLabs": 48.22,
+          "gertLabs": 48.23,
           "researchClawBench": 18,
           "aaEnterpriseOpsGym": 50.1,
           "valsTerminalBench21": 74.2,
@@ -6874,7 +6874,7 @@
         "categoryRanks": {
           "agentic": 87,
           "coding": 58,
-          "reasoning": 70,
+          "reasoning": 71,
           "multimodalGrounded": 69,
           "knowledge": 20,
           "multilingual": 21,
@@ -7056,8 +7056,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 50.32,
-        "upper": 58.4
+        "lower": 50.31,
+        "upper": 58.39
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -7113,7 +7113,7 @@
         "categoryRanks": {
           "agentic": 89,
           "coding": 77,
-          "reasoning": 80,
+          "reasoning": 81,
           "multimodalGrounded": 85,
           "knowledge": 72,
           "multilingual": 32,
@@ -7151,7 +7151,7 @@
           "tau2Bench": 95.9,
           "gdpvalAaNormalized": 26.9,
           "apexAgentsAa": 28.5,
-          "gertLabs": 46.59,
+          "gertLabs": 46.48,
           "researchClawBench": 18,
           "osWorld2": 4.6,
           "valsTerminalBench21": 53.6,
@@ -7379,8 +7379,8 @@
         "categoryRanks": {
           "agentic": 101,
           "coding": 95,
-          "reasoning": 67,
-          "multimodalGrounded": 81,
+          "reasoning": 68,
+          "multimodalGrounded": 82,
           "instructionFollowing": 88,
           "math": 61
         },
@@ -7618,7 +7618,7 @@
         "categoryRanks": {
           "agentic": 55,
           "coding": 44,
-          "reasoning": 49,
+          "reasoning": 50,
           "multimodalGrounded": 62,
           "knowledge": 50,
           "instructionFollowing": 31,
@@ -7658,7 +7658,7 @@
           "aaItbench": 46.7,
           "aaTerminalBench21": 83.1,
           "aaAnalystAgent": 43.8,
-          "gertLabs": 47.64,
+          "gertLabs": 47.63,
           "researchClawBench": 20.7,
           "valsTerminalBench21": 68.5,
           "apprenticeBench": 7
@@ -7886,7 +7886,7 @@
         "categoryRanks": {
           "agentic": 56,
           "coding": 51,
-          "reasoning": 62,
+          "reasoning": 63,
           "multimodalGrounded": 45,
           "knowledge": 59,
           "multilingual": 46,
@@ -7984,12 +7984,12 @@
         },
         "external": {
           "gameArenaGo": 447,
-          "asciiArena": 1209,
-          "pelicanArena": 1336,
+          "asciiArena": 1210,
+          "pelicanArena": 1335,
           "factsMultimodal": 37.4,
           "frontierPhysics": 3.6,
           "nytConnections": 69.4,
-          "chartArena": 1409,
+          "chartArena": 1411,
           "dayjobHealthcare": 1.2,
           "dayjob": 1.1,
           "stealthMark": 37.4,
@@ -8138,7 +8138,7 @@
         "categoryRanks": {
           "agentic": 98,
           "coding": 86,
-          "reasoning": 95,
+          "reasoning": 96,
           "multimodalGrounded": 68,
           "knowledge": 73,
           "instructionFollowing": 71,
@@ -8164,7 +8164,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 29.76,
+          "gertLabs": 29.77,
           "terminalBench41": 7.6,
           "terminalBench21": 66,
           "browseComp": 83.52,
@@ -8326,8 +8326,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 49.96,
-        "upper": 62.36,
+        "lower": 49.99,
+        "upper": 62.39,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -8387,9 +8387,9 @@
         "verifiedRankingEligible": false,
         "overallRank": 78,
         "categoryRanks": {
-          "agentic": 82,
+          "agentic": 81,
           "coding": 75,
-          "reasoning": 47,
+          "reasoning": 48,
           "multimodalGrounded": 67,
           "knowledge": 82,
           "multilingual": 38,
@@ -8415,7 +8415,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 40.76,
+          "gertLabs": 41.21,
           "terminalBench4": 5.6,
           "terminalBench21": 71.6,
           "terminalBenchScience": 1.4,
@@ -8564,7 +8564,7 @@
         "categoryRanks": {
           "agentic": 65,
           "coding": 60,
-          "reasoning": 76,
+          "reasoning": 77,
           "multimodalGrounded": 61,
           "knowledge": 63,
           "instructionFollowing": 53,
@@ -8590,7 +8590,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.79,
+          "gertLabs": 48.73,
           "frontierBench": 4.59,
           "terminalBench21": 81,
           "mcpAtlas": 76.8,
@@ -8754,8 +8754,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 45.74,
-        "upper": 53.92
+        "lower": 45.73,
+        "upper": 53.91
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -8809,7 +8809,7 @@
         "categoryRanks": {
           "agentic": 109,
           "coding": 101,
-          "reasoning": 92,
+          "reasoning": 93,
           "multimodalGrounded": 79,
           "knowledge": 79,
           "multilingual": 34,
@@ -8848,7 +8848,7 @@
           "wideResearch": 74.3,
           "tau2Bench": 97.7,
           "gdpvalAaNormalized": 24.5,
-          "gertLabs": 31.01,
+          "gertLabs": 30.99,
           "researchClawBench": 18,
           "valsTerminalBench21": 53.2,
           "gdpvalAa": 1066,
@@ -9080,7 +9080,7 @@
         "categoryRanks": {
           "agentic": 113,
           "coding": 129,
-          "reasoning": 86,
+          "reasoning": 87,
           "multimodalGrounded": 107,
           "knowledge": 83,
           "instructionFollowing": 69,
@@ -9106,7 +9106,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 26.5,
+          "gertLabs": 26.55,
           "terminalBench41": 0,
           "terminalBench21": 63.8,
           "browseComp": 77.1,
@@ -9312,7 +9312,7 @@
         "categoryRanks": {
           "agentic": 91,
           "coding": 100,
-          "reasoning": 94,
+          "reasoning": 95,
           "knowledge": 71,
           "instructionFollowing": 87,
           "math": 67
@@ -9337,7 +9337,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 40.48,
+          "gertLabs": 40.49,
           "kimiClaw247": 46.9,
           "mcpAtlas": 76,
           "mcpMarkVerified": 81.1,
@@ -9442,8 +9442,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 55.34,
-        "upper": 63.62
+        "lower": 55.33,
+        "upper": 63.61
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -9497,7 +9497,7 @@
         "categoryRanks": {
           "agentic": 71,
           "coding": 62,
-          "reasoning": 65,
+          "reasoning": 66,
           "multimodalGrounded": 63,
           "knowledge": 51,
           "instructionFollowing": 46,
@@ -9531,7 +9531,7 @@
           "clawEval": 70.4,
           "deepSearchQa": 73.7,
           "cyberGym": 66.6,
-          "gertLabs": 48.08,
+          "gertLabs": 48.07,
           "researchClawBench": 19.9,
           "jobBench": 36.7,
           "apprenticeBench": 5,
@@ -9620,191 +9620,6 @@
       }
     },
     {
-      "slug": "claude-haiku-5-5",
-      "canonicalModelKey": "claude-haiku-5-5",
-      "model": "Claude Haiku 5.5",
-      "creator": "Anthropic",
-      "sourceType": "Proprietary",
-      "reasoningType": "Reasoning",
-      "contextWindow": "1M",
-      "contextWindowTokens": 1000000,
-      "displayScore": 63.3,
-      "provisionalDisplayScore": 64,
-      "publicRankingMode": "bench-align-v5",
-      "evidenceStatus": "supported",
-      "scoreInterval90": {
-        "lower": 59.2,
-        "upper": 67.34
-      },
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
-      "rankingEligible": true,
-      "overallRank": 48,
-      "url": "https://benchlm.ai/models/claude-haiku-5-5",
-      "markdownUrl": "https://benchlm.ai/md/models/claude-haiku-5-5.md",
-      "id": 899,
-      "releaseDate": "2026-10-07",
-      "market": null,
-      "isRegional": false,
-      "family": {
-        "familyKey": "claude-haiku-5-5",
-        "familyName": "Claude Haiku 5.5",
-        "variantType": "base",
-        "snapshotLabel": null,
-        "baseFamilyModelKey": "claude-haiku-5-5",
-        "relatedModelKeys": [
-          "claude-haiku-4-5"
-        ],
-        "isCanonicalFamilyEntry": true,
-        "supersedesModelKey": "claude-haiku-4-5"
-      },
-      "scores": {
-        "displayScore": 64,
-        "overallScore": 62,
-        "rawOverallScore": 73,
-        "verifiedDisplayScore": 62,
-        "displayCategoryScores": {
-          "agentic": 78.9,
-          "coding": 66,
-          "reasoning": 57.2,
-          "multimodalGrounded": null,
-          "knowledge": 63.7,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": 72.8
-        },
-        "verifiedDisplayCategoryScores": {
-          "agentic": null,
-          "coding": null,
-          "reasoning": 56.6,
-          "multimodalGrounded": null,
-          "knowledge": 63.1,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": 72.8
-        }
-      },
-      "ranking": {
-        "rankingEligible": true,
-        "verifiedRankingEligible": false,
-        "overallRank": 48,
-        "categoryRanks": {
-          "agentic": 31,
-          "coding": 40,
-          "reasoning": 43,
-          "multimodalGrounded": 36,
-          "knowledge": 86,
-          "multilingual": 35,
-          "instructionFollowing": 38,
-          "math": 34
-        },
-        "categoryRankingEligible": {
-          "agentic": true,
-          "coding": true,
-          "reasoning": true,
-          "multimodalGrounded": false,
-          "knowledge": true,
-          "multilingual": false,
-          "instructionFollowing": false,
-          "math": false
-        }
-      },
-      "coverage": {
-        "trustedBenchmarkCount": 25,
-        "verifiedBenchmarkCount": 25,
-        "rankableBenchmarkCount": 25,
-        "generatedBenchmarkCount": 0,
-        "scoreConfidence": 3
-      },
-      "benchmarks": {
-        "agentic": {
-          "gertLabs": 58.65,
-          "terminalBench41": 40,
-          "aaAutomationBenchStrict": 13.9,
-          "agentsLastExamLinux": 57,
-          "terminalBench4": 39.2,
-          "gdpvalAa": 1620,
-          "hleWithTools": 57.4,
-          "aaBriefcaseElo": 1578,
-          "aaAutomationBench": 45.9,
-          "aaHarveyLab": 89.9,
-          "aaTerminalBench4": 32.8,
-          "aaGdpPdf": 35.8,
-          "gdpvalAaNormalized": 56,
-          "aaAnalystAgent": 53.8,
-          "mazeBench": 1,
-          "hermesIndex": 37,
-          "hermesBench": 70.97,
-          "osWorld21Offline": 72.4,
-          "mka": 41,
-          "aaCalendarBench": 7.7
-        },
-        "coding": {
-          "aaFrontierCode2": 34.9,
-          "frontierCode": 46.4,
-          "aaSciCode": 55,
-          "bug-hunt-bench": 21.5,
-          "frontierSweV2": 43.8,
-          "frontierCode2": 28.9,
-          "cursorBench40": 48.4,
-          "vulcanBenchV4": 92.16,
-          "cursorBench41": 48.4
-        },
-        "reasoning": {
-          "lcr": 82.7,
-          "critpt": 18.9,
-          "aaMlcr": 35,
-          "arcAgi1": 89,
-          "arcAgi2": 61.25,
-          "arcAgi3": 0.451371,
-          "arcAgi3ProviderAdapter": 2.819366
-        },
-        "multimodalGrounded": {
-          "parseBench2LlamaIndex": 71.8,
-          "perceptionBenchTools": 78.6,
-          "parseBenchLlamaIndex": 56.06,
-          "chartography": 46.4,
-          "designArenaWebsite": 1304
-        },
-        "knowledge": {
-          "hleNoTools": 45.9,
-          "artificialAnalysis": 36.54,
-          "aaHle": 44.4,
-          "aaOmniscienceIndex": 12.3,
-          "omniscienceAccuracy": 34.7,
-          "omniscienceHallucinationRate": 34.2,
-          "aaHealthBench": 61.2,
-          "aaHealthBenchLengthAdjusted": 58.5,
-          "aaHealthBenchProfessionalRaw": 64.8,
-          "aaHealthBenchProfessional": 58.4
-        },
-        "multilingual": {},
-        "instructionFollowing": {},
-        "math": {
-          "frontierMathV2Tiers13": 75.088,
-          "frontierMathV2Tier4": 46.341
-        },
-        "external": {
-          "flutterBench": 28.6,
-          "humanitysFirstExam": 42.5,
-          "gameArenaGo": 1069,
-          "asciiArena": 1294,
-          "pelicanArena": 1260,
-          "frontierPhysics": 4.2,
-          "nytConnections": 65.7,
-          "factsMultimodal": 38.9,
-          "stealthMark": 45.6,
-          "chessPuzzles": 55,
-          "mysteryGamePuzzles": 30,
-          "furnitureAssembly": 47.5,
-          "ebrBench": 43.8,
-          "mirrorCode": 78.9,
-          "automationBenchZapier15": 6,
-          "dejaVuBench": 38.27,
-          "maxxBench": 59.8
-        }
-      }
-    },
-    {
       "slug": "inkling-small",
       "canonicalModelKey": "inkling-small",
       "model": "Inkling-Small",
@@ -9879,7 +9694,7 @@
         "categoryRanks": {
           "agentic": 110,
           "coding": 94,
-          "reasoning": 116,
+          "reasoning": 117,
           "multimodalGrounded": 97,
           "knowledge": 95,
           "instructionFollowing": 78,
@@ -10117,7 +9932,7 @@
         "categoryRanks": {
           "agentic": 95,
           "coding": 87,
-          "reasoning": 88,
+          "reasoning": 89,
           "multimodalGrounded": 74,
           "knowledge": 97,
           "instructionFollowing": 89,
@@ -10295,6 +10110,191 @@
       }
     },
     {
+      "slug": "claude-haiku-5-5",
+      "canonicalModelKey": "claude-haiku-5-5",
+      "model": "Claude Haiku 5.5",
+      "creator": "Anthropic",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "displayScore": 63.3,
+      "provisionalDisplayScore": 64,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": "supported",
+      "scoreInterval90": {
+        "lower": 59.2,
+        "upper": 67.34
+      },
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
+      "rankingEligible": true,
+      "overallRank": 48,
+      "url": "https://benchlm.ai/models/claude-haiku-5-5",
+      "markdownUrl": "https://benchlm.ai/md/models/claude-haiku-5-5.md",
+      "id": 899,
+      "releaseDate": "2026-10-07",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "claude-haiku-5-5",
+        "familyName": "Claude Haiku 5.5",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "claude-haiku-5-5",
+        "relatedModelKeys": [
+          "claude-haiku-4-5"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": "claude-haiku-4-5"
+      },
+      "scores": {
+        "displayScore": 64,
+        "overallScore": 62,
+        "rawOverallScore": 73,
+        "verifiedDisplayScore": 62,
+        "displayCategoryScores": {
+          "agentic": 78.9,
+          "coding": 66,
+          "reasoning": 57.2,
+          "multimodalGrounded": null,
+          "knowledge": 63.7,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": 72.8
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": 56.6,
+          "multimodalGrounded": null,
+          "knowledge": 63.1,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": 72.8
+        }
+      },
+      "ranking": {
+        "rankingEligible": true,
+        "verifiedRankingEligible": false,
+        "overallRank": 48,
+        "categoryRanks": {
+          "agentic": 31,
+          "coding": 40,
+          "reasoning": 44,
+          "multimodalGrounded": 36,
+          "knowledge": 86,
+          "multilingual": 35,
+          "instructionFollowing": 38,
+          "math": 34
+        },
+        "categoryRankingEligible": {
+          "agentic": true,
+          "coding": true,
+          "reasoning": true,
+          "multimodalGrounded": false,
+          "knowledge": true,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 25,
+        "verifiedBenchmarkCount": 25,
+        "rankableBenchmarkCount": 25,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 3
+      },
+      "benchmarks": {
+        "agentic": {
+          "gertLabs": 58.64,
+          "terminalBench41": 40,
+          "aaAutomationBenchStrict": 13.9,
+          "agentsLastExamLinux": 57,
+          "terminalBench4": 39.2,
+          "gdpvalAa": 1620,
+          "hleWithTools": 57.4,
+          "aaBriefcaseElo": 1578,
+          "aaAutomationBench": 45.9,
+          "aaHarveyLab": 89.9,
+          "aaTerminalBench4": 32.8,
+          "aaGdpPdf": 35.8,
+          "gdpvalAaNormalized": 56,
+          "aaAnalystAgent": 53.8,
+          "mazeBench": 1,
+          "hermesIndex": 37,
+          "hermesBench": 70.97,
+          "osWorld21Offline": 72.4,
+          "mka": 41,
+          "aaCalendarBench": 7.7
+        },
+        "coding": {
+          "aaFrontierCode2": 34.9,
+          "frontierCode": 46.4,
+          "aaSciCode": 55,
+          "bug-hunt-bench": 21.5,
+          "frontierSweV2": 43.8,
+          "frontierCode2": 28.9,
+          "cursorBench40": 48.4,
+          "vulcanBenchV4": 92.16,
+          "cursorBench41": 48.4
+        },
+        "reasoning": {
+          "lcr": 82.7,
+          "critpt": 18.9,
+          "aaMlcr": 35,
+          "arcAgi1": 89,
+          "arcAgi2": 61.25,
+          "arcAgi3": 0.451371,
+          "arcAgi3ProviderAdapter": 2.819366
+        },
+        "multimodalGrounded": {
+          "parseBench2LlamaIndex": 71.8,
+          "perceptionBenchTools": 78.6,
+          "parseBenchLlamaIndex": 56.06,
+          "chartography": 46.4,
+          "designArenaWebsite": 1304
+        },
+        "knowledge": {
+          "hleNoTools": 45.9,
+          "artificialAnalysis": 36.54,
+          "aaHle": 44.4,
+          "aaOmniscienceIndex": 12.3,
+          "omniscienceAccuracy": 34.7,
+          "omniscienceHallucinationRate": 34.2,
+          "aaHealthBench": 61.2,
+          "aaHealthBenchLengthAdjusted": 58.5,
+          "aaHealthBenchProfessionalRaw": 64.8,
+          "aaHealthBenchProfessional": 58.4
+        },
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {
+          "frontierMathV2Tiers13": 75.088,
+          "frontierMathV2Tier4": 46.341
+        },
+        "external": {
+          "flutterBench": 28.6,
+          "humanitysFirstExam": 42.5,
+          "gameArenaGo": 1069,
+          "asciiArena": 1294,
+          "pelicanArena": 1260,
+          "frontierPhysics": 4.2,
+          "nytConnections": 65.7,
+          "factsMultimodal": 38.9,
+          "stealthMark": 45.6,
+          "chessPuzzles": 55,
+          "mysteryGamePuzzles": 30,
+          "furnitureAssembly": 47.5,
+          "ebrBench": 43.8,
+          "mirrorCode": 78.9,
+          "automationBenchZapier15": 6,
+          "dejaVuBench": 38.27,
+          "maxxBench": 59.8
+        }
+      }
+    },
+    {
       "slug": "claude-sonnet-4-6",
       "canonicalModelKey": "claude-sonnet-4-6",
       "model": "Claude Sonnet 4.6",
@@ -10363,8 +10363,8 @@
         "categoryRanks": {
           "agentic": 96,
           "coding": 84,
-          "reasoning": 72,
-          "multimodalGrounded": 82,
+          "reasoning": 73,
+          "multimodalGrounded": 81,
           "knowledge": 74,
           "instructionFollowing": 62,
           "math": 65
@@ -10823,7 +10823,7 @@
         "categoryRanks": {
           "agentic": 106,
           "coding": 88,
-          "reasoning": 96,
+          "reasoning": 97,
           "multimodalGrounded": 88,
           "knowledge": 91,
           "instructionFollowing": 82,
@@ -11072,7 +11072,7 @@
         "categoryRanks": {
           "agentic": 125,
           "coding": 117,
-          "reasoning": 113,
+          "reasoning": 114,
           "multimodalGrounded": 86,
           "knowledge": 131,
           "multilingual": 44,
@@ -11106,7 +11106,7 @@
           "androidWorld": 70.3,
           "tau2Bench": 94.2,
           "gdpvalAaNormalized": 24.3,
-          "gertLabs": 32.14,
+          "gertLabs": 32.12,
           "aaAgenticIndex": 20.07,
           "gdpvalAa": 1069
         },
@@ -11194,6 +11194,172 @@
       }
     },
     {
+      "slug": "glm-5",
+      "canonicalModelKey": "glm-5",
+      "model": "GLM-5",
+      "creator": "Z.AI",
+      "sourceType": "Open Weight",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "200K",
+      "contextWindowTokens": 200000,
+      "displayScore": 45.6,
+      "provisionalDisplayScore": 60,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": "supported",
+      "scoreInterval90": {
+        "lower": 40.43,
+        "upper": 50.71
+      },
+      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
+      "rankingEligible": true,
+      "overallRank": 125,
+      "url": "https://benchlm.ai/models/glm-5",
+      "markdownUrl": "https://benchlm.ai/md/models/glm-5.md",
+      "id": 51,
+      "releaseDate": "2026-02-12",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "glm-5",
+        "familyName": "GLM-5",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "glm-5",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 60,
+        "overallScore": 60,
+        "rawOverallScore": 61,
+        "verifiedDisplayScore": 60,
+        "displayCategoryScores": {
+          "agentic": 42.8,
+          "coding": 54.3,
+          "reasoning": 64.9,
+          "multimodalGrounded": null,
+          "knowledge": 58.2,
+          "multilingual": 89.5,
+          "instructionFollowing": 86.6,
+          "math": 73.1
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": 41.5,
+          "coding": 54.2,
+          "reasoning": 64.9,
+          "multimodalGrounded": null,
+          "knowledge": 58.2,
+          "multilingual": 89.5,
+          "instructionFollowing": 86.6,
+          "math": 73.1
+        }
+      },
+      "ranking": {
+        "rankingEligible": true,
+        "verifiedRankingEligible": true,
+        "overallRank": 125,
+        "categoryRanks": {
+          "agentic": 137,
+          "coding": 114,
+          "reasoning": 118,
+          "knowledge": 115,
+          "multilingual": 40,
+          "instructionFollowing": 106,
+          "math": 84
+        },
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": true,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": true,
+          "multilingual": true,
+          "instructionFollowing": true,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 42,
+        "verifiedBenchmarkCount": 42,
+        "rankableBenchmarkCount": 42,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 4
+      },
+      "benchmarks": {
+        "agentic": {
+          "terminalBench2": 56.2,
+          "browseComp": 62,
+          "hleWithTools": 50.4,
+          "clawEval": 57.7,
+          "qwenClawBench": 54.1,
+          "tau3Bench": 65.6,
+          "deepPlanning": 14.6,
+          "toolathlon": 38,
+          "mcpAtlas": 31.1,
+          "mcpTasks": 60.8,
+          "wideResearch": 69.8,
+          "tau2Bench": 98.2,
+          "cyberGym": 43.2,
+          "apexAgentsAa": 14.5,
+          "gertLabs": 27.73,
+          "terminalBenchHard": 43.2
+        },
+        "coding": {
+          "sweVerified": 77.8,
+          "sweVerifiedArcee": 72.8,
+          "swePro": 55.1,
+          "sweMultilingual": 73.3,
+          "nl2Repo": 35.9,
+          "sweRebench": 62.8,
+          "reactNativeEvals": 74.8,
+          "terminalBench2": 56.2
+        },
+        "reasoning": {
+          "longBenchV2": 60.8,
+          "aiNeedle": 63.3,
+          "lcr": 75.7,
+          "critpt": 2
+        },
+        "multimodalGrounded": {
+          "designArenaWebsite": 1287
+        },
+        "knowledge": {
+          "gpqa": 86,
+          "gpqaDiamond": 86,
+          "superGpqa": 66.8,
+          "mmluPro": 85.7,
+          "mmluProArcee": 85.8,
+          "hle": 30.5,
+          "artificialAnalysis": 27.91,
+          "aaGpqaDiamond": 82,
+          "aaHle": 29.3,
+          "aaOmniscienceIndex": 0.3,
+          "omniscienceAccuracy": 26.3,
+          "omniscienceHallucinationRate": 35.3
+        },
+        "multilingual": {
+          "mmluProX": 83.1,
+          "nova63": 55.1
+        },
+        "instructionFollowing": {
+          "ifeval": 92.6,
+          "aaIfBench": 72.3
+        },
+        "math": {
+          "aime2026": 95.8,
+          "aime2025Arcee": 93.3,
+          "hmmtFeb2025": 97.5,
+          "hmmtNov2025": 96.9,
+          "hmmtFeb2026": 86.4,
+          "mmAnswerBench": 82.5
+        },
+        "external": {
+          "binaryAudit": 19.3
+        }
+      }
+    },
+    {
       "slug": "muse-glimmer-30b",
       "canonicalModelKey": "muse-glimmer-30b",
       "model": "Muse Glimmer 30B",
@@ -11207,8 +11373,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 34.24,
-        "upper": 56.12,
+        "lower": 34.25,
+        "upper": 56.13,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -11290,7 +11456,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 32.64,
+          "gertLabs": 32.66,
           "mcpAtlas": 75.5,
           "deepSearchQa": 74.6,
           "skillsBench": 44.3,
@@ -11581,8 +11747,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 41.17,
-        "upper": 51.37
+        "lower": 41.18,
+        "upper": 51.38
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -11636,7 +11802,7 @@
         "categoryRanks": {
           "agentic": 126,
           "coding": 134,
-          "reasoning": 78,
+          "reasoning": 79,
           "multimodalGrounded": 77,
           "knowledge": 96,
           "multilingual": 43,
@@ -11676,7 +11842,7 @@
           "mcpTasks": 74.2,
           "wideResearch": 74,
           "tau2Bench": 95.6,
-          "gertLabs": 29.25,
+          "gertLabs": 29.27,
           "researchClawBench": 14.2,
           "apexAgentsAa": 15.3
         },
@@ -11757,172 +11923,6 @@
       }
     },
     {
-      "slug": "glm-5",
-      "canonicalModelKey": "glm-5",
-      "model": "GLM-5",
-      "creator": "Z.AI",
-      "sourceType": "Open Weight",
-      "reasoningType": "Non-Reasoning",
-      "contextWindow": "200K",
-      "contextWindowTokens": 200000,
-      "displayScore": 45.6,
-      "provisionalDisplayScore": 60,
-      "publicRankingMode": "bench-align-v5",
-      "evidenceStatus": "supported",
-      "scoreInterval90": {
-        "lower": 40.43,
-        "upper": 50.71
-      },
-      "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
-      "rankingEligible": true,
-      "overallRank": 125,
-      "url": "https://benchlm.ai/models/glm-5",
-      "markdownUrl": "https://benchlm.ai/md/models/glm-5.md",
-      "id": 51,
-      "releaseDate": "2026-02-12",
-      "market": null,
-      "isRegional": false,
-      "family": {
-        "familyKey": "glm-5",
-        "familyName": "GLM-5",
-        "variantType": "base",
-        "snapshotLabel": null,
-        "baseFamilyModelKey": "glm-5",
-        "relatedModelKeys": [],
-        "isCanonicalFamilyEntry": true,
-        "supersedesModelKey": null
-      },
-      "scores": {
-        "displayScore": 60,
-        "overallScore": 60,
-        "rawOverallScore": 61,
-        "verifiedDisplayScore": 60,
-        "displayCategoryScores": {
-          "agentic": 42.8,
-          "coding": 54.3,
-          "reasoning": 64.9,
-          "multimodalGrounded": null,
-          "knowledge": 58.2,
-          "multilingual": 89.5,
-          "instructionFollowing": 86.6,
-          "math": 73.1
-        },
-        "verifiedDisplayCategoryScores": {
-          "agentic": 41.5,
-          "coding": 54.2,
-          "reasoning": 64.9,
-          "multimodalGrounded": null,
-          "knowledge": 58.2,
-          "multilingual": 89.5,
-          "instructionFollowing": 86.6,
-          "math": 73.1
-        }
-      },
-      "ranking": {
-        "rankingEligible": true,
-        "verifiedRankingEligible": true,
-        "overallRank": 125,
-        "categoryRanks": {
-          "agentic": 137,
-          "coding": 114,
-          "reasoning": 117,
-          "knowledge": 115,
-          "multilingual": 40,
-          "instructionFollowing": 106,
-          "math": 84
-        },
-        "categoryRankingEligible": {
-          "agentic": false,
-          "coding": true,
-          "reasoning": false,
-          "multimodalGrounded": false,
-          "knowledge": true,
-          "multilingual": true,
-          "instructionFollowing": true,
-          "math": false
-        }
-      },
-      "coverage": {
-        "trustedBenchmarkCount": 42,
-        "verifiedBenchmarkCount": 42,
-        "rankableBenchmarkCount": 42,
-        "generatedBenchmarkCount": 0,
-        "scoreConfidence": 4
-      },
-      "benchmarks": {
-        "agentic": {
-          "terminalBench2": 56.2,
-          "browseComp": 62,
-          "hleWithTools": 50.4,
-          "clawEval": 57.7,
-          "qwenClawBench": 54.1,
-          "tau3Bench": 65.6,
-          "deepPlanning": 14.6,
-          "toolathlon": 38,
-          "mcpAtlas": 31.1,
-          "mcpTasks": 60.8,
-          "wideResearch": 69.8,
-          "tau2Bench": 98.2,
-          "cyberGym": 43.2,
-          "apexAgentsAa": 14.5,
-          "gertLabs": 27.73,
-          "terminalBenchHard": 43.2
-        },
-        "coding": {
-          "sweVerified": 77.8,
-          "sweVerifiedArcee": 72.8,
-          "swePro": 55.1,
-          "sweMultilingual": 73.3,
-          "nl2Repo": 35.9,
-          "sweRebench": 62.8,
-          "reactNativeEvals": 74.8,
-          "terminalBench2": 56.2
-        },
-        "reasoning": {
-          "longBenchV2": 60.8,
-          "aiNeedle": 63.3,
-          "lcr": 75.7,
-          "critpt": 2
-        },
-        "multimodalGrounded": {
-          "designArenaWebsite": 1287
-        },
-        "knowledge": {
-          "gpqa": 86,
-          "gpqaDiamond": 86,
-          "superGpqa": 66.8,
-          "mmluPro": 85.7,
-          "mmluProArcee": 85.8,
-          "hle": 30.5,
-          "artificialAnalysis": 27.91,
-          "aaGpqaDiamond": 82,
-          "aaHle": 29.3,
-          "aaOmniscienceIndex": 0.3,
-          "omniscienceAccuracy": 26.3,
-          "omniscienceHallucinationRate": 35.3
-        },
-        "multilingual": {
-          "mmluProX": 83.1,
-          "nova63": 55.1
-        },
-        "instructionFollowing": {
-          "ifeval": 92.6,
-          "aaIfBench": 72.3
-        },
-        "math": {
-          "aime2026": 95.8,
-          "aime2025Arcee": 93.3,
-          "hmmtFeb2025": 97.5,
-          "hmmtNov2025": 96.9,
-          "hmmtFeb2026": 86.4,
-          "mmAnswerBench": 82.5
-        },
-        "external": {
-          "binaryAudit": 19.3
-        }
-      }
-    },
-    {
       "slug": "qwen3-5-122b-a10b",
       "canonicalModelKey": "qwen3-5-122b-a10b",
       "model": "Qwen3.5-122B-A10B",
@@ -11995,7 +11995,7 @@
         "categoryRanks": {
           "agentic": 155,
           "coding": 155,
-          "reasoning": 89,
+          "reasoning": 90,
           "multimodalGrounded": 92,
           "knowledge": 116,
           "multilingual": 61
@@ -12144,7 +12144,7 @@
         "categoryRanks": {
           "agentic": 67,
           "coding": 71,
-          "reasoning": 54,
+          "reasoning": 55,
           "multimodalGrounded": 76,
           "knowledge": 41,
           "instructionFollowing": 55,
@@ -12397,7 +12397,7 @@
         "categoryRanks": {
           "agentic": 152,
           "coding": 103,
-          "reasoning": 124,
+          "reasoning": 125,
           "knowledge": 120,
           "multilingual": 39,
           "instructionFollowing": 117,
@@ -12644,8 +12644,8 @@
         "categoryRanks": {
           "agentic": 84,
           "coding": 78,
-          "reasoning": 83,
-          "multimodalGrounded": 71,
+          "reasoning": 84,
+          "multimodalGrounded": 72,
           "knowledge": 57,
           "multilingual": 26,
           "instructionFollowing": 63,
@@ -12890,7 +12890,7 @@
         "categoryRanks": {
           "agentic": 138,
           "coding": 128,
-          "reasoning": 109,
+          "reasoning": 110,
           "multimodalGrounded": 95,
           "knowledge": 103,
           "multilingual": 42,
@@ -12932,7 +12932,7 @@
           "tau2Bench": 95.9,
           "bfclV4": 68.3,
           "apexAgentsAa": 11.5,
-          "gertLabs": 35.34,
+          "gertLabs": 35.35,
           "researchClawBench": 14,
           "jobBench": 8.73,
           "gdpvalAaNormalized": 17,
@@ -12978,7 +12978,7 @@
           "mlvuAvg": 85,
           "charxiv": 77.5,
           "aaMmmuPro": 75.4,
-          "designArenaWebsite": 1288
+          "designArenaWebsite": 1287
         },
         "knowledge": {
           "gpqa": 87.6,
@@ -13094,7 +13094,7 @@
         "categoryRanks": {
           "agentic": 150,
           "coding": 142,
-          "reasoning": 132,
+          "reasoning": 133,
           "multimodalGrounded": 96,
           "knowledge": 124,
           "multilingual": 63
@@ -13123,7 +13123,7 @@
           "browseComp": 61,
           "osWorldVerified": 56.2,
           "tau2Bench": 93.9,
-          "gertLabs": 29.01,
+          "gertLabs": 29.02,
           "aaItbench": 35.5
         },
         "coding": {
@@ -13249,8 +13249,8 @@
         "categoryRanks": {
           "agentic": 169,
           "coding": 162,
-          "reasoning": 154,
-          "multimodalGrounded": 111,
+          "reasoning": 155,
+          "multimodalGrounded": 112,
           "knowledge": 128,
           "multilingual": 65,
           "instructionFollowing": 133,
@@ -13316,7 +13316,7 @@
         },
         "math": {},
         "external": {
-          "chartArena": 1321,
+          "chartArena": 1323,
           "factsMultimodal": 39.5,
           "stealthMark": 19.1
         }
@@ -13538,8 +13538,8 @@
         "categoryRanks": {
           "agentic": 121,
           "coding": 121,
-          "reasoning": 119,
-          "multimodalGrounded": 73,
+          "reasoning": 120,
+          "multimodalGrounded": 70,
           "knowledge": 121,
           "multilingual": 56,
           "instructionFollowing": 102,
@@ -13716,7 +13716,7 @@
         "categoryRanks": {
           "agentic": 132,
           "coding": 106,
-          "reasoning": 81,
+          "reasoning": 82,
           "knowledge": 94,
           "multilingual": 50,
           "instructionFollowing": 68,
@@ -13742,7 +13742,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 27.22,
+          "gertLabs": 27.21,
           "terminalBench21": 56.4,
           "pinchBench": 90,
           "browseComp": 44.4,
@@ -13958,8 +13958,8 @@
         "categoryRanks": {
           "agentic": 153,
           "coding": 124,
-          "reasoning": 114,
-          "multimodalGrounded": 101,
+          "reasoning": 115,
+          "multimodalGrounded": 100,
           "knowledge": 110,
           "multilingual": 59,
           "instructionFollowing": 98,
@@ -13989,7 +13989,7 @@
           "cyberHarmfulRefusal": 84,
           "tau2Bench": 59.9,
           "gdpvalAaNormalized": 5.9,
-          "gertLabs": 27.8,
+          "gertLabs": 27.81,
           "aaAgenticIndex": 6.73,
           "gdpvalAa": 755,
           "aaItbench": 37.3
@@ -14049,8 +14049,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 31.74,
-        "upper": 42.6
+        "lower": 31.73,
+        "upper": 42.59
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -14106,7 +14106,7 @@
         "categoryRanks": {
           "agentic": 175,
           "coding": 131,
-          "reasoning": 142,
+          "reasoning": 143,
           "knowledge": 134,
           "multilingual": 74,
           "instructionFollowing": 136,
@@ -14135,7 +14135,7 @@
           "apexAgentsAa": 3.1,
           "tau2Bench": 65.8,
           "gdpvalAaNormalized": 5.4,
-          "gertLabs": 20.91,
+          "gertLabs": 20.9,
           "aaAgenticIndex": 6.21,
           "gdpvalAa": 745
         },
@@ -14256,7 +14256,7 @@
         "categoryRanks": {
           "agentic": 160,
           "coding": 157,
-          "reasoning": 133,
+          "reasoning": 134,
           "multimodalGrounded": 94,
           "knowledge": 129,
           "multilingual": 53,
@@ -14294,7 +14294,7 @@
           "wideResearch": 60.1,
           "tau2Bench": 95.3,
           "gdpvalAaNormalized": 19.6,
-          "gertLabs": 20.91,
+          "gertLabs": 20.9,
           "aaAgenticIndex": 15.02,
           "gdpvalAa": 992
         },
@@ -14432,7 +14432,7 @@
         "categoryRanks": {
           "agentic": 159,
           "coding": 125,
-          "reasoning": 101,
+          "reasoning": 102,
           "knowledge": 127
         },
         "categoryRankingEligible": {
@@ -14643,7 +14643,7 @@
         "categoryRanks": {
           "agentic": 166,
           "coding": 174,
-          "reasoning": 155,
+          "reasoning": 156,
           "multimodalGrounded": 104,
           "knowledge": 137,
           "multilingual": 72
@@ -15051,7 +15051,7 @@
         "categoryRanks": {
           "agentic": 176,
           "coding": 161,
-          "reasoning": 137,
+          "reasoning": 139,
           "knowledge": 153,
           "multilingual": 85,
           "instructionFollowing": 139,
@@ -15130,8 +15130,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 32.32,
-        "upper": 44,
+        "lower": 32.31,
+        "upper": 44.01,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -15192,7 +15192,7 @@
         "categoryRanks": {
           "agentic": 174,
           "coding": 143,
-          "reasoning": 125,
+          "reasoning": 126,
           "multimodalGrounded": 108,
           "knowledge": 126,
           "multilingual": 73,
@@ -15525,7 +15525,7 @@
         "categoryRanks": {
           "agentic": 139,
           "coding": 127,
-          "reasoning": 97,
+          "reasoning": 98,
           "multimodalGrounded": 117,
           "knowledge": 140,
           "instructionFollowing": 103,
@@ -15770,7 +15770,7 @@
         "overallRank": 212,
         "categoryRanks": {
           "coding": 183,
-          "reasoning": 139,
+          "reasoning": 140,
           "knowledge": 148,
           "multilingual": 79,
           "instructionFollowing": 140,
@@ -15807,7 +15807,7 @@
           "lcr": 49.3
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 875
+          "designArenaWebsite": 874
         },
         "knowledge": {
           "artificialAnalysis": 8.44,
@@ -16279,8 +16279,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 88.32,
-        "upper": 98.08
+        "lower": 88.33,
+        "upper": 98.09
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -16364,7 +16364,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 87.58,
+          "gertLabs": 87.59,
           "terminalBench41": 65.8,
           "terminalBench4": 67.6,
           "terminalBenchScience": 74.6,
@@ -16666,8 +16666,8 @@
         "categoryRanks": {
           "agentic": 26,
           "coding": 26,
-          "reasoning": 30,
-          "multimodalGrounded": 19,
+          "reasoning": 31,
+          "multimodalGrounded": 18,
           "knowledge": 28,
           "instructionFollowing": 24
         },
@@ -16691,7 +16691,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 65.28,
+          "gertLabs": 65.29,
           "terminalBench41": 59.7,
           "terminalBench4": 65.7,
           "terminalBenchScience": 38.1,
@@ -16782,7 +16782,7 @@
         "math": {},
         "external": {
           "chartArena": 1508,
-          "fpsArena": 1354,
+          "fpsArena": 1352,
           "pelicanArena": 1664,
           "frontierPhysics": 6.5,
           "nytConnections": 93.4,
@@ -16825,8 +16825,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 86.89,
-        "upper": 95.49
+        "lower": 86.9,
+        "upper": 95.5
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -16962,7 +16962,7 @@
           "scale-ai4sci": 24.3,
           "chartArena": 1468,
           "factsMultimodal": 54.9,
-          "fpsArena": 1614,
+          "fpsArena": 1611,
           "qualsBench": 1530,
           "gameArenaGo": 1730,
           "humanitysFirstExam": 90.7,
@@ -17005,8 +17005,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 90.5,
-        "upper": 99.96
+        "lower": 90.49,
+        "upper": 99.95
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -17153,7 +17153,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 8,
+      "overallRank": 9,
       "url": "https://benchlm.ai/models/claude-opus-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-5-5.md",
       "id": 515,
@@ -17203,11 +17203,11 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 8,
+        "overallRank": 9,
         "categoryRanks": {
           "agentic": 7,
           "coding": 6,
-          "reasoning": 9,
+          "reasoning": 10,
           "multimodalGrounded": 7,
           "knowledge": 18,
           "multilingual": 2,
@@ -17234,7 +17234,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 83.1,
+          "gertLabs": 83.11,
           "terminalBench41": 65.8,
           "terminalBench4": 66.4,
           "terminalBenchScience": 58.7,
@@ -17375,7 +17375,7 @@
           "coworkerBench": 47,
           "kaggleBenchCad21": 59.4,
           "scale-ai4sci": 7.3,
-          "fpsArena": 1545,
+          "fpsArena": 1543,
           "qualsBench": 1463,
           "shellBench": 51.3,
           "humanitysFirstExam": 70,
@@ -17389,8 +17389,8 @@
           "blenderWorldText": 86.1,
           "nytConnections": 88.5,
           "jokeArena": 1509,
-          "chartArena": 1591,
-          "landingPageArena": 1565,
+          "chartArena": 1592,
+          "landingPageArena": 1566,
           "code2Video": 1585,
           "dayjobHealthcare": 25.2,
           "dayjob": 24.5,
@@ -17458,7 +17458,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 9,
+      "overallRank": 10,
       "url": "https://benchlm.ai/models/gpt-6-1-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-1-sol.md",
       "id": 526,
@@ -17508,11 +17508,11 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 9,
+        "overallRank": 10,
         "categoryRanks": {
           "agentic": 10,
-          "coding": 13,
-          "reasoning": 8,
+          "coding": 14,
+          "reasoning": 9,
           "multimodalGrounded": 10,
           "knowledge": 9,
           "multilingual": 5,
@@ -17539,7 +17539,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 90.9,
+          "gertLabs": 90.89,
           "terminalBench41": 60.9,
           "automationBench": 36.1,
           "terminalBenchScience": 57,
@@ -17613,7 +17613,7 @@
           "blenderWorldText": 85.3,
           "nytConnections": 97.8,
           "jokeArena": 1529,
-          "chartArena": 1585,
+          "chartArena": 1586,
           "landingPageArena": 1689,
           "dayjobHealthcare": 10.8,
           "dayjob": 15.5,
@@ -17717,7 +17717,7 @@
           "agentic": 5,
           "coding": 4,
           "reasoning": 5,
-          "multimodalGrounded": 4,
+          "multimodalGrounded": 5,
           "knowledge": 5,
           "instructionFollowing": 4,
           "math": 5
@@ -17742,7 +17742,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 81.86,
+          "gertLabs": 81.66,
           "terminalBench41": 64.6,
           "automationBench": 53.9,
           "aaTerminalBench4": 65.2,
@@ -17799,7 +17799,7 @@
           "coworkerBench": 55.3,
           "kaggleBenchCad21": 64.5,
           "scale-ai4sci": 11.7,
-          "fpsArena": 1448,
+          "fpsArena": 1445,
           "qualsBench": 1596,
           "jokeArena": 1450,
           "shellBench": 58.3,
@@ -17812,7 +17812,7 @@
           "pelicanArena": 1928,
           "nytConnections": 99.3,
           "chartArena": 1495,
-          "landingPageArena": 1469,
+          "landingPageArena": 1471,
           "dayjobHealthcare": 15.6,
           "dayjob": 19.7,
           "factsMultimodal": 60.2,
@@ -17846,8 +17846,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 81.01,
-        "upper": 89.79
+        "lower": 80.99,
+        "upper": 89.77
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -17904,9 +17904,9 @@
         "overallRank": 6,
         "categoryRanks": {
           "agentic": 6,
-          "coding": 10,
+          "coding": 11,
           "reasoning": 6,
-          "multimodalGrounded": 5,
+          "multimodalGrounded": 4,
           "knowledge": 6,
           "instructionFollowing": 8,
           "math": 7
@@ -17988,9 +17988,9 @@
           "flutterBench": 50,
           "stealthMark": 71.6,
           "kaggleBenchCad21": 73.3,
-          "chartArena": 1622,
+          "chartArena": 1623,
           "factsMultimodal": 55.3,
-          "fpsArena": 1476,
+          "fpsArena": 1474,
           "qualsBench": 1457,
           "gameArenaGo": 1486,
           "humanitysFirstExam": 87.5,
@@ -18111,7 +18111,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 83.67,
+          "gertLabs": 83.65,
           "terminalBench41": 61.2,
           "aaBriefcaseElo": 1692,
           "aaAutomationBench": 89.3,
@@ -18135,7 +18135,7 @@
         },
         "multimodalGrounded": {
           "parseBench2LlamaIndex": 82.51,
-          "designArenaWebsite": 1386
+          "designArenaWebsite": 1385
         },
         "knowledge": {
           "artificialAnalysis": 61.55,
@@ -18150,24 +18150,24 @@
           "frontierMathV2Tier4": 97.561
         },
         "external": {
-          "fpsArena": 1503,
+          "fpsArena": 1505,
           "flutterBench": 50,
           "stealthMark": 57.4,
           "kaggleBenchCad21": 70,
           "scale-ai4sci": 14.3,
-          "chartArena": 1533,
+          "chartArena": 1527,
           "factsMultimodal": 65,
           "medTerm90": 94.4,
           "qualsBench": 1716,
-          "landmarkArena": 1694,
+          "landmarkArena": 1693,
           "gameArenaGo": 1874,
-          "landingPageArena": 1493,
+          "landingPageArena": 1489,
           "dayjobHealthcare": 21.6,
           "dayjob": 25.2,
           "humanitysFirstExam": 85.6,
-          "asciiArena": 1888,
+          "asciiArena": 1889,
           "agenticRlBench": 10.5,
-          "pelicanArena": 1897,
+          "pelicanArena": 1898,
           "frontierPhysics": 23.2,
           "chessPuzzles": 83,
           "mysteryGamePuzzles": 85,
@@ -18254,8 +18254,8 @@
         "overallRank": 11,
         "categoryRanks": {
           "agentic": 11,
-          "coding": 14,
-          "reasoning": 10,
+          "coding": 15,
+          "reasoning": 11,
           "multimodalGrounded": 13,
           "knowledge": 14,
           "instructionFollowing": 14,
@@ -18281,7 +18281,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 83.74,
+          "gertLabs": 83.75,
           "terminalBench41": 53.3,
           "terminalBench4": 50.3,
           "terminalBenchScience": 58.3,
@@ -18433,7 +18433,7 @@
         "categoryRanks": {
           "agentic": 13,
           "coding": 16,
-          "reasoning": 11,
+          "reasoning": 12,
           "multimodalGrounded": 12,
           "knowledge": 10,
           "multilingual": 4,
@@ -18460,7 +18460,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 80.33,
+          "gertLabs": 80.32,
           "terminalBench41": 55.5,
           "automationBench": 51.3,
           "financeAgentV2": 65.4,
@@ -18509,7 +18509,7 @@
           "extractBenchPro": 30,
           "chartography": 71.6,
           "lvBench": 91.7,
-          "designArenaWebsite": 1368,
+          "designArenaWebsite": 1367,
           "blueprintBench2": 54.4
         },
         "knowledge": {
@@ -18542,8 +18542,8 @@
           "frontierPhysics": 8.3,
           "nytConnections": 98.6,
           "jokeArena": 1456,
-          "chartArena": 1512,
-          "landingPageArena": 1404,
+          "chartArena": 1513,
+          "landingPageArena": 1402,
           "code2Video": 1539,
           "dayjobHealthcare": 11.6,
           "dayjob": 15.7,
@@ -18770,7 +18770,7 @@
         "overallRank": 28,
         "categoryRanks": {
           "agentic": 32,
-          "reasoning": 17,
+          "reasoning": 18,
           "multimodalGrounded": 35,
           "knowledge": 27,
           "instructionFollowing": 25,
@@ -18895,7 +18895,7 @@
         "categoryRanks": {
           "agentic": 41,
           "coding": 43,
-          "reasoning": 25,
+          "reasoning": 26,
           "multimodalGrounded": 30,
           "knowledge": 19,
           "multilingual": 13,
@@ -18922,7 +18922,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 66.72,
+          "gertLabs": 66.71,
           "terminalBench41": 18.2,
           "financeAgentV2": 61.4,
           "terminalBench21": 89.4,
@@ -18997,14 +18997,14 @@
         "external": {
           "humanitysFirstExam": 56.1,
           "gameArenaGo": 1162,
-          "asciiArena": 1605,
-          "landmarkArena": 1345,
-          "pelicanArena": 1639,
+          "asciiArena": 1606,
+          "landmarkArena": 1348,
+          "pelicanArena": 1638,
           "frontierPhysics": 0,
           "nytConnections": 97.4,
           "jokeArena": 1515,
-          "chartArena": 1491,
-          "landingPageArena": 1330,
+          "chartArena": 1492,
+          "landingPageArena": 1333,
           "code2Video": 1440,
           "failureSensorIq": 69,
           "dayjobHealthcare": 1.2,
@@ -19109,7 +19109,7 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 62.8,
+      "displayScore": 62.9,
       "provisionalDisplayScore": 76,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -19175,8 +19175,8 @@
         "categoryRanks": {
           "agentic": 53,
           "coding": 34,
-          "reasoning": 56,
-          "multimodalGrounded": 51,
+          "reasoning": 57,
+          "multimodalGrounded": 52,
           "knowledge": 56
         },
         "categoryRankingEligible": {
@@ -19336,8 +19336,8 @@
         "categoryRanks": {
           "agentic": 50,
           "coding": 45,
-          "reasoning": 27,
-          "multimodalGrounded": 34,
+          "reasoning": 28,
+          "multimodalGrounded": 33,
           "knowledge": 22,
           "multilingual": 14,
           "instructionFollowing": 29,
@@ -19363,7 +19363,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 61.63,
+          "gertLabs": 61.65,
           "terminalBench41": 12.4,
           "terminalBench21": 85.8,
           "frontierBench": 14.9,
@@ -19587,7 +19587,7 @@
         "overallRank": 33,
         "categoryRanks": {
           "agentic": 39,
-          "reasoning": 22,
+          "reasoning": 23,
           "knowledge": 34,
           "math": 21
         },
@@ -19711,8 +19711,8 @@
         "categoryRanks": {
           "agentic": 18,
           "coding": 23,
-          "reasoning": 16,
-          "multimodalGrounded": 15,
+          "reasoning": 17,
+          "multimodalGrounded": 14,
           "knowledge": 16,
           "multilingual": 9,
           "instructionFollowing": 18,
@@ -19738,7 +19738,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 78.79,
+          "gertLabs": 78.77,
           "terminalBench41": 50.3,
           "agentsLastExam": 56.4,
           "automationBench": 33.2,
@@ -19853,8 +19853,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 31.67,
-        "upper": 50.05,
+        "lower": 31.66,
+        "upper": 50.06,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -19911,7 +19911,7 @@
         "overallRank": 161,
         "categoryRanks": {
           "coding": 138,
-          "reasoning": 135,
+          "reasoning": 136,
           "knowledge": 112,
           "multilingual": 67,
           "math": 99
@@ -20367,7 +20367,7 @@
         "categoryRanks": {
           "agentic": 59,
           "coding": 67,
-          "reasoning": 50,
+          "reasoning": 51,
           "multimodalGrounded": 42,
           "knowledge": 30,
           "multilingual": 19,
@@ -20394,7 +20394,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 59.08,
+          "gertLabs": 59.09,
           "osWorldVerified": 83,
           "gdpvalAa": 1423,
           "gdpvalAaNormalized": 39.2,
@@ -20420,7 +20420,7 @@
           "parseBench2LlamaIndex": 76.51,
           "parseBenchLlamaIndex": 69.12,
           "aaMmmuPro": 83.2,
-          "designArenaWebsite": 1339
+          "designArenaWebsite": 1338
         },
         "knowledge": {
           "artificialAnalysis": 33.98,
@@ -20538,8 +20538,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 49.13,
-        "upper": 57.85
+        "lower": 49.14,
+        "upper": 57.86
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -20597,7 +20597,7 @@
         "categoryRanks": {
           "agentic": 94,
           "coding": 74,
-          "reasoning": 82,
+          "reasoning": 83,
           "multimodalGrounded": 47,
           "knowledge": 77,
           "instructionFollowing": 66,
@@ -20623,7 +20623,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 34.45,
+          "gertLabs": 34.47,
           "terminalBench21": 73,
           "coworkBench": 70.7,
           "jobBench": 33.4,
@@ -20945,8 +20945,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 37.82,
-        "upper": 62.42,
+        "lower": 37.83,
+        "upper": 62.43,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -21005,8 +21005,8 @@
         "overallRank": 102,
         "categoryRanks": {
           "agentic": 90,
-          "reasoning": 93,
-          "instructionFollowing": 94
+          "reasoning": 94,
+          "instructionFollowing": 93
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -21028,7 +21028,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 25.21,
+          "gertLabs": 25.1,
           "gdpvalAaNormalized": 28.2,
           "aaAgenticIndex": 25.64,
           "gdpvalAa": 1136
@@ -21130,7 +21130,7 @@
         "overallRank": 145,
         "categoryRanks": {
           "agentic": 146,
-          "reasoning": 99
+          "reasoning": 100
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -21318,7 +21318,7 @@
         "categoryRanks": {
           "agentic": 30,
           "coding": 18,
-          "reasoning": 26,
+          "reasoning": 27,
           "multimodalGrounded": 22,
           "knowledge": 33,
           "instructionFollowing": 28,
@@ -21423,12 +21423,12 @@
         "external": {
           "coworkerBench": 17.7,
           "shellBench": 33.3,
-          "landmarkArena": 1405,
+          "landmarkArena": 1406,
           "frontierPhysics": 3.6,
           "cookieBench": 87.9,
           "blenderWorldText": 79.2,
           "nytConnections": 92.8,
-          "landingPageArena": 1492,
+          "landingPageArena": 1490,
           "stealthMark": 53.9,
           "maxxBench": 59,
           "secBenchPro": 62.8,
@@ -21467,8 +21467,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 55.13,
-        "upper": 70.45,
+        "lower": 55.12,
+        "upper": 70.44,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -21529,7 +21529,7 @@
         "categoryRanks": {
           "agentic": 35,
           "coding": 39,
-          "reasoning": 68,
+          "reasoning": 69,
           "multimodalGrounded": 44
         },
         "categoryRankingEligible": {
@@ -21586,7 +21586,7 @@
           "critpt": 26.6
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1363
+          "designArenaWebsite": 1362
         },
         "knowledge": {
           "artificialAnalysis": 46.32,
@@ -21698,7 +21698,7 @@
         "categoryRanks": {
           "agentic": 58,
           "coding": 66,
-          "reasoning": 59,
+          "reasoning": 60,
           "knowledge": 61,
           "instructionFollowing": 43,
           "math": 52
@@ -21892,7 +21892,7 @@
         "categoryRanks": {
           "agentic": 49,
           "coding": 19,
-          "reasoning": 48,
+          "reasoning": 49,
           "multimodalGrounded": 48,
           "knowledge": 45
         },
@@ -21971,13 +21971,13 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 81.1,
+      "displayScore": 85,
       "provisionalDisplayScore": 72,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 73.37,
-        "upper": 88.75,
+        "lower": 78.85,
+        "upper": 91.19,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -21985,7 +21985,7 @@
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
-      "overallRank": 10,
+      "overallRank": 7,
       "url": "https://benchlm.ai/models/gemini-helium",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-helium.md",
       "id": 1466,
@@ -22035,10 +22035,11 @@
       "ranking": {
         "rankingEligible": false,
         "verifiedRankingEligible": false,
-        "overallRank": 10,
+        "overallRank": 7,
         "categoryRanks": {
           "agentic": 9,
-          "coding": 15,
+          "coding": 9,
+          "reasoning": 8,
           "multimodalGrounded": 9,
           "knowledge": 7
         },
@@ -22071,7 +22072,8 @@
         "coding": {
           "frontierSweV2": 55.2,
           "frontierCode2": 37,
-          "cursorBench41": 57.4
+          "cursorBench41": 57.4,
+          "bug-hunt-bench": 45
         },
         "reasoning": {},
         "multimodalGrounded": {},
@@ -22159,8 +22161,8 @@
         "categoryRanks": {
           "agentic": 14,
           "coding": 21,
-          "reasoning": 12,
-          "multimodalGrounded": 14,
+          "reasoning": 13,
+          "multimodalGrounded": 15,
           "knowledge": 11,
           "instructionFollowing": 13,
           "math": 13
@@ -22185,7 +22187,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 79.42,
+          "gertLabs": 79.36,
           "terminalBench41": 56.4,
           "aaAutomationBench": 76.1,
           "osWorld21Offline": 77.6,
@@ -22207,7 +22209,7 @@
           "extractBenchPro": 42,
           "extractBenchLlamaIndex": 94.03,
           "chartography": 66.6,
-          "designArenaWebsite": 1354
+          "designArenaWebsite": 1353
         },
         "knowledge": {
           "artificialAnalysis": 54.07,
@@ -22225,7 +22227,7 @@
           "flutterBench": 50,
           "kaggleBenchCad21": 15.4,
           "chartArena": 1586,
-          "fpsArena": 1415,
+          "fpsArena": 1412,
           "medTerm90": 93.1,
           "qualsBench": 1611,
           "landmarkArena": 1609,
@@ -22233,7 +22235,7 @@
           "humanitysFirstExam": 70.5,
           "asciiArena": 1737,
           "pelicanArena": 1838,
-          "landingPageArena": 1447,
+          "landingPageArena": 1449,
           "dayjobHealthcare": 5.6,
           "dayjob": 14,
           "factsMultimodal": 63.1,
@@ -22262,8 +22264,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 45.07,
-        "upper": 64.19,
+        "lower": 45.08,
+        "upper": 64.2,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -22321,7 +22323,7 @@
         "categoryRanks": {
           "agentic": 79,
           "coding": 91,
-          "reasoning": 77,
+          "reasoning": 78,
           "multimodalGrounded": 84,
           "knowledge": 68
         },
@@ -22345,7 +22347,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 43.37,
+          "gertLabs": 43.4,
           "jobBench": 61.8,
           "mcpAtlas": 89.2,
           "hleWithTools": 61,
@@ -22368,7 +22370,7 @@
           "babyVision": 80.2,
           "simpleVqa": 73.6,
           "aaMmmuPro": 80.9,
-          "designArenaWebsite": 1357
+          "designArenaWebsite": 1358
         },
         "knowledge": {
           "aaHle": 43.9,
@@ -22733,7 +22735,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.93,
+          "gertLabs": 57.91,
           "terminalBench41": 14.9,
           "terminalBench21": 88.8,
           "gdpvalAa": 1754,
@@ -22889,7 +22891,7 @@
         "categoryRanks": {
           "agentic": 24,
           "coding": 25,
-          "reasoning": 34,
+          "reasoning": 35,
           "multimodalGrounded": 20,
           "knowledge": 31,
           "instructionFollowing": 21,
@@ -23072,7 +23074,7 @@
         },
         "reasoning": {},
         "multimodalGrounded": {
-          "designArenaWebsite": 1099
+          "designArenaWebsite": 1098
         },
         "knowledge": {
           "gpqa": 77.5,
@@ -23108,8 +23110,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 55.34,
-        "upper": 63.62
+        "lower": 55.33,
+        "upper": 63.61
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -23165,7 +23167,7 @@
         "categoryRanks": {
           "agentic": 72,
           "coding": 63,
-          "reasoning": 66,
+          "reasoning": 67,
           "multimodalGrounded": 64,
           "knowledge": 52,
           "instructionFollowing": 47,
@@ -23375,7 +23377,7 @@
         "categoryRanks": {
           "agentic": 42,
           "coding": 36,
-          "reasoning": 40,
+          "reasoning": 41,
           "multimodalGrounded": 24,
           "knowledge": 38,
           "instructionFollowing": 30,
@@ -23401,7 +23403,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 68.34,
+          "gertLabs": 68.43,
           "terminalBench41": 19.7,
           "frontierBench": 26.49,
           "apexAgents": 57.5,
@@ -23661,7 +23663,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 72.5,
-          "designArenaWebsite": 1207
+          "designArenaWebsite": 1206
         },
         "knowledge": {
           "artificialAnalysis": 23.7,
@@ -24058,8 +24060,8 @@
         "categoryRanks": {
           "agentic": 38,
           "coding": 49,
-          "reasoning": 52,
-          "multimodalGrounded": 52,
+          "reasoning": 53,
+          "multimodalGrounded": 51,
           "knowledge": 44,
           "instructionFollowing": 36,
           "math": 37
@@ -24084,7 +24086,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 55.41,
+          "gertLabs": 55.44,
           "terminalBench41": 41.2,
           "finch": 65.1,
           "b3AgentSecurity": 93,
@@ -24139,7 +24141,7 @@
           "critpt": 19.1
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1328
+          "designArenaWebsite": 1327
         },
         "knowledge": {
           "artificialAnalysis": 31.55,
@@ -24161,14 +24163,14 @@
         },
         "external": {
           "qualsBench": 1337,
-          "landmarkArena": 1455,
+          "landmarkArena": 1456,
           "pelicanArena": 1557,
           "frontierPhysics": 4.2,
           "cookieBench": 80.4,
           "blenderWorldText": 69.7,
           "nytConnections": 74.2,
           "jokeArena": 1549,
-          "landingPageArena": 1473,
+          "landingPageArena": 1475,
           "code2Video": 1496,
           "stealthMark": 48.7,
           "babaIsBench": 96,
@@ -24430,7 +24432,7 @@
         "overallRank": 12,
         "categoryRanks": {
           "agentic": 12,
-          "coding": 11,
+          "coding": 12,
           "knowledge": 15
         },
         "categoryRankingEligible": {
@@ -24572,7 +24574,7 @@
         "categoryRanks": {
           "agentic": 22,
           "coding": 27,
-          "reasoning": 28
+          "reasoning": 29
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -24610,7 +24612,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "aaMmmuPro": 76,
-          "designArenaWebsite": 1348
+          "designArenaWebsite": 1347
         },
         "knowledge": {
           "artificialAnalysis": 40.4,
@@ -24704,7 +24706,7 @@
         "categoryRanks": {
           "agentic": 37,
           "coding": 29,
-          "reasoning": 31,
+          "reasoning": 32,
           "multimodalGrounded": 27,
           "knowledge": 35,
           "multilingual": 15
@@ -24938,7 +24940,7 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 45.36,
+        "lower": 45.34,
         "upper": 64.34,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
@@ -25000,7 +25002,7 @@
         "categoryRanks": {
           "agentic": 78,
           "coding": 93,
-          "reasoning": 87,
+          "reasoning": 88,
           "knowledge": 81,
           "instructionFollowing": 54
         },
@@ -25031,7 +25033,7 @@
           "tau2Bench": 94.2,
           "gdpvalAaNormalized": 31,
           "apexAgentsAa": 2.4,
-          "gertLabs": 44,
+          "gertLabs": 43.95,
           "valsTerminalBench21": 57.3,
           "aaAgenticIndex": 22.67,
           "mazeBench": 0,
@@ -25440,7 +25442,7 @@
         "categoryRanks": {
           "agentic": 20,
           "coding": 30,
-          "reasoning": 38
+          "reasoning": 39
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -25465,7 +25467,7 @@
           "osWorld21": 80,
           "bankerToolBench": 75.5,
           "frontierFinance": 64.1,
-          "aaBriefcaseElo": 1625,
+          "aaBriefcaseElo": 1623,
           "aaAutomationBench": 71.4,
           "aaGdpPdf": 35.6,
           "cweBenchV2": 62.1
@@ -25576,8 +25578,8 @@
         "categoryRanks": {
           "agentic": 62,
           "coding": 55,
-          "reasoning": 85,
-          "multimodalGrounded": 39,
+          "reasoning": 86,
+          "multimodalGrounded": 38,
           "knowledge": 62,
           "instructionFollowing": 72,
           "math": 56
@@ -25602,7 +25604,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 48.47,
+          "gertLabs": 48.46,
           "terminalBench41": 37,
           "terminalBench21": 84.3,
           "toolathlonVerified": 78.4,
@@ -25645,7 +25647,7 @@
           "chartographyWithTools": 78,
           "babyVision": 53.4,
           "mmvu": 80.5,
-          "designArenaWebsite": 1306
+          "designArenaWebsite": 1305
         },
         "knowledge": {
           "valsGpqaDiamond": 86.4,
@@ -25661,7 +25663,7 @@
           "pelicanArena": 1538,
           "cookieBench": 76.9,
           "blenderWorldText": 71.4,
-          "chartArena": 1483,
+          "chartArena": 1484,
           "code2Video": 1467,
           "babaIsBench": 67,
           "maxxBench": 55.1,
@@ -25748,6 +25750,124 @@
       }
     },
     {
+      "slug": "muse-glimmer-1-5-30b",
+      "canonicalModelKey": "muse-glimmer-1-5-30b",
+      "model": "Muse Glimmer 1.5 30B",
+      "creator": "Meta",
+      "sourceType": "Open Weight",
+      "reasoningType": "Reasoning",
+      "contextWindow": "1M+",
+      "contextWindowTokens": 1000000,
+      "displayScore": null,
+      "provisionalDisplayScore": 69,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/muse-glimmer-1-5-30b",
+      "markdownUrl": "https://benchlm.ai/md/models/muse-glimmer-1-5-30b.md",
+      "id": 1471,
+      "releaseDate": "2026-12-18",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "muse-glimmer",
+        "familyName": "Muse Glimmer",
+        "variantType": "1-5-30b",
+        "snapshotLabel": "1.5 30B",
+        "baseFamilyModelKey": "muse-glimmer-30b",
+        "relatedModelKeys": [
+          "muse-glimmer-30b"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 69,
+        "overallScore": 69,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": 69,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": 73.1
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": 73.1
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 2,
+        "verifiedBenchmarkCount": 2,
+        "rankableBenchmarkCount": 2,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {
+          "aaBriefcaseElo": 1545,
+          "aaAutomationBench": 54.7,
+          "aaGdpPdf": 44.4,
+          "aaCyberIndex": 54.8,
+          "aaCweBench": 70.8,
+          "aaDeepsecBench": 15.6,
+          "aaCyberGymE2e": 77.9
+        },
+        "coding": {},
+        "reasoning": {
+          "aaMlcr": 23.3
+        },
+        "multimodalGrounded": {
+          "aaMmmuPro": 80.3
+        },
+        "knowledge": {
+          "aaOmniscienceIndex": -5.9,
+          "omniscienceAccuracy": 20.9,
+          "omniscienceHallucinationRate": 33.9
+        },
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {
+          "frontierMathV2Tiers13": 74.737,
+          "frontierMathV2Tier4": 48.78
+        },
+        "external": {
+          "chessPuzzles": 35,
+          "mysteryGamePuzzles": 17
+        }
+      }
+    },
+    {
       "slug": "grok-4",
       "canonicalModelKey": "grok-4",
       "model": "Grok 4",
@@ -25820,8 +25940,8 @@
         "categoryRanks": {
           "agentic": 151,
           "coding": 110,
-          "reasoning": 75,
-          "multimodalGrounded": 112,
+          "reasoning": 76,
+          "multimodalGrounded": 111,
           "knowledge": 76,
           "multilingual": 49,
           "math": 69
@@ -25962,8 +26082,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 52.12,
-        "upper": 72.86,
+        "lower": 52.11,
+        "upper": 72.85,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -26045,7 +26165,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 50.44,
+          "gertLabs": 50.19,
           "terminalBench41": 16.1,
           "toolathlonVerified": 73.6,
           "automationBench": 52.3,
@@ -26120,8 +26240,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 66.8,
-        "upper": 76
+        "lower": 66.81,
+        "upper": 76.01
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -26177,8 +26297,8 @@
         "categoryRanks": {
           "agentic": 28,
           "coding": 28,
-          "reasoning": 24,
-          "multimodalGrounded": 29,
+          "reasoning": 25,
+          "multimodalGrounded": 31,
           "knowledge": 25,
           "instructionFollowing": 17
         },
@@ -26202,7 +26322,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 65.13,
+          "gertLabs": 65.12,
           "terminalBench41": 47,
           "jobBench": 70.5,
           "financeAgentV2": 56.6,
@@ -26236,7 +26356,7 @@
           "aaMlcr": 22.2
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1426
+          "designArenaWebsite": 1425
         },
         "knowledge": {
           "healthBenchProfessional": 60.5,
@@ -26341,7 +26461,7 @@
         "overallRank": 31,
         "categoryRanks": {
           "agentic": 23,
-          "reasoning": 35,
+          "reasoning": 36,
           "multimodalGrounded": 25,
           "instructionFollowing": 23
         },
@@ -26967,7 +27087,7 @@
         "overallRank": 74,
         "categoryRanks": {
           "coding": 56,
-          "multimodalGrounded": 38,
+          "multimodalGrounded": 39,
           "knowledge": 65,
           "multilingual": 23,
           "instructionFollowing": 50
@@ -27208,7 +27328,7 @@
         "categoryRanks": {
           "agentic": 74,
           "coding": 57,
-          "reasoning": 55,
+          "reasoning": 56,
           "multimodalGrounded": 46,
           "knowledge": 40,
           "multilingual": 24,
@@ -27235,7 +27355,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 47.01,
+          "gertLabs": 46.94,
           "terminalBench41": 12.4,
           "frontierBench": 15.68,
           "terminalBench21": 83.3,
@@ -27269,7 +27389,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 80.4,
-          "designArenaWebsite": 1321
+          "designArenaWebsite": 1320
         },
         "knowledge": {
           "artificialAnalysis": 38.81,
@@ -27291,7 +27411,7 @@
           "gameArenaGo": 898,
           "pelicanArena": 1283,
           "nytConnections": 79.9,
-          "chartArena": 1455,
+          "chartArena": 1460,
           "babaIsBench": 75,
           "chessPuzzles": 35,
           "furnitureAssembly": 22.5,
@@ -27386,8 +27506,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 40.73,
-        "upper": 50.53
+        "lower": 40.72,
+        "upper": 50.54
       },
       "orderingMeaning": "Point-estimate order; an Estimated row with under two source families never ranks above a row within 2 points below it; conditional ranges do not establish rank confidence.",
       "rankingEligible": true,
@@ -27441,7 +27561,7 @@
         "categoryRanks": {
           "agentic": 147,
           "coding": 126,
-          "reasoning": 111,
+          "reasoning": 112,
           "multimodalGrounded": 113,
           "knowledge": 92,
           "instructionFollowing": 97,
@@ -27470,7 +27590,7 @@
           "tau2Bench": 97.7,
           "gdpvalAaNormalized": 29.2,
           "apexAgentsAa": 17,
-          "gertLabs": 21.67,
+          "gertLabs": 21.64,
           "researchClawBench": 12.4,
           "valsTerminalBench21": 41.9,
           "aaAgenticIndex": 17.24,
@@ -27766,8 +27886,8 @@
         "categoryRanks": {
           "agentic": 85,
           "coding": 79,
-          "reasoning": 84,
-          "multimodalGrounded": 72,
+          "reasoning": 85,
+          "multimodalGrounded": 73,
           "knowledge": 58,
           "multilingual": 27,
           "instructionFollowing": 64,
@@ -28271,8 +28391,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 33.24,
-        "upper": 59.06,
+        "lower": 33.27,
+        "upper": 59.07,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -28331,7 +28451,7 @@
         "overallRank": 120,
         "categoryRanks": {
           "agentic": 122,
-          "reasoning": 107
+          "reasoning": 108
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -28535,7 +28655,7 @@
         "overallRank": 181,
         "categoryRanks": {
           "agentic": 181,
-          "reasoning": 98,
+          "reasoning": 99,
           "math": 121
         },
         "categoryRankingEligible": {
@@ -28709,7 +28829,7 @@
         "categoryRanks": {
           "agentic": 51,
           "coding": 50,
-          "reasoning": 61,
+          "reasoning": 62,
           "multimodalGrounded": 40,
           "knowledge": 37,
           "multilingual": 29,
@@ -28813,7 +28933,7 @@
           "pelicanArena": 1460,
           "nytConnections": 68.7,
           "jokeArena": 1469,
-          "chartArena": 1411,
+          "chartArena": 1416,
           "code2Video": 1469,
           "dayjobHealthcare": 1.2,
           "dayjob": 1.2,
@@ -28988,7 +29108,7 @@
           "aaMlcr": 17.8
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1284
+          "designArenaWebsite": 1285
         },
         "knowledge": {
           "gpqaDiamond": 90.6,
@@ -29086,7 +29206,7 @@
         "overallRank": 129,
         "categoryRanks": {
           "agentic": 119,
-          "instructionFollowing": 93
+          "instructionFollowing": 94
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -29250,8 +29370,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 23.99,
-        "upper": 55.19,
+        "lower": 23.98,
+        "upper": 55.2,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -29726,7 +29846,7 @@
         "categoryRanks": {
           "agentic": 57,
           "coding": 64,
-          "reasoning": 51,
+          "reasoning": 52,
           "multimodalGrounded": 41,
           "knowledge": 67,
           "multilingual": 20,
@@ -29934,7 +30054,7 @@
       "reasoningType": "Reasoning",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
-      "displayScore": 48.4,
+      "displayScore": 48.5,
       "provisionalDisplayScore": 64,
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
@@ -30203,7 +30323,7 @@
         "categoryRanks": {
           "agentic": 60,
           "coding": 52,
-          "reasoning": 73,
+          "reasoning": 74,
           "knowledge": 87,
           "math": 57
         },
@@ -30280,8 +30400,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 30.57,
-        "upper": 52.87,
+        "lower": 30.58,
+        "upper": 52.88,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -30341,7 +30461,7 @@
         "categoryRanks": {
           "agentic": 133,
           "coding": 137,
-          "reasoning": 143
+          "reasoning": 144
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -30638,7 +30758,7 @@
         "overallRank": 135,
         "categoryRanks": {
           "agentic": 131,
-          "reasoning": 128,
+          "reasoning": 129,
           "instructionFollowing": 96
         },
         "categoryRankingEligible": {
@@ -30751,7 +30871,7 @@
         "categoryRanks": {
           "agentic": 128,
           "coding": 122,
-          "reasoning": 115,
+          "reasoning": 116,
           "instructionFollowing": 90,
           "math": 81
         },
@@ -30864,7 +30984,7 @@
         "overallRank": 123,
         "categoryRanks": {
           "agentic": 129,
-          "reasoning": 106,
+          "reasoning": 107,
           "multimodalGrounded": 115,
           "knowledge": 113
         },
@@ -31324,7 +31444,7 @@
         "overallRank": 149,
         "categoryRanks": {
           "agentic": 144,
-          "reasoning": 131
+          "reasoning": 132
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -31455,7 +31575,7 @@
         "categoryRanks": {
           "agentic": 36,
           "coding": 35,
-          "reasoning": 42,
+          "reasoning": 43,
           "multimodalGrounded": 28,
           "math": 33
         },
@@ -31494,7 +31614,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 79.4,
-          "designArenaWebsite": 1317
+          "designArenaWebsite": 1319
         },
         "knowledge": {
           "artificialAnalysis": 41.68,
@@ -31591,7 +31711,7 @@
         "categoryRanks": {
           "agentic": 127,
           "coding": 111,
-          "reasoning": 91,
+          "reasoning": 92,
           "multimodalGrounded": 87,
           "knowledge": 84,
           "multilingual": 52,
@@ -31618,7 +31738,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 23.57,
+          "gertLabs": 23.56,
           "terminalBench21": 54,
           "osWorldVerified": 74,
           "gdpvalAa": 1139,
@@ -31666,7 +31786,7 @@
           "asciiArena": 1204,
           "pelicanArena": 1150,
           "nytConnections": 60.4,
-          "chartArena": 1522,
+          "chartArena": 1519,
           "dayjobHealthcare": 0,
           "dayjob": 0,
           "factsMultimodal": 36.1,
@@ -32875,7 +32995,7 @@
         "overallRank": 197,
         "categoryRanks": {
           "agentic": 182,
-          "reasoning": 129
+          "reasoning": 130
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -33061,9 +33181,9 @@
         "verifiedRankingEligible": false,
         "overallRank": 86,
         "categoryRanks": {
-          "agentic": 81,
+          "agentic": 82,
           "coding": 82,
-          "reasoning": 71,
+          "reasoning": 72,
           "knowledge": 90
         },
         "categoryRankingEligible": {
@@ -33354,7 +33474,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 46.33,
+          "gertLabs": 46.24,
           "terminalBench2": 56.9,
           "browseComp": 73.2,
           "hleWithTools": 45.1,
@@ -33929,7 +34049,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 71.44,
+          "gertLabs": 71.42,
           "terminalBench41": 38.8,
           "aaBriefcaseElo": 1657,
           "terminalBench4": 38,
@@ -33993,12 +34113,12 @@
         "external": {
           "coworkerBench": 26,
           "gameArenaGo": 999,
-          "landmarkArena": 1388,
+          "landmarkArena": 1389,
           "pelicanArena": 1241,
           "frontierPhysics": 4.2,
           "nytConnections": 76.8,
           "jokeArena": 1494,
-          "chartArena": 1533,
+          "chartArena": 1535,
           "landingPageArena": 1416,
           "factsMultimodal": 40.9,
           "stealthMark": 44.6,
@@ -34208,7 +34328,7 @@
         "categoryRanks": {
           "agentic": 118,
           "coding": 120,
-          "reasoning": 122,
+          "reasoning": 123,
           "multimodalGrounded": 91
         },
         "categoryRankingEligible": {
@@ -34238,7 +34358,7 @@
           "toolathlon": 49.5,
           "clawEval": 67.1,
           "hleWithTools": 47.2,
-          "gertLabs": 20.58,
+          "gertLabs": 20.61,
           "tau2Bench": 98.5,
           "apexAgentsAa": 14.8,
           "gdpvalAa": 954
@@ -34257,7 +34377,7 @@
           "simpleVqa": 79.2,
           "vStar": 95.3,
           "aaMmmuPro": 75.3,
-          "designArenaWebsite": 1234
+          "designArenaWebsite": 1233
         },
         "knowledge": {
           "artificialAnalysis": 19.48,
@@ -35001,7 +35121,7 @@
         "categoryRanks": {
           "agentic": 163,
           "coding": 146,
-          "reasoning": 118,
+          "reasoning": 119,
           "multimodalGrounded": 122,
           "instructionFollowing": 125
         },
@@ -35339,7 +35459,7 @@
         "overallRank": 171,
         "categoryRanks": {
           "coding": 145,
-          "reasoning": 151,
+          "reasoning": 152,
           "instructionFollowing": 128
         },
         "categoryRankingEligible": {
@@ -36099,7 +36219,7 @@
         "overallRank": 213,
         "categoryRanks": {
           "coding": 184,
-          "reasoning": 165,
+          "reasoning": 166,
           "instructionFollowing": 135
         },
         "categoryRankingEligible": {
@@ -36233,7 +36353,7 @@
         "categoryRanks": {
           "agentic": 27,
           "coding": 41,
-          "reasoning": 36,
+          "reasoning": 37,
           "multimodalGrounded": 23,
           "math": 22
         },
@@ -36401,7 +36521,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "officeQaProV2": 67.9,
-          "designArenaWebsite": 1280
+          "designArenaWebsite": 1277
         },
         "knowledge": {
           "hleNoTools": 46.4,
@@ -36617,7 +36737,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 174,
         "categoryRanks": {
-          "reasoning": 148
+          "reasoning": 149
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -37193,7 +37313,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 17.48,
+          "gertLabs": 17.46,
           "terminalBench21": 70.2,
           "toolathlonVerified": 49.7
         },
@@ -37494,7 +37614,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 160,
         "categoryRanks": {
-          "reasoning": 121,
+          "reasoning": 122,
           "math": 100
         },
         "categoryRankingEligible": {
@@ -37608,8 +37728,8 @@
         "categoryRanks": {
           "agentic": 141,
           "coding": 132,
-          "reasoning": 112,
-          "multimodalGrounded": 90,
+          "reasoning": 113,
+          "multimodalGrounded": 89,
           "knowledge": 85,
           "multilingual": 55,
           "instructionFollowing": 107
@@ -37739,7 +37859,7 @@
         "overallRank": 136,
         "categoryRanks": {
           "coding": 118,
-          "reasoning": 123,
+          "reasoning": 124,
           "knowledge": 93,
           "multilingual": 69,
           "math": 91
@@ -38085,7 +38205,7 @@
         "categoryRanks": {
           "agentic": 134,
           "coding": 133,
-          "reasoning": 141,
+          "reasoning": 142,
           "instructionFollowing": 108,
           "math": 103
         },
@@ -38255,8 +38375,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 25.25,
-        "upper": 48.39,
+        "lower": 25.26,
+        "upper": 48.4,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -38315,7 +38435,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 184,
         "categoryRanks": {
-          "agentic": 168,
+          "agentic": 167,
           "coding": 150,
           "knowledge": 143,
           "instructionFollowing": 116
@@ -38340,7 +38460,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 19.96,
+          "gertLabs": 19.99,
           "tau3Bench": 96,
           "deepSearchQa": 34,
           "valsTerminalBench21": 34.5,
@@ -38399,8 +38519,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 33.96,
-        "upper": 53.54,
+        "lower": 33.95,
+        "upper": 53.53,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -38460,7 +38580,7 @@
         "overallRank": 138,
         "categoryRanks": {
           "coding": 115,
-          "reasoning": 105,
+          "reasoning": 106,
           "knowledge": 123,
           "multilingual": 62,
           "math": 89
@@ -38876,7 +38996,7 @@
         "categoryRanks": {
           "agentic": 112,
           "coding": 108,
-          "reasoning": 104,
+          "reasoning": 105,
           "multimodalGrounded": 110,
           "knowledge": 107,
           "instructionFollowing": 92,
@@ -39275,7 +39395,7 @@
         "overallRank": 165,
         "categoryRanks": {
           "coding": 136,
-          "reasoning": 134
+          "reasoning": 135
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -40162,7 +40282,7 @@
         "overallRank": 172,
         "categoryRanks": {
           "coding": 141,
-          "reasoning": 130,
+          "reasoning": 131,
           "multilingual": 51,
           "instructionFollowing": 122
         },
@@ -40503,8 +40623,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 49.88,
-        "upper": 61.78,
+        "lower": 49.89,
+        "upper": 61.79,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -40562,7 +40682,7 @@
         "categoryRanks": {
           "agentic": 88,
           "coding": 54,
-          "reasoning": 64,
+          "reasoning": 65,
           "multimodalGrounded": 83,
           "knowledge": 105,
           "instructionFollowing": 65,
@@ -40588,7 +40708,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 39.17,
+          "gertLabs": 39.28,
           "terminalBench41": 27.6,
           "finch": 73.3,
           "b3AgentSecurity": 97.1,
@@ -40614,7 +40734,7 @@
           "critpt": 10
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1330
+          "designArenaWebsite": 1328
         },
         "knowledge": {
           "artificialAnalysis": 26.12,
@@ -40745,7 +40865,7 @@
         "overallRank": 107,
         "categoryRanks": {
           "agentic": 104,
-          "reasoning": 108,
+          "reasoning": 109,
           "knowledge": 101
         },
         "categoryRankingEligible": {
@@ -41092,7 +41212,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "multimodalGrounded": 100,
+          "multimodalGrounded": 101,
           "multilingual": 57
         },
         "categoryRankingEligible": {
@@ -41393,8 +41513,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 23.28,
-        "upper": 50.2,
+        "lower": 23.29,
+        "upper": 50.21,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -41451,7 +41571,7 @@
         "overallRank": 185,
         "categoryRanks": {
           "agentic": 156,
-          "reasoning": 163,
+          "reasoning": 164,
           "knowledge": 144,
           "instructionFollowing": 123
         },
@@ -41477,7 +41597,7 @@
         "agentic": {
           "tau2Airline": 88,
           "tau2Bench": 90.1,
-          "gertLabs": 25.5,
+          "gertLabs": 25.51,
           "gdpvalAaNormalized": 0,
           "aaAgenticIndex": 1.16,
           "gdpvalAa": 512
@@ -41582,7 +41702,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 169,
         "categoryRanks": {
-          "reasoning": 140,
+          "reasoning": 141,
           "knowledge": 138
         },
         "categoryRankingEligible": {
@@ -41693,7 +41813,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 178,
         "categoryRanks": {
-          "reasoning": 145
+          "reasoning": 146
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -42463,7 +42583,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 214,
         "categoryRanks": {
-          "agentic": 167,
+          "agentic": 168,
           "coding": 178,
           "knowledge": 151,
           "multilingual": 87,
@@ -42826,7 +42946,7 @@
         "categoryRanks": {
           "agentic": 177,
           "coding": 166,
-          "reasoning": 149,
+          "reasoning": 150,
           "multimodalGrounded": 105,
           "instructionFollowing": 119
         },
@@ -42864,7 +42984,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "parseBenchLlamaIndex": 49.34,
-          "designArenaWebsite": 1164
+          "designArenaWebsite": 1163
         },
         "knowledge": {
           "valsGpqaDiamond": 72.2,
@@ -43028,7 +43148,7 @@
         "categoryRanks": {
           "agentic": 111,
           "coding": 107,
-          "reasoning": 103,
+          "reasoning": 104,
           "multimodalGrounded": 109,
           "knowledge": 106,
           "instructionFollowing": 91,
@@ -43169,7 +43289,7 @@
         "categoryRanks": {
           "agentic": 187,
           "coding": 165,
-          "reasoning": 162,
+          "reasoning": 163,
           "knowledge": 152,
           "multilingual": 80,
           "math": 127
@@ -43353,8 +43473,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 45.55,
-        "upper": 75.09,
+        "lower": 45.52,
+        "upper": 75.06,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -43439,7 +43559,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.76,
+          "gertLabs": 57.57,
           "terminalBench41": 30.6,
           "terminalBench4": 40.9,
           "aaGdpPdf": 22.8,
@@ -43646,7 +43766,7 @@
         "overallRank": 203,
         "categoryRanks": {
           "agentic": 179,
-          "reasoning": 158,
+          "reasoning": 159,
           "instructionFollowing": 130
         },
         "categoryRankingEligible": {
@@ -43795,7 +43915,7 @@
           "aaMlcr": 18.3
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1243
+          "designArenaWebsite": 1244
         },
         "knowledge": {
           "artificialAnalysis": 24.45,
@@ -43990,8 +44110,8 @@
         "categoryRanks": {
           "agentic": 135,
           "coding": 105,
-          "reasoning": 69,
-          "multimodalGrounded": 103,
+          "reasoning": 70,
+          "multimodalGrounded": 102,
           "knowledge": 75,
           "instructionFollowing": 81
         },
@@ -44039,7 +44159,7 @@
           "erqa": 54.1,
           "simpleVqa": 57.4,
           "medXpertQaMm": 65.8,
-          "designArenaWebsite": 1270
+          "designArenaWebsite": 1269
         },
         "knowledge": {
           "gpqaDiamond": 88.5,
@@ -44318,7 +44438,7 @@
         "categoryRanks": {
           "agentic": 165,
           "coding": 148,
-          "reasoning": 127,
+          "reasoning": 128,
           "knowledge": 130,
           "multilingual": 68,
           "instructionFollowing": 110,
@@ -44422,8 +44542,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 19.46,
-        "upper": 45.08,
+        "lower": 19.47,
+        "upper": 45.09,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -44480,7 +44600,7 @@
         "overallRank": 209,
         "categoryRanks": {
           "agentic": 189,
-          "reasoning": 166
+          "reasoning": 167
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -44808,7 +44928,7 @@
           "critpt": 6.3
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1213
+          "designArenaWebsite": 1212
         },
         "knowledge": {
           "gpqaDiamond": 89,
@@ -44906,7 +45026,7 @@
         "overallRank": 157,
         "categoryRanks": {
           "agentic": 157,
-          "reasoning": 110,
+          "reasoning": 111,
           "math": 111
         },
         "categoryRankingEligible": {
@@ -45478,7 +45598,7 @@
         "overallRank": 205,
         "categoryRanks": {
           "coding": 163,
-          "reasoning": 144,
+          "reasoning": 145,
           "knowledge": 150,
           "math": 126
         },
@@ -45796,7 +45916,7 @@
         "categoryRanks": {
           "agentic": 123,
           "coding": 140,
-          "reasoning": 161,
+          "reasoning": 162,
           "knowledge": 136,
           "multilingual": 64,
           "instructionFollowing": 112,
@@ -46289,7 +46409,7 @@
         "overallRank": 195,
         "categoryRanks": {
           "coding": 158,
-          "reasoning": 156,
+          "reasoning": 157,
           "instructionFollowing": 132
         },
         "categoryRankingEligible": {
@@ -46778,7 +46898,7 @@
         "overallRank": 191,
         "categoryRanks": {
           "coding": 156,
-          "reasoning": 152,
+          "reasoning": 153,
           "knowledge": 145,
           "multilingual": 76,
           "math": 120
@@ -48020,7 +48140,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "reasoning": 146
+          "reasoning": 147
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -48140,7 +48260,7 @@
         "overallRank": 196,
         "categoryRanks": {
           "coding": 171,
-          "reasoning": 157,
+          "reasoning": 158,
           "multilingual": 81
         },
         "categoryRankingEligible": {
@@ -48428,7 +48548,7 @@
         "overallRank": 182,
         "categoryRanks": {
           "coding": 153,
-          "reasoning": 136,
+          "reasoning": 137,
           "knowledge": 108,
           "multilingual": 78,
           "math": 106
@@ -48627,8 +48747,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 22.09,
-        "upper": 47.63,
+        "lower": 22.08,
+        "upper": 47.62,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -48710,7 +48830,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 20.34,
+          "gertLabs": 20.33,
           "terminalBench2": 45.8,
           "valsTerminalBench21": 34.1
         },
@@ -49119,7 +49239,7 @@
         "overallRank": 159,
         "categoryRanks": {
           "agentic": 136,
-          "reasoning": 120,
+          "reasoning": 121,
           "instructionFollowing": 115
         },
         "categoryRankingEligible": {
@@ -49502,7 +49622,7 @@
         "overallRank": 204,
         "categoryRanks": {
           "coding": 180,
-          "reasoning": 160,
+          "reasoning": 161,
           "multimodalGrounded": 123,
           "knowledge": 139,
           "multilingual": 83,
@@ -50399,8 +50519,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 20.32,
-        "upper": 43.62,
+        "lower": 20.33,
+        "upper": 43.63,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -50457,7 +50577,7 @@
         "overallRank": 210,
         "categoryRanks": {
           "coding": 144,
-          "reasoning": 168,
+          "reasoning": 169,
           "knowledge": 117,
           "multilingual": 70,
           "math": 107
@@ -51445,7 +51565,7 @@
         "overallRank": 215,
         "categoryRanks": {
           "coding": 185,
-          "reasoning": 159,
+          "reasoning": 160,
           "knowledge": 147,
           "multilingual": 82,
           "instructionFollowing": 138,
@@ -51623,7 +51743,7 @@
         "overallRank": 224,
         "categoryRanks": {
           "coding": 188,
-          "reasoning": 169,
+          "reasoning": 170,
           "knowledge": 159
         },
         "categoryRankingEligible": {
@@ -51660,7 +51780,7 @@
         },
         "multimodalGrounded": {
           "aaMmmuPro": 40.1,
-          "designArenaWebsite": 1009
+          "designArenaWebsite": 1008
         },
         "knowledge": {
           "mmlu": 80.1,
@@ -52465,8 +52585,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 47.18,
-        "upper": 80.22,
+        "lower": 47.17,
+        "upper": 80.23,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -52525,7 +52645,7 @@
         "verifiedRankingEligible": false,
         "overallRank": 46,
         "categoryRanks": {
-          "reasoning": 23
+          "reasoning": 24
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -52823,7 +52943,7 @@
         "overallRank": 168,
         "categoryRanks": {
           "agentic": 161,
-          "reasoning": 126,
+          "reasoning": 127,
           "instructionFollowing": 126
         },
         "categoryRankingEligible": {
@@ -52889,8 +53009,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "supported",
       "scoreInterval90": {
-        "lower": 31.74,
-        "upper": 51.92,
+        "lower": 31.75,
+        "upper": 51.93,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -52951,7 +53071,7 @@
         "categoryRanks": {
           "agentic": 170,
           "coding": 123,
-          "reasoning": 102,
+          "reasoning": 103,
           "multimodalGrounded": 93,
           "knowledge": 125
         },
@@ -53326,8 +53446,8 @@
       "publicRankingMode": "bench-align-v5",
       "evidenceStatus": "estimated",
       "scoreInterval90": {
-        "lower": 20.66,
-        "upper": 52.38,
+        "lower": 20.67,
+        "upper": 52.39,
         "scope": "posterior-calibrated-90-estimated",
         "validatedFutureTruth": false,
         "coverageValidated": false,
@@ -53493,7 +53613,7 @@
         "overallRank": 156,
         "categoryRanks": {
           "coding": 149,
-          "reasoning": 100
+          "reasoning": 101
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -53697,7 +53817,7 @@
         "overallRank": 211,
         "categoryRanks": {
           "coding": 179,
-          "reasoning": 164
+          "reasoning": 165
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -53994,7 +54114,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "reasoning": 147
+          "reasoning": 148
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -54489,7 +54609,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "reasoning": 167,
+          "reasoning": 168,
           "instructionFollowing": 137
         },
         "categoryRankingEligible": {
@@ -55273,7 +55393,7 @@
         "overallRank": 193,
         "categoryRanks": {
           "coding": 176,
-          "reasoning": 153
+          "reasoning": 154
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -58863,7 +58983,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 57.91,
+          "gertLabs": 57.9,
           "terminalBench41": 21.8,
           "terminalBench21": 82,
           "tau2Airline": 66
@@ -59193,7 +59313,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 17.16,
+          "gertLabs": 17.01,
           "terminalBench2": 37.5
         },
         "coding": {
@@ -69455,7 +69575,7 @@
         "categoryRanks": {
           "agentic": 17,
           "coding": 8,
-          "reasoning": 20
+          "reasoning": 21
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -69492,7 +69612,7 @@
           "aaMlcr": 32.2
         },
         "multimodalGrounded": {
-          "designArenaWebsite": 1365
+          "designArenaWebsite": 1360
         },
         "knowledge": {
           "artificialAnalysis": 40.64,
@@ -71184,7 +71304,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "multimodalGrounded": 89
+          "multimodalGrounded": 90
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -71285,7 +71405,7 @@
         "verifiedRankingEligible": false,
         "overallRank": null,
         "categoryRanks": {
-          "multimodalGrounded": 102
+          "multimodalGrounded": 103
         },
         "categoryRankingEligible": {
           "agentic": false,
@@ -71595,7 +71715,7 @@
         "categoryRanks": {
           "agentic": 178,
           "coding": 167,
-          "reasoning": 150,
+          "reasoning": 151,
           "multimodalGrounded": 106,
           "instructionFollowing": 120
         },
@@ -71625,7 +71745,7 @@
         "reasoning": {},
         "multimodalGrounded": {
           "parseBenchLlamaIndex": 51.21,
-          "designArenaWebsite": 1164
+          "designArenaWebsite": 1163
         },
         "knowledge": {},
         "multilingual": {},
@@ -73762,6 +73882,385 @@
       }
     },
     {
+      "slug": "claude-opus-5-6",
+      "canonicalModelKey": "claude-opus-5-6",
+      "model": "Claude Opus 5.6",
+      "creator": "Anthropic",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/claude-opus-5-6",
+      "markdownUrl": "https://benchlm.ai/md/models/claude-opus-5-6.md",
+      "id": 1521,
+      "releaseDate": "2026-12-21",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "claude-opus-5-6",
+        "familyName": "Claude Opus 5.6",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "claude-opus-5-6",
+        "relatedModelKeys": [
+          "claude-opus-5-5"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": "claude-opus-5-5"
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "claude-sonnet-5-6",
+      "canonicalModelKey": "claude-sonnet-5-6",
+      "model": "Claude Sonnet 5.6",
+      "creator": "Anthropic",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/claude-sonnet-5-6",
+      "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-5-6.md",
+      "id": 1522,
+      "releaseDate": "2026-12-21",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "claude-sonnet-5-6",
+        "familyName": "Claude Sonnet 5.6",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "claude-sonnet-5-6",
+        "relatedModelKeys": [
+          "claude-sonnet-5-5"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": "claude-sonnet-5-5"
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "gpt-6-2-cyber",
+      "canonicalModelKey": "gpt-6-2-cyber",
+      "model": "GPT-6.2 Cyber",
+      "creator": "OpenAI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gpt-6-2-cyber",
+      "markdownUrl": "https://benchlm.ai/md/models/gpt-6-2-cyber.md",
+      "id": 1088,
+      "releaseDate": "2026-12-21",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gpt-6-2",
+        "familyName": "GPT-6.2",
+        "variantType": "cyber",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gpt-6-2-astra",
+        "relatedModelKeys": [
+          "gpt-6-cyber",
+          "gpt-6-2-astra"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "gpt-ada",
+      "canonicalModelKey": "gpt-ada",
+      "model": "GPT-Ada",
+      "creator": "OpenAI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Reasoning",
+      "contextWindow": "Not published",
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/gpt-ada",
+      "markdownUrl": "https://benchlm.ai/md/models/gpt-ada.md",
+      "id": 1516,
+      "releaseDate": "2026-12-21",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "gpt-ada",
+        "familyName": "GPT-Ada",
+        "variantType": "base",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "gpt-ada",
+        "relatedModelKeys": [],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "gpt-live-1-2",
       "canonicalModelKey": "gpt-live-1-2",
       "model": "GPT-Live-1.2",
@@ -73944,117 +74443,6 @@
         "reasoning": {},
         "multimodalGrounded": {},
         "knowledge": {},
-        "multilingual": {},
-        "instructionFollowing": {},
-        "math": {}
-      }
-    },
-    {
-      "slug": "muse-glimmer-1-5-30b",
-      "canonicalModelKey": "muse-glimmer-1-5-30b",
-      "model": "Muse Glimmer 1.5 30B",
-      "creator": "Meta",
-      "sourceType": "Open Weight",
-      "reasoningType": "Reasoning",
-      "contextWindow": "1M+",
-      "contextWindowTokens": 1000000,
-      "displayScore": null,
-      "provisionalDisplayScore": 0,
-      "publicRankingMode": "bench-align-v5",
-      "evidenceStatus": null,
-      "scoreInterval90": null,
-      "orderingMeaning": null,
-      "rankingEligible": false,
-      "overallRank": null,
-      "url": "https://benchlm.ai/models/muse-glimmer-1-5-30b",
-      "markdownUrl": "https://benchlm.ai/md/models/muse-glimmer-1-5-30b.md",
-      "id": 1471,
-      "releaseDate": "2026-12-18",
-      "market": null,
-      "isRegional": false,
-      "family": {
-        "familyKey": "muse-glimmer",
-        "familyName": "Muse Glimmer",
-        "variantType": "1-5-30b",
-        "snapshotLabel": "1.5 30B",
-        "baseFamilyModelKey": "muse-glimmer-30b",
-        "relatedModelKeys": [
-          "muse-glimmer-30b"
-        ],
-        "isCanonicalFamilyEntry": false,
-        "supersedesModelKey": null
-      },
-      "scores": {
-        "displayScore": 0,
-        "overallScore": 0,
-        "rawOverallScore": 0,
-        "verifiedDisplayScore": null,
-        "displayCategoryScores": {
-          "agentic": null,
-          "coding": null,
-          "reasoning": null,
-          "multimodalGrounded": null,
-          "knowledge": null,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        },
-        "verifiedDisplayCategoryScores": {
-          "agentic": null,
-          "coding": null,
-          "reasoning": null,
-          "multimodalGrounded": null,
-          "knowledge": null,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        }
-      },
-      "ranking": {
-        "rankingEligible": false,
-        "verifiedRankingEligible": false,
-        "overallRank": null,
-        "categoryRanks": {},
-        "categoryRankingEligible": {
-          "agentic": false,
-          "coding": false,
-          "reasoning": false,
-          "multimodalGrounded": false,
-          "knowledge": false,
-          "multilingual": false,
-          "instructionFollowing": false,
-          "math": false
-        }
-      },
-      "coverage": {
-        "trustedBenchmarkCount": 0,
-        "verifiedBenchmarkCount": 0,
-        "rankableBenchmarkCount": 0,
-        "generatedBenchmarkCount": 0,
-        "scoreConfidence": 1
-      },
-      "benchmarks": {
-        "agentic": {
-          "aaBriefcaseElo": 1545,
-          "aaAutomationBench": 54.7,
-          "aaGdpPdf": 44.4,
-          "aaCyberIndex": 54.8,
-          "aaCweBench": 70.8,
-          "aaDeepsecBench": 15.6,
-          "aaCyberGymE2e": 77.9
-        },
-        "coding": {},
-        "reasoning": {
-          "aaMlcr": 23.3
-        },
-        "multimodalGrounded": {
-          "aaMmmuPro": 80.3
-        },
-        "knowledge": {
-          "aaOmniscienceIndex": -5.9,
-          "omniscienceAccuracy": 20.9,
-          "omniscienceHallucinationRate": 33.9
-        },
         "multilingual": {},
         "instructionFollowing": {},
         "math": {}
@@ -74347,7 +74735,7 @@
           "hermesBench": 73.54
         },
         "coding": {
-          "bug-hunt-bench": 44
+          "bug-hunt-bench": 42.6
         },
         "reasoning": {
           "aaMlcr": 30.6
@@ -74953,6 +75341,497 @@
       }
     },
     {
+      "slug": "jev-1-16",
+      "canonicalModelKey": "jev-1-16",
+      "model": "Jev 1.16",
+      "creator": "TypeSafe AI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Unspecified",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/jev-1-16",
+      "markdownUrl": "https://benchlm.ai/md/models/jev-1-16.md",
+      "id": 1515,
+      "releaseDate": "2026-12-16",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "jev-1-16",
+        "familyName": "Jev 1.16",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "jev-1-16",
+        "relatedModelKeys": [
+          "jev-1-14",
+          "jev-1-13-0"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {
+          "aaDecisionIndexV2": 73.3
+        }
+      }
+    },
+    {
+      "slug": "voxtral-mini-transcribe-3-1",
+      "canonicalModelKey": "voxtral-mini-transcribe-3-1",
+      "model": "Voxtral Mini Transcribe 3.1",
+      "creator": "Mistral AI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/voxtral-mini-transcribe-3-1",
+      "markdownUrl": "https://benchlm.ai/md/models/voxtral-mini-transcribe-3-1.md",
+      "id": 1517,
+      "releaseDate": "2026-12-16",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "voxtral-mini-transcribe-3",
+        "familyName": "Voxtral Mini Transcribe 3",
+        "variantType": "3-1",
+        "snapshotLabel": "3.1",
+        "baseFamilyModelKey": "voxtral-mini-transcribe-3",
+        "relatedModelKeys": [
+          "voxtral-mini-transcribe-3",
+          "voxtral-mini-transcribe-realtime-3-1",
+          "voxtral-small-transcribe-3-1",
+          "voxtral-mini-tts-3-1"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "voxtral-mini-transcribe-realtime-3-1",
+      "canonicalModelKey": "voxtral-mini-transcribe-realtime-3-1",
+      "model": "Voxtral Mini Transcribe Realtime 3.1",
+      "creator": "Mistral AI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/voxtral-mini-transcribe-realtime-3-1",
+      "markdownUrl": "https://benchlm.ai/md/models/voxtral-mini-transcribe-realtime-3-1.md",
+      "id": 1518,
+      "releaseDate": "2026-12-16",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "voxtral-mini-transcribe-realtime-3",
+        "familyName": "Voxtral Mini Transcribe Realtime 3",
+        "variantType": "3-1",
+        "snapshotLabel": "3.1",
+        "baseFamilyModelKey": "voxtral-mini-transcribe-realtime-3",
+        "relatedModelKeys": [
+          "voxtral-mini-transcribe-realtime-3",
+          "voxtral-mini-transcribe-3-1",
+          "voxtral-small-transcribe-3-1",
+          "voxtral-mini-tts-3-1"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "voxtral-mini-tts-3-1",
+      "canonicalModelKey": "voxtral-mini-tts-3-1",
+      "model": "Voxtral Mini TTS 3.1",
+      "creator": "Mistral AI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "Not published",
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/voxtral-mini-tts-3-1",
+      "markdownUrl": "https://benchlm.ai/md/models/voxtral-mini-tts-3-1.md",
+      "id": 1520,
+      "releaseDate": "2026-12-16",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "voxtral-tts-3",
+        "familyName": "Voxtral TTS 3",
+        "variantType": "3-1",
+        "snapshotLabel": "3.1",
+        "baseFamilyModelKey": "voxtral-tts-3",
+        "relatedModelKeys": [
+          "voxtral-tts-3",
+          "voxtral-mini-transcribe-3-1",
+          "voxtral-mini-transcribe-realtime-3-1",
+          "voxtral-small-transcribe-3-1"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
+      "slug": "voxtral-small-transcribe-3-1",
+      "canonicalModelKey": "voxtral-small-transcribe-3-1",
+      "model": "Voxtral Small Transcribe 3.1",
+      "creator": "Mistral AI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/voxtral-small-transcribe-3-1",
+      "markdownUrl": "https://benchlm.ai/md/models/voxtral-small-transcribe-3-1.md",
+      "id": 1519,
+      "releaseDate": "2026-12-16",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "voxtral-small-transcribe-3",
+        "familyName": "Voxtral Small Transcribe 3",
+        "variantType": "3-1",
+        "snapshotLabel": "3.1",
+        "baseFamilyModelKey": "voxtral-small-transcribe-3",
+        "relatedModelKeys": [
+          "voxtral-small-transcribe-3",
+          "voxtral-mini-transcribe-3-1",
+          "voxtral-mini-transcribe-realtime-3-1",
+          "voxtral-mini-tts-3-1"
+        ],
+        "isCanonicalFamilyEntry": false,
+        "supersedesModelKey": null
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {}
+      }
+    },
+    {
       "slug": "gemini-decision-2",
       "canonicalModelKey": "gemini-decision-2",
       "model": "Gemini Decision 2",
@@ -75239,6 +76118,106 @@
         "instructionFollowing": {},
         "math": {},
         "external": {}
+      }
+    },
+    {
+      "slug": "liquid-d1-3",
+      "canonicalModelKey": "liquid-d1-3",
+      "model": "d1.3",
+      "creator": "Liquid AI",
+      "sourceType": "Proprietary",
+      "reasoningType": "Non-Reasoning",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "displayScore": null,
+      "provisionalDisplayScore": 0,
+      "publicRankingMode": "bench-align-v5",
+      "evidenceStatus": null,
+      "scoreInterval90": null,
+      "orderingMeaning": null,
+      "rankingEligible": false,
+      "overallRank": null,
+      "url": "https://benchlm.ai/models/liquid-d1-3",
+      "markdownUrl": "https://benchlm.ai/md/models/liquid-d1-3.md",
+      "id": 1514,
+      "releaseDate": "2026-12-11",
+      "market": null,
+      "isRegional": false,
+      "family": {
+        "familyKey": "liquid-d1-3",
+        "familyName": "d1.3",
+        "variantType": "decision-system",
+        "snapshotLabel": null,
+        "baseFamilyModelKey": "liquid-d1-3",
+        "relatedModelKeys": [
+          "liquid-d1-3-ultra",
+          "liquid-d1-2",
+          "liquid-d1-2-ultra"
+        ],
+        "isCanonicalFamilyEntry": true,
+        "supersedesModelKey": "liquid-d1-2"
+      },
+      "scores": {
+        "displayScore": 0,
+        "overallScore": 0,
+        "rawOverallScore": 0,
+        "verifiedDisplayScore": null,
+        "displayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        },
+        "verifiedDisplayCategoryScores": {
+          "agentic": null,
+          "coding": null,
+          "reasoning": null,
+          "multimodalGrounded": null,
+          "knowledge": null,
+          "multilingual": null,
+          "instructionFollowing": null,
+          "math": null
+        }
+      },
+      "ranking": {
+        "rankingEligible": false,
+        "verifiedRankingEligible": false,
+        "overallRank": null,
+        "categoryRanks": {},
+        "categoryRankingEligible": {
+          "agentic": false,
+          "coding": false,
+          "reasoning": false,
+          "multimodalGrounded": false,
+          "knowledge": false,
+          "multilingual": false,
+          "instructionFollowing": false,
+          "math": false
+        }
+      },
+      "coverage": {
+        "trustedBenchmarkCount": 0,
+        "verifiedBenchmarkCount": 0,
+        "rankableBenchmarkCount": 0,
+        "generatedBenchmarkCount": 0,
+        "scoreConfidence": 1
+      },
+      "benchmarks": {
+        "agentic": {},
+        "coding": {},
+        "reasoning": {},
+        "multimodalGrounded": {},
+        "knowledge": {},
+        "multilingual": {},
+        "instructionFollowing": {},
+        "math": {},
+        "external": {
+          "aaDecisionIndexV2": 74.7
+        }
       }
     },
     {
@@ -102310,7 +103289,7 @@
       },
       "benchmarks": {
         "agentic": {
-          "gertLabs": 26.84
+          "gertLabs": 26.79
         },
         "coding": {},
         "reasoning": {},
@@ -124007,102 +124986,6 @@
           "retrievedAt": "2026-10-01"
         }
       ]
-    },
-    {
-      "slug": "gpt-6-2-cyber",
-      "canonicalModelKey": "gpt-6-2-cyber",
-      "model": "GPT-6.2 Cyber",
-      "creator": "OpenAI",
-      "sourceType": "Proprietary",
-      "reasoningType": "Unspecified",
-      "contextWindow": null,
-      "contextWindowTokens": 0,
-      "displayScore": null,
-      "provisionalDisplayScore": 0,
-      "publicRankingMode": "bench-align-v5",
-      "evidenceStatus": null,
-      "scoreInterval90": null,
-      "orderingMeaning": null,
-      "rankingEligible": false,
-      "overallRank": null,
-      "url": "https://benchlm.ai/models/gpt-6-2-cyber",
-      "markdownUrl": "https://benchlm.ai/md/models/gpt-6-2-cyber.md",
-      "id": 1088,
-      "releaseDate": null,
-      "market": null,
-      "isRegional": false,
-      "family": {
-        "familyKey": "gpt-6-2",
-        "familyName": "GPT-6.2",
-        "variantType": "cyber",
-        "snapshotLabel": null,
-        "baseFamilyModelKey": "gpt-6-2-astra",
-        "relatedModelKeys": [
-          "gpt-6-cyber",
-          "gpt-6-2-astra"
-        ],
-        "isCanonicalFamilyEntry": false,
-        "supersedesModelKey": null
-      },
-      "scores": {
-        "displayScore": 0,
-        "overallScore": 0,
-        "rawOverallScore": 0,
-        "verifiedDisplayScore": null,
-        "displayCategoryScores": {
-          "agentic": null,
-          "coding": null,
-          "reasoning": null,
-          "multimodalGrounded": null,
-          "knowledge": null,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        },
-        "verifiedDisplayCategoryScores": {
-          "agentic": null,
-          "coding": null,
-          "reasoning": null,
-          "multimodalGrounded": null,
-          "knowledge": null,
-          "multilingual": null,
-          "instructionFollowing": null,
-          "math": null
-        }
-      },
-      "ranking": {
-        "rankingEligible": false,
-        "verifiedRankingEligible": false,
-        "overallRank": null,
-        "categoryRanks": {},
-        "categoryRankingEligible": {
-          "agentic": false,
-          "coding": false,
-          "reasoning": false,
-          "multimodalGrounded": false,
-          "knowledge": false,
-          "multilingual": false,
-          "instructionFollowing": false,
-          "math": false
-        }
-      },
-      "coverage": {
-        "trustedBenchmarkCount": 0,
-        "verifiedBenchmarkCount": 0,
-        "rankableBenchmarkCount": 0,
-        "generatedBenchmarkCount": 0,
-        "scoreConfidence": 1
-      },
-      "benchmarks": {
-        "agentic": {},
-        "coding": {},
-        "reasoning": {},
-        "multimodalGrounded": {},
-        "knowledge": {},
-        "multilingual": {},
-        "instructionFollowing": {},
-        "math": {}
-      }
     },
     {
       "slug": "native-belebele-gpt3-5-turbo-unk-zero-shot",
@@ -157575,5 +158458,5 @@
       }
     }
   ],
-  "dataVersion": "sha256:71636aad6bdcbb1d9c9a4e033d601bb9a7de194ce26fa2109496be4ef909c924"
+  "dataVersion": "sha256:fe30c8dbd5b1140194337370d43c9b3a3e3f86d861c31cc9a5d114b22feddc59"
 }

@@ -8,16 +8,16 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-20T18:15:32.247Z",
-  "sourceLastUpdated": "December 20, 2026",
+  "generatedAt": "2026-12-21T22:32:40.301Z",
+  "sourceLastUpdated": "December 21, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
     "src/data/pricingSupplemental.js"
   ],
   "manifestUrl": "https://benchlm.ai/data/manifest.json",
   "counts": {
-    "pricedRows": 974,
-    "numericPricingRows": 451
+    "pricedRows": 978,
+    "numericPricingRows": 455
   },
   "items": [
     {
@@ -2453,10 +2453,33 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 82.5,
-      "overallRank": 8,
+      "overallRank": 9,
       "scorePerOutputDollar": 4.125,
       "url": "https://benchlm.ai/models/claude-opus-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-5-5.md"
+    },
+    {
+      "canonicalModelKey": "claude-opus-5-6",
+      "slug": "claude-opus-5-6",
+      "model": "Claude Opus 5.6",
+      "creator": "Anthropic",
+      "sourceType": "Proprietary",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "inputPrice": 4,
+      "outputPrice": 20,
+      "cachedInputPrice": 0.2,
+      "trainingPrice": null,
+      "note": "Claude API standard rates per million tokens. Cache writes cost $5 for five minutes or $8 for one hour. Batch input and output cost 50% less.",
+      "sourceUrl": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+      "priceCheckedAt": "2026-12-21",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/claude-opus-5-6",
+      "markdownUrl": "https://benchlm.ai/md/models/claude-opus-5-6.md"
     },
     {
       "canonicalModelKey": "claude-sonnet-4-5",
@@ -2549,6 +2572,29 @@
       "scorePerOutputDollar": 7.75,
       "url": "https://benchlm.ai/models/claude-sonnet-5-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-5-5.md"
+    },
+    {
+      "canonicalModelKey": "claude-sonnet-5-6",
+      "slug": "claude-sonnet-5-6",
+      "model": "Claude Sonnet 5.6",
+      "creator": "Anthropic",
+      "sourceType": "Proprietary",
+      "contextWindow": "1M",
+      "contextWindowTokens": 1000000,
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "cachedInputPrice": 0.1,
+      "trainingPrice": null,
+      "note": "Claude API standard rates per million tokens. Cache writes cost $2.50 for five minutes or $4 for one hour. Batch input and output cost 50% less.",
+      "sourceUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview",
+      "priceCheckedAt": "2026-12-21",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/claude-sonnet-5-6",
+      "markdownUrl": "https://benchlm.ai/md/models/claude-sonnet-5-6.md"
     },
     {
       "canonicalModelKey": "native-judgebench-claude-3-5-sonnet-solver",
@@ -3239,6 +3285,29 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/liquid-d1-2-ultra",
       "markdownUrl": "https://benchlm.ai/md/models/liquid-d1-2-ultra.md"
+    },
+    {
+      "canonicalModelKey": "liquid-d1-3",
+      "slug": "liquid-d1-3",
+      "model": "d1.3",
+      "creator": "Liquid AI",
+      "sourceType": "Proprietary",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "inputPrice": 0.02,
+      "outputPrice": 0,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Liquid AI lists d1.3 at $0.02 per million input tokens and $0.00 for output on its pricing page, the same rate as d1.2. No cached-input rate is published.",
+      "sourceUrl": "https://www.liquid.ai/pricing",
+      "priceCheckedAt": "2026-12-21",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/liquid-d1-3",
+      "markdownUrl": "https://benchlm.ai/md/models/liquid-d1-3.md"
     },
     {
       "canonicalModelKey": "liquid-d1-3-ultra",
@@ -5902,9 +5971,9 @@
       "priceCheckedAt": "2026-12-18",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 81.1,
-      "overallRank": 10,
-      "scorePerOutputDollar": 10.813,
+      "displayScore": 85,
+      "overallRank": 7,
+      "scorePerOutputDollar": 11.333,
       "url": "https://benchlm.ai/models/gemini-helium",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-helium.md"
     },
@@ -7766,7 +7835,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 83.7,
-      "overallRank": 7,
+      "overallRank": 8,
       "scorePerOutputDollar": 1.674,
       "url": "https://benchlm.ai/models/gpt-6-astra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-astra.md"
@@ -7881,7 +7950,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 81.1,
-      "overallRank": 9,
+      "overallRank": 10,
       "scorePerOutputDollar": 8.11,
       "url": "https://benchlm.ai/models/gpt-6-1-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-1-sol.md"
@@ -10208,6 +10277,29 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/jev-1-14",
       "markdownUrl": "https://benchlm.ai/md/models/jev-1-14.md"
+    },
+    {
+      "canonicalModelKey": "jev-1-16",
+      "slug": "jev-1-16",
+      "model": "Jev 1.16",
+      "creator": "TypeSafe AI",
+      "sourceType": "Proprietary",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "inputPrice": 0.042,
+      "outputPrice": 0,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Regular price recorded: $0.042 per million input tokens, output free, the same rate as Jev 1.14. TypeSafe takes 50% off Jev 1.16 usage ($0.021 per million) through December 31, 2026 (UTC), with the standard rate from January 1, 2027, and charges a 10% premium on its US-only endpoint.",
+      "sourceUrl": "https://docs.typesafe.ai/models",
+      "priceCheckedAt": "2026-12-21",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/jev-1-16",
+      "markdownUrl": "https://benchlm.ai/md/models/jev-1-16.md"
     },
     {
       "canonicalModelKey": "jev-qwen3-5-9b-base-nvfp4",
@@ -14159,7 +14251,7 @@
       "priceCheckedAt": null,
       "hasNumericPricing": false,
       "isFreePricing": false,
-      "displayScore": 48.4,
+      "displayScore": 48.5,
       "overallRank": 111,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/mimo-v2-5",
@@ -20415,9 +20507,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 62.8,
+      "displayScore": 62.9,
       "overallRank": 52,
-      "scorePerOutputDollar": 23.259,
+      "scorePerOutputDollar": 23.296,
       "url": "https://benchlm.ai/models/step-5-preview",
       "markdownUrl": "https://benchlm.ai/md/models/step-5-preview.md"
     },
@@ -22423,5 +22515,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:bd11e95158fe67cc96fc787e082f8ca433047cbeeb12e06b30e1dc18f553dfd2"
+  "dataVersion": "sha256:1e4e97782b93d2f7f87faf26462f21a0f320c57cb828bf6a61aaeb8316df40d7"
 }
