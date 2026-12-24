@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-23T01:47:54.531Z",
+  "generatedAt": "2026-12-23T21:20:40.287Z",
   "sourceLastUpdated": "December 22, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -2337,9 +2337,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 54.3,
-      "overallRank": 88,
-      "scorePerOutputDollar": 2.172,
+      "displayScore": 54.4,
+      "overallRank": 87,
+      "scorePerOutputDollar": 2.176,
       "url": "https://benchlm.ai/models/claude-opus-4-5",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-5.md"
     },
@@ -2407,7 +2407,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 66.4,
-      "overallRank": 40,
+      "overallRank": 39,
       "scorePerOutputDollar": 2.656,
       "url": "https://benchlm.ai/models/claude-opus-4-8",
       "markdownUrl": "https://benchlm.ai/md/models/claude-opus-4-8.md"
@@ -3925,7 +3925,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.3,
-      "overallRank": 133,
+      "overallRank": 134,
       "scorePerOutputDollar": 20.228,
       "url": "https://benchlm.ai/models/deepseek-r1",
       "markdownUrl": "https://benchlm.ai/md/models/deepseek-r1.md"
@@ -5442,9 +5442,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 60.4,
+      "displayScore": 60.3,
       "overallRank": 63,
-      "scorePerOutputDollar": 5.033,
+      "scorePerOutputDollar": 5.025,
       "url": "https://benchlm.ai/models/gemini-3-pro",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-pro.md"
     },
@@ -5650,7 +5650,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 66.6,
-      "overallRank": 37,
+      "overallRank": 38,
       "scorePerOutputDollar": 17.76,
       "url": "https://benchlm.ai/models/gemini-3-7-flash",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-3-7-flash.md"
@@ -5971,9 +5971,9 @@
       "priceCheckedAt": "2026-12-18",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 85,
-      "overallRank": 7,
-      "scorePerOutputDollar": 11.333,
+      "displayScore": 85.7,
+      "overallRank": 6,
+      "scorePerOutputDollar": 11.427,
       "url": "https://benchlm.ai/models/gemini-helium",
       "markdownUrl": "https://benchlm.ai/md/models/gemini-helium.md"
     },
@@ -6063,7 +6063,7 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 33.6,
+      "displayScore": 33.5,
       "overallRank": 205,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/gemma-3-27b",
@@ -6523,9 +6523,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 39.7,
+      "displayScore": 39.6,
       "overallRank": 178,
-      "scorePerOutputDollar": 36.091,
+      "scorePerOutputDollar": 36,
       "url": "https://benchlm.ai/models/glm-4-5-air",
       "markdownUrl": "https://benchlm.ai/md/models/glm-4-5-air.md"
     },
@@ -6593,7 +6593,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 45.6,
-      "overallRank": 125,
+      "overallRank": 124,
       "scorePerOutputDollar": 14.25,
       "url": "https://benchlm.ai/models/glm-5",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5.md"
@@ -6718,7 +6718,7 @@
       "slug": "glm-5-4",
       "model": "GLM-5.4",
       "creator": "Z.AI",
-      "sourceType": "Proprietary",
+      "sourceType": "Open Weight",
       "contextWindow": "1M",
       "contextWindowTokens": 1000000,
       "inputPrice": 1.4,
@@ -7329,7 +7329,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 41.8,
-      "overallRank": 152,
+      "overallRank": 153,
       "scorePerOutputDollar": 20.9,
       "url": "https://benchlm.ai/models/gpt-5-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-mini.md"
@@ -7628,7 +7628,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 102,
+      "overallRank": 103,
       "scorePerOutputDollar": 11.089,
       "url": "https://benchlm.ai/models/gpt-5-4-mini",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-4-mini.md"
@@ -7765,9 +7765,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 61,
+      "displayScore": 60.9,
       "overallRank": 59,
-      "scorePerOutputDollar": 50.833,
+      "scorePerOutputDollar": 50.75,
       "url": "https://benchlm.ai/models/gpt-5-6-luna",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-6-luna.md"
     },
@@ -7812,7 +7812,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 66.4,
-      "overallRank": 39,
+      "overallRank": 40,
       "scorePerOutputDollar": 5.533,
       "url": "https://benchlm.ai/models/gpt-5-6-terra",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-5-6-terra.md"
@@ -7880,9 +7880,9 @@
       "priceCheckedAt": "2026-09-30",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 61.3,
+      "displayScore": 61.2,
       "overallRank": 56,
-      "scorePerOutputDollar": 122.6,
+      "scorePerOutputDollar": 122.4,
       "url": "https://benchlm.ai/models/gpt-6-luna",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-luna.md"
     },
@@ -8019,7 +8019,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 85.4,
-      "overallRank": 6,
+      "overallRank": 7,
       "scorePerOutputDollar": 8.54,
       "url": "https://benchlm.ai/models/gpt-6-2-sol",
       "markdownUrl": "https://benchlm.ai/md/models/gpt-6-2-sol.md"
@@ -8456,7 +8456,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 49.9,
-      "overallRank": 103,
+      "overallRank": 104,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/grok-4",
       "markdownUrl": "https://benchlm.ai/md/models/grok-4.md"
@@ -9306,8 +9306,8 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 49.9,
-      "overallRank": 104,
+      "displayScore": 50.1,
+      "overallRank": 102,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/hy3",
       "markdownUrl": "https://benchlm.ai/md/models/hy3.md"
@@ -11308,7 +11308,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 54.4,
-      "overallRank": 87,
+      "overallRank": 89,
       "scorePerOutputDollar": 13.6,
       "url": "https://benchlm.ai/models/kimi-2-6",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-2-6.md"
@@ -11354,7 +11354,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 44.3,
-      "overallRank": 134,
+      "overallRank": 133,
       "scorePerOutputDollar": 14.767,
       "url": "https://benchlm.ai/models/kimi-k2-5",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-k2-5.md"
@@ -11422,9 +11422,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 70.3,
+      "displayScore": 70.2,
       "overallRank": 29,
-      "scorePerOutputDollar": 7.03,
+      "scorePerOutputDollar": 7.02,
       "url": "https://benchlm.ai/models/kimi-3-1-pro",
       "markdownUrl": "https://benchlm.ai/md/models/kimi-3-1-pro.md"
     },
@@ -12504,7 +12504,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 66.6,
-      "overallRank": 38,
+      "overallRank": 37,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ling-3-1-flash",
       "markdownUrl": "https://benchlm.ai/md/models/ling-3-1-flash.md"
@@ -14711,9 +14711,9 @@
       "priceCheckedAt": "2026-12-03",
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 71.1,
+      "displayScore": 71.2,
       "overallRank": 24,
-      "scorePerOutputDollar": 22.935,
+      "scorePerOutputDollar": 22.968,
       "url": "https://benchlm.ai/models/minimax-m4",
       "markdownUrl": "https://benchlm.ai/md/models/minimax-m4.md"
     },
@@ -15056,9 +15056,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 41.8,
-      "overallRank": 153,
-      "scorePerOutputDollar": 5.573,
+      "displayScore": 41.9,
+      "overallRank": 152,
+      "scorePerOutputDollar": 5.587,
       "url": "https://benchlm.ai/models/mistral-medium-3-5-128b",
       "markdownUrl": "https://benchlm.ai/md/models/mistral-medium-3-5-128b.md"
     },
@@ -17058,7 +17058,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 35.7,
-      "overallRank": 189,
+      "overallRank": 188,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ornith-1-5-9b",
       "markdownUrl": "https://benchlm.ai/md/models/ornith-1-5-9b.md"
@@ -18392,7 +18392,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 35.7,
-      "overallRank": 188,
+      "overallRank": 189,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-5-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-5-35b-a3b.md"
@@ -18530,7 +18530,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 58.3,
-      "overallRank": 73,
+      "overallRank": 74,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-7-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-7-max.md"
@@ -18668,7 +18668,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 58.3,
-      "overallRank": 74,
+      "overallRank": 73,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-omni-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-omni-flash.md"
@@ -21083,7 +21083,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 45.6,
-      "overallRank": 124,
+      "overallRank": 125,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/ternary-bonsai-2-27b",
       "markdownUrl": "https://benchlm.ai/md/models/ternary-bonsai-2-27b.md"
@@ -22538,5 +22538,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:359c64427d90f9f07d4197c76fd6094fa3d7bafafbb8524c6b1dee05ce4797de"
+  "dataVersion": "sha256:7332c58b4394669af37de757ffddd4b65c2dc1b6c64a3cfc64b6d6934a1fbc17"
 }
