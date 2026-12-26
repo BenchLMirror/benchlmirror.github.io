@@ -8,16 +8,16 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-24T16:31:54.142Z",
-  "sourceLastUpdated": "December 24, 2026",
+  "generatedAt": "2026-12-26T01:52:52.718Z",
+  "sourceLastUpdated": "December 25, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
     "src/data/pricingSupplemental.js"
   ],
   "manifestUrl": "https://benchlm.ai/data/manifest.json",
   "counts": {
-    "pricedRows": 979,
-    "numericPricingRows": 457
+    "pricedRows": 982,
+    "numericPricingRows": 458
   },
   "items": [
     {
@@ -245,7 +245,7 @@
       "hasNumericPricing": true,
       "isFreePricing": false,
       "displayScore": 70.3,
-      "overallRank": 27,
+      "overallRank": 26,
       "scorePerOutputDollar": 23.433,
       "url": "https://benchlm.ai/models/amazon-ergo",
       "markdownUrl": "https://benchlm.ai/md/models/amazon-ergo.md"
@@ -4448,7 +4448,7 @@
       "outputPrice": 0,
       "cachedInputPrice": null,
       "trainingPrice": null,
-      "note": "Nace.AI bills drex-max-v2 at $0.035 per million input tokens, with no per-request or per-question fee. Image tokens count as input. Output is not billed. drex-latest points to it.",
+      "note": "Nace.AI bills drex-max-v2 at $0.035 per million input tokens, with no per-request or per-question fee. Image tokens count as input. Output is not billed. Pin drex-max-v2 for this version; the rolling default moved to v2.5 on December 24.",
       "sourceUrl": "https://console.nace.ai/docs/drex/reference/pricing",
       "priceCheckedAt": "2026-12-23",
       "hasNumericPricing": true,
@@ -4458,6 +4458,29 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/drex-max-v2",
       "markdownUrl": "https://benchlm.ai/md/models/drex-max-v2.md"
+    },
+    {
+      "canonicalModelKey": "drex-max-v2-5",
+      "slug": "drex-max-v2-5",
+      "model": "Drex Max v2.5",
+      "creator": "Nace.AI",
+      "sourceType": "Proprietary",
+      "contextWindow": "262K",
+      "contextWindowTokens": 262000,
+      "inputPrice": 0.035,
+      "outputPrice": 0,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Nace.AI bills drex-max-v2.5 at $0.035 per million input tokens, with no per-request or per-question fee. Image tokens count as input. Output is not billed. drex-latest points to it.",
+      "sourceUrl": "https://console.nace.ai/docs/drex/reference/pricing",
+      "priceCheckedAt": "2026-12-25",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/drex-max-v2-5",
+      "markdownUrl": "https://benchlm.ai/md/models/drex-max-v2-5.md"
     },
     {
       "canonicalModelKey": "drex-v1-5",
@@ -6708,7 +6731,7 @@
       "hasNumericPricing": true,
       "isFreePricing": true,
       "displayScore": 57.8,
-      "overallRank": 75,
+      "overallRank": 76,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/glm-5-3-flash",
       "markdownUrl": "https://benchlm.ai/md/models/glm-5-3-flash.md"
@@ -18530,7 +18553,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 58.3,
-      "overallRank": 74,
+      "overallRank": 75,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-7-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-7-max.md"
@@ -18668,7 +18691,7 @@
       "hasNumericPricing": false,
       "isFreePricing": false,
       "displayScore": 58.3,
-      "overallRank": 73,
+      "overallRank": 74,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen3-8-omni-flash",
       "markdownUrl": "https://benchlm.ai/md/models/qwen3-8-omni-flash.md"
@@ -18736,9 +18759,9 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": false,
-      "displayScore": 70.4,
-      "overallRank": 26,
-      "scorePerOutputDollar": 15.644,
+      "displayScore": 70.2,
+      "overallRank": 27,
+      "scorePerOutputDollar": 15.6,
       "url": "https://benchlm.ai/models/qwen4-max",
       "markdownUrl": "https://benchlm.ai/md/models/qwen4-max.md"
     },
@@ -18759,8 +18782,8 @@
       "priceCheckedAt": null,
       "hasNumericPricing": true,
       "isFreePricing": true,
-      "displayScore": 57.7,
-      "overallRank": 76,
+      "displayScore": 58.4,
+      "overallRank": 73,
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/qwen4-35b-a3b",
       "markdownUrl": "https://benchlm.ai/md/models/qwen4-35b-a3b.md"
@@ -22032,6 +22055,29 @@
       "markdownUrl": "https://benchlm.ai/md/models/voxtral-mini-transcribe-3.md"
     },
     {
+      "canonicalModelKey": "voxtral-mini-transcribe-3-1",
+      "slug": "voxtral-mini-transcribe-3-1",
+      "model": "Voxtral Mini Transcribe 3.1",
+      "creator": "Mistral AI",
+      "sourceType": "Proprietary",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "inputPrice": null,
+      "outputPrice": null,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Mistral lists Voxtral Mini Transcribe 3.1 at $0.0035 per minute of audio. This audio-duration rate has no comparable text-token input/output pair.",
+      "sourceUrl": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+      "priceCheckedAt": null,
+      "hasNumericPricing": false,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/voxtral-mini-transcribe-3-1",
+      "markdownUrl": "https://benchlm.ai/md/models/voxtral-mini-transcribe-3-1.md"
+    },
+    {
       "canonicalModelKey": "voxtral-mini-transcribe-realtime-3",
       "slug": "voxtral-mini-transcribe-realtime-3",
       "model": "Voxtral Mini Transcribe Realtime 3",
@@ -22076,6 +22122,29 @@
       "scorePerOutputDollar": null,
       "url": "https://benchlm.ai/models/voxtral-small-transcribe-3",
       "markdownUrl": "https://benchlm.ai/md/models/voxtral-small-transcribe-3.md"
+    },
+    {
+      "canonicalModelKey": "voxtral-small-transcribe-3-1",
+      "slug": "voxtral-small-transcribe-3-1",
+      "model": "Voxtral Small Transcribe 3.1",
+      "creator": "Mistral AI",
+      "sourceType": "Proprietary",
+      "contextWindow": "64K",
+      "contextWindowTokens": 64000,
+      "inputPrice": null,
+      "outputPrice": null,
+      "cachedInputPrice": null,
+      "trainingPrice": null,
+      "note": "Mistral lists Voxtral Small Transcribe 3.1 at $0.004 per minute of audio. This audio-duration rate has no comparable text-token input/output pair.",
+      "sourceUrl": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+      "priceCheckedAt": null,
+      "hasNumericPricing": false,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/voxtral-small-transcribe-3-1",
+      "markdownUrl": "https://benchlm.ai/md/models/voxtral-small-transcribe-3-1.md"
     },
     {
       "canonicalModelKey": "voxtral-tts-3",
@@ -22538,5 +22607,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:7fe42696b953cb0dd586bbda573c45ce4711e11266eef0a7dab1f8031fcf708c"
+  "dataVersion": "sha256:9f819c9da5b7579f7c72b6aaf452cd59f2e197e552cd8c53fd87992181fe5b42"
 }
