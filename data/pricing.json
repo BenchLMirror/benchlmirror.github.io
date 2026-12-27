@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-26T01:52:52.718Z",
+  "generatedAt": "2026-12-27T02:11:16.365Z",
   "sourceLastUpdated": "December 25, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
