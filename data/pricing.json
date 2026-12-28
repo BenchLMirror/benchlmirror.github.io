@@ -8,7 +8,7 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-27T02:11:16.365Z",
+  "generatedAt": "2026-12-28T05:11:09.975Z",
   "sourceLastUpdated": "December 25, 2026",
   "sourceFiles": [
     "src/data/pricing.json",
@@ -16,8 +16,8 @@
   ],
   "manifestUrl": "https://benchlm.ai/data/manifest.json",
   "counts": {
-    "pricedRows": 982,
-    "numericPricingRows": 458
+    "pricedRows": 985,
+    "numericPricingRows": 461
   },
   "items": [
     {
@@ -19249,6 +19249,75 @@
       "markdownUrl": "https://benchlm.ai/md/models/sakana-fugu.md"
     },
     {
+      "canonicalModelKey": "sakana-fugu-max-v1",
+      "slug": "sakana-fugu-max-v1",
+      "model": "Sakana Fugu Max v1",
+      "creator": "Sakana AI",
+      "sourceType": "Proprietary",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "inputPrice": 2,
+      "outputPrice": 6,
+      "cachedInputPrice": 0.25,
+      "trainingPrice": null,
+      "note": "The original cost-focused orchestration service; the first-party explicit fugu-max-v1.0 API remains listed after the unversioned alias changed to v2. Do not transfer v2 evaluation results to this version. Published first-party rates per million tokens have no context tier; the unversioned third-party route is not matched by assumption.",
+      "sourceUrl": "https://console.sakana.ai/pricing",
+      "priceCheckedAt": "2026-12-27",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/sakana-fugu-max-v1",
+      "markdownUrl": "https://benchlm.ai/md/models/sakana-fugu-max-v1.md"
+    },
+    {
+      "canonicalModelKey": "sakana-fugu-max-v2",
+      "slug": "sakana-fugu-max-v2",
+      "model": "Sakana Fugu Max v2",
+      "creator": "Sakana AI",
+      "sourceType": "Proprietary",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "inputPrice": 1,
+      "outputPrice": 4.5,
+      "cachedInputPrice": 0.1,
+      "trainingPrice": null,
+      "note": "Sakana’s trained orchestration service coordinates multiple models. The direct rolling fugu-max alias defaults to this version; the pinned v1.0 route remains available. Sakana Code is a separate harness. Publisher evaluations are linked, not imported: model-only tests and agent-harness runs use different settings, and some SWE-PolyBench Verified harness runs were not network-isolated. The provider reports prices per million tokens independent of context length; web search and fetch cost $0.007 per call. Third-party routes and their pricing are not inferred.",
+      "sourceUrl": "https://console.sakana.ai/pricing",
+      "priceCheckedAt": "2026-12-27",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/sakana-fugu-max-v2",
+      "markdownUrl": "https://benchlm.ai/md/models/sakana-fugu-max-v2.md"
+    },
+    {
+      "canonicalModelKey": "sakana-fugu-ultra-v2",
+      "slug": "sakana-fugu-ultra-v2",
+      "model": "Sakana Fugu Ultra v2",
+      "creator": "Sakana AI",
+      "sourceType": "Proprietary",
+      "contextWindow": null,
+      "contextWindowTokens": 0,
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "cachedInputPrice": 0.5,
+      "trainingPrice": null,
+      "note": "The quality-focused multi-agent orchestration configuration, distinct from older Ultra v1.0 and v1.1. The first-party fugu-ultra alias resolves to v2.0. Standard pay-as-you-go rates apply through 272K input context; above 272K, USD $10 input, $45 output and $1 cached input per million tokens. Orchestration usage can be separately counted; third-party route identities and price tiers are not inferred.",
+      "sourceUrl": "https://console.sakana.ai/pricing",
+      "priceCheckedAt": "2026-12-27",
+      "hasNumericPricing": true,
+      "isFreePricing": false,
+      "displayScore": null,
+      "overallRank": null,
+      "scorePerOutputDollar": null,
+      "url": "https://benchlm.ai/models/sakana-fugu-ultra-v2",
+      "markdownUrl": "https://benchlm.ai/md/models/sakana-fugu-ultra-v2.md"
+    },
+    {
       "canonicalModelKey": "sakana-fugu-ultra",
       "slug": "sakana-fugu-ultra",
       "model": "Sakana Fugu-Ultra",
@@ -22607,5 +22676,5 @@
       "markdownUrl": "https://benchlm.ai/md/models/zonos-2.md"
     }
   ],
-  "dataVersion": "sha256:9f819c9da5b7579f7c72b6aaf452cd59f2e197e552cd8c53fd87992181fe5b42"
+  "dataVersion": "sha256:7fbeb16d6e35a1cce04db10b508e21f44d6dd695dfb9a6f7cdd9b0189016a5ed"
 }
