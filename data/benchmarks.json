@@ -8,8 +8,8 @@
   "termsUrl": "https://benchlm.ai/terms",
   "commercialUse": "Not permitted without a license from BenchLM: https://benchlm.ai/contact",
   "attribution": "Data from BenchLM.ai",
-  "generatedAt": "2026-12-29T03:39:12.704Z",
-  "sourceLastUpdated": "December 28, 2026",
+  "generatedAt": "2026-12-29T18:36:02.717Z",
+  "sourceLastUpdated": "December 29, 2026",
   "sourceFiles": [
     "src/data/benchmark_descriptions.json",
     "src/data/scaleLeaderboards.js",
@@ -62,382 +62,382 @@
         "valsRoboBench": {
           "name": "Robo-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/robo_bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "emb": {
           "name": "EMB v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "embV11": {
           "name": "EMB v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/emb-v1-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "cyber": {
           "name": "CyberBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cyber",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMentalHealth": {
           "name": "Mental Health Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/mental-health",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsSweBenchMultimodal": {
           "name": "SWE-bench Multimodal (Vals)",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench-multimodal",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsIndex": {
           "name": "Vals Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsClaimBench": {
           "name": "ClaimBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/claimbench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsRollerCoasterTycoonBench": {
           "name": "RollerCoasterTycoonBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/rctbench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsFinanceIndex": {
           "name": "Vals Finance Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsLegalIndex": {
           "name": "Vals Legal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsInferenceProviderIndex": {
           "name": "Vals Inference Provider Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/inference_provider",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsRouterIndex": {
           "name": "Vals Router Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_router_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsScienceIndex": {
           "name": "Vals Science Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/science_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsRsiIndex": {
           "name": "Vals RSI Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/rsi_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsWebSearchIndex": {
           "name": "Web Search Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/web_search",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTimeHorizonKsp": {
           "name": "Time Horizon Index: KSP",
           "sourceUrl": "https://www.vals.ai/benchmarks/time_horizon_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsCuaBench": {
           "name": "CUA-bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "voiceCodeBench": {
           "name": "VoiceCodeBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/voice-code-bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsBioMysteryBench": {
           "name": "BioMysteryBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/biomysterybench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "financeAgentV2": {
           "name": "Finance Agent v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "financeAgentV21": {
           "name": "Finance Agent v2.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/fabv2-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsFinanceAgentV1": {
           "name": "Finance Agent v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/finance_agent",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "vibeCodeBench": {
           "name": "Vibe Code Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "vibeCodeBenchV111": {
           "name": "Vibe Code Bench v1.1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1-1-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "vibeCodeBenchV1": {
           "name": "Vibe Code Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vibe-code-v1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "vibeCodeBench1To100": {
           "name": "Vibe Code Bench 1-100 v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "vibeCodeBench1To100V11": {
           "name": "Vibe Code Bench 1-100 v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/vcb-1-100-v1-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsHarnessBenchmark": {
           "name": "Vals Harness Benchmark",
           "sourceUrl": "https://www.vals.ai/benchmarks/harness-benchmark",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMultilingualHealthcareTts": {
           "name": "Multilingual Healthcare TTS",
           "sourceUrl": "https://www.vals.ai/benchmarks/multilingual-healthcare-tts",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsCuaBenchWork": {
           "name": "CUA-bench Work",
           "sourceUrl": "https://www.vals.ai/benchmarks/cua_work",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMedScribe": {
           "name": "MedScribe",
           "sourceUrl": "https://www.vals.ai/benchmarks/medscribe",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "taxEvalV2": {
           "name": "TaxEval v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_eval_v2",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTaxAgentBench": {
           "name": "Tax Agent Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/tax_agent_bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "hlab": {
           "name": "Harvey's Legal Agent Benchmark v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "hlabV1": {
           "name": "Harvey's Legal Agent Benchmark v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/hlab-v1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsSweBench": {
           "name": "Vals SWE-bench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/swebench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsLiveCodeBench": {
           "name": "Vals LiveCodeBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/lcb",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTerminalBench21": {
           "name": "Vals Terminal-Bench 2.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTerminalBench4": {
           "name": "Vals Terminal-Bench 4.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTerminalBench41": {
           "name": "Vals Terminal-Bench 4.1 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTerminalBenchScience": {
           "name": "Vals Terminal-Bench Science mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-science",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsGpqaDiamond": {
           "name": "Vals GPQA Diamond mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/gpqa",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsCorpFinV2": {
           "name": "CorpFin v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/corp_fin_v2",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMultimodalIndex": {
           "name": "Vals Multimodal Index",
           "sourceUrl": "https://www.vals.ai/benchmarks/vals_multimodal_index",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "codeMigration": {
           "name": "Code Migration v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "codeMigrationV11": {
           "name": "Code Migration v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/code-migration-v1-1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsReverseEngBench": {
           "name": "SRE Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/srebench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "legalResearchBenchV2": {
           "name": "Legal Research Bench v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_research",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "legalResearchBench": {
           "name": "Legal Research Bench v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_research_v1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsLegalBench": {
           "name": "LegalBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/legal_bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsCaseLawV2": {
           "name": "CaseLaw v2",
           "sourceUrl": "https://www.vals.ai/benchmarks/case_law_v2",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsImmigrationBench": {
           "name": "Immigration Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/immigration",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMortgageTax": {
           "name": "MortgageTax",
           "sourceUrl": "https://www.vals.ai/benchmarks/mortgage_tax",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMedCode": {
           "name": "MedCode",
           "sourceUrl": "https://www.vals.ai/benchmarks/medcode",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMedQa": {
           "name": "MedQA",
           "sourceUrl": "https://www.vals.ai/benchmarks/medqa",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsProofBench": {
           "name": "ProofBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsAutoformHard": {
           "name": "Autoform-Hard",
           "sourceUrl": "https://www.vals.ai/benchmarks/autoform_hard",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "mysteryMechanism": {
           "name": "MysteryMechanism",
           "sourceUrl": "https://www.vals.ai/benchmarks/mysterymechanism",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsAime": {
           "name": "AIME",
           "sourceUrl": "https://www.vals.ai/benchmarks/aime",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMath500": {
           "name": "MATH 500",
           "sourceUrl": "https://www.vals.ai/benchmarks/math500",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMgsm": {
           "name": "MGSM",
           "sourceUrl": "https://www.vals.ai/benchmarks/mgsm",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMmluPro": {
           "name": "Vals MMLU-Pro mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmlu_pro",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsMmmu": {
           "name": "MMMU",
           "sourceUrl": "https://www.vals.ai/benchmarks/mmmu",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "sage": {
           "name": "SAGE",
           "sourceUrl": "https://www.vals.ai/benchmarks/sage",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsIoi": {
           "name": "IOI",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsIoiV1": {
           "name": "IOI v1 (archived)",
           "sourceUrl": "https://www.vals.ai/benchmarks/ioi-v1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsProgramBench": {
           "name": "Vals ProgramBench mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/programbench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "skillsBench": {
           "name": "SkillsBench",
           "sourceUrl": "https://www.vals.ai/benchmarks/skillsbench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTerminalBench2": {
           "name": "Vals Terminal-Bench 2.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench-2",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsTerminalBench1": {
           "name": "Vals Terminal-Bench 1.0 mirror",
           "sourceUrl": "https://www.vals.ai/benchmarks/terminal-bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "pokerAgent": {
           "name": "Agent Poker Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/poker_agent",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "publicBenefitsBench": {
           "name": "Public Benefits Bench v1.1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "publicBenefitsBenchV1": {
           "name": "Public Benefits Bench v1",
           "sourceUrl": "https://www.vals.ai/benchmarks/public-benefits-bench-v1",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsAccessToJustice": {
           "name": "Access to Justice",
           "sourceUrl": "https://www.vals.ai/benchmarks/a2j",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         },
         "valsFinancialCoachingBench": {
           "name": "Financial Coaching Bench",
           "sourceUrl": "https://www.vals.ai/benchmarks/financial-coaching-bench",
-          "capturedAt": "2026-12-28T06:14:13.403Z"
+          "capturedAt": "2026-12-29T05:54:22.077Z"
         }
       }
     }
@@ -1586,7 +1586,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 186,
+      "displayableScoreCount": 187,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aaomniscienceindex",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aaomniscienceindex.md"
@@ -1612,7 +1612,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 187,
+      "displayableScoreCount": 188,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/omniscienceaccuracy",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/omniscienceaccuracy.md"
@@ -1638,7 +1638,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 184,
+      "displayableScoreCount": 185,
       "lowerIsBetter": true,
       "url": "https://benchlm.ai/benchmarks/omnisciencehallucinationrate",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/omnisciencehallucinationrate.md"
@@ -2207,7 +2207,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.028309000000000004,
+      "weight": 0.02853302853302853,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 15,
@@ -2233,7 +2233,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.014975000000000002,
+      "weight": 0.015093015093015092,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 13,
@@ -2493,7 +2493,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.007488000000000001,
+      "weight": 0.007547007547007547,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 13,
@@ -2545,7 +2545,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.04954100000000001,
+      "weight": 0.04993204993204992,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 57,
@@ -2623,7 +2623,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.015956000000000005,
+      "weight": 0.01608201608201608,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 9,
@@ -2675,7 +2675,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.036030000000000006,
+      "weight": 0.03631403631403631,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 84,
@@ -2727,7 +2727,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.041357000000000005,
+      "weight": 0.041683041683041676,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 23,
@@ -2779,7 +2779,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.018948000000000003,
+      "weight": 0.019097019097019094,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 7,
@@ -3039,7 +3039,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.028536000000000002,
+      "weight": 0.02876102876102876,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 62,
@@ -3247,7 +3247,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.026894000000000005,
+      "weight": 0.027106027106027105,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 3,
@@ -3273,7 +3273,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.042786000000000005,
+      "weight": 0.043123043123043124,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 30,
@@ -3325,7 +3325,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.047289000000000005,
+      "weight": 0.04766204766204766,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 39,
@@ -3403,7 +3403,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.042786000000000005,
+      "weight": 0.043123043123043124,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 26,
@@ -3533,7 +3533,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.036030000000000006,
+      "weight": 0.03631403631403631,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 37,
@@ -3611,7 +3611,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.008863000000000001,
+      "weight": 0.008933008933008931,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 16,
@@ -3767,7 +3767,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.03139800000000001,
+      "weight": 0.03164503164503164,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 35,
@@ -4079,7 +4079,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.042786000000000005,
+      "weight": 0.043123043123043124,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 1,
@@ -4131,7 +4131,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.051793000000000006,
+      "weight": 0.05220205220205219,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "coding",
       "displayableScoreCount": 67,
@@ -5980,7 +5980,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 30,
+      "displayableScoreCount": 29,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aamlcr",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aamlcr.md"
@@ -7407,7 +7407,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.013231026462052918,
+      "weight": 0.013283039849119544,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 10,
@@ -7693,7 +7693,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.03598307196614392,
+      "weight": 0.036125108375325114,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 60,
@@ -7719,7 +7719,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.02972505945011889,
+      "weight": 0.029842089526268573,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 30,
@@ -7745,7 +7745,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.02972505945011889,
+      "weight": 0.029842089526268573,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 18,
@@ -8109,7 +8109,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": "https://benchlm.ai/benchmarks/terminal-bench",
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 88,
@@ -8135,7 +8135,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 63,
@@ -8161,7 +8161,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 37,
@@ -8294,7 +8294,7 @@
       "weight": null,
       "scoringBasis": null,
       "scoredCategory": null,
-      "displayableScoreCount": 32,
+      "displayableScoreCount": 31,
       "lowerIsBetter": false,
       "url": "https://benchlm.ai/benchmarks/aagdppdf",
       "markdownUrl": "https://benchlm.ai/md/benchmarks/aagdppdf.md"
@@ -8395,7 +8395,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.02972505945011889,
+      "weight": 0.029842089526268573,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 123,
@@ -8421,7 +8421,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.026283052566105122,
+      "weight": 0.02638707916123748,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 36,
@@ -8473,7 +8473,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.015376030752061499,
+      "weight": 0.015437046311138928,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 14,
@@ -8499,7 +8499,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.015376030752061499,
+      "weight": 0.015437046311138928,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 11,
@@ -8915,7 +8915,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 37,
@@ -8993,7 +8993,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.010585021170042336,
+      "weight": 0.01062703188109564,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 10,
@@ -9045,7 +9045,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 53,
@@ -9175,7 +9175,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.022886045772091534,
+      "weight": 0.022976068928206778,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 33,
@@ -9227,7 +9227,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.022886045772091534,
+      "weight": 0.022976068928206778,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 21,
@@ -9669,7 +9669,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.003290006580013159,
+      "weight": 0.003303009909029726,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 139,
@@ -9695,7 +9695,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.015356030712061418,
+      "weight": 0.015417046251138749,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 25,
@@ -9747,7 +9747,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.02972505945011889,
+      "weight": 0.029842089526268573,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 10,
@@ -9877,7 +9877,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.014438028876057746,
+      "weight": 0.01449504348513045,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 1,
@@ -9981,7 +9981,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 26,
@@ -10059,7 +10059,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 42,
@@ -10085,7 +10085,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.014225028450056895,
+      "weight": 0.014282042846128534,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 19,
@@ -10111,7 +10111,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.007152014304028606,
+      "weight": 0.007180021540064618,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 10,
@@ -10163,7 +10163,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.025031050062100116,
+      "weight": 0.025130075390226166,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 32,
@@ -10189,7 +10189,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.015376030752061499,
+      "weight": 0.015437046311138928,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 13,
@@ -10215,7 +10215,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.00554301108602217,
+      "weight": 0.005565016695050083,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 7,
@@ -10267,7 +10267,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.019668039336078667,
+      "weight": 0.01579604738814216,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "agentic",
       "displayableScoreCount": 16,
@@ -10813,7 +10813,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.055516,
+      "weight": 0.056029000000000016,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 26,
@@ -10839,7 +10839,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.055516,
+      "weight": 0.056029000000000016,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 41,
@@ -10865,7 +10865,7 @@
       "decimals": 2,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.017895,
+      "weight": 0.018061000000000004,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 34,
@@ -10891,7 +10891,7 @@
       "decimals": 0,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.027516,
+      "weight": 0.027771000000000007,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 12,
@@ -11203,7 +11203,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.024716,
+      "weight": 0.024945000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 32,
@@ -11229,7 +11229,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.038619,
+      "weight": 0.038977000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 59,
@@ -11385,7 +11385,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.03244,
+      "weight": 0.032741000000000006,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 16,
@@ -11619,7 +11619,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.017302,
+      "weight": 0.017462000000000002,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 11,
@@ -11723,7 +11723,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.029351,
+      "weight": 0.029623000000000007,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 19,
@@ -11749,7 +11749,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.024716,
+      "weight": 0.024945000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 12,
@@ -11775,7 +11775,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.020082,
+      "weight": 0.020268000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 9,
@@ -11827,7 +11827,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.038619,
+      "weight": 0.038977000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 25,
@@ -11853,7 +11853,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.016993,
+      "weight": 0.017150000000000002,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 6,
@@ -11879,7 +11879,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.018537,
+      "weight": 0.018709000000000003,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 7,
@@ -11957,7 +11957,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.015448,
+      "weight": 0.015591000000000004,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 6,
@@ -11983,7 +11983,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.004248,
+      "weight": 0.004287000000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 8,
@@ -12009,7 +12009,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.003207,
+      "weight": 0.0032370000000000007,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 8,
@@ -12035,7 +12035,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.004016,
+      "weight": 0.004054000000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 10,
@@ -12061,7 +12061,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.020082,
+      "weight": 0.020268000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 10,
@@ -12113,7 +12113,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.030896,
+      "weight": 0.03118200000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 19,
@@ -12139,7 +12139,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.026261,
+      "weight": 0.026504000000000007,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 16,
@@ -12165,7 +12165,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.021627,
+      "weight": 0.021827000000000003,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 10,
@@ -12191,7 +12191,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.018537,
+      "weight": 0.018709000000000003,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 7,
@@ -12243,7 +12243,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.048661,
+      "weight": 0.049111000000000016,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 22,
@@ -12321,7 +12321,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.009269,
+      "weight": 0.009354000000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 8,
@@ -12347,7 +12347,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.018537,
+      "weight": 0.018709000000000003,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 11,
@@ -12529,7 +12529,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.03244,
+      "weight": 0.032741000000000006,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 18,
@@ -12581,7 +12581,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.005561,
+      "weight": 0.005613000000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 14,
@@ -12607,7 +12607,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.031282,
+      "weight": 0.03157100000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 50,
@@ -12633,7 +12633,7 @@
       "decimals": null,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.030896,
+      "weight": 0.03118200000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 18,
@@ -12659,7 +12659,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.020082,
+      "weight": 0.020268000000000005,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 12,
@@ -12711,7 +12711,7 @@
       "decimals": 1,
       "successorKey": null,
       "successorUrl": null,
-      "weight": 0.045861,
+      "weight": 0.04628500000000001,
       "scoringBasis": "bench-align-basket",
       "scoredCategory": "multimodalGrounded",
       "displayableScoreCount": 4,
@@ -35295,5 +35295,5 @@
       "markdownUrl": "https://benchlm.ai/md/benchmarks/riemannbench.md"
     }
   ],
-  "dataVersion": "sha256:12f4664f4df2d054fcccc6f149e97e36542a5c2e6474e48ffb95a6856bd0f270"
+  "dataVersion": "sha256:2b425530234c2428c0a69692b8b6769f58689520d26ae5f3db99a95ec32be9f2"
 }
